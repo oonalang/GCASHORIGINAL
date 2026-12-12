@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:id="@id/rlItemDebitPullBank" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/GCashImageButton"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/llItemDebitPullBank" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginEnd="20.0dp">
+        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_vertical" android:id="@id/ivBankLogoDpBl" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:scaleType="fitCenter" android:contentDescription="@string/description_item_bank_logo" android:layout_marginStart="10.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Small.Light" android:textColor="@color/font_0a2757" android:layout_gravity="center_vertical" android:id="@id/tvBankNameDbBl" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.f7WII2>

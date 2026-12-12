@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/big_image_configurable" android:visibility="gone" layout="@layout/image_view_dynamic_linear" />
+    <rSTe01.cXkVN9.p8v3C7 android:id="@id/view_flipper" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:minHeight="196.0dp" android:layout_weight="1.0" android:autoStart="true" />
+</rSTe01.cXkVN9.usKwO3>

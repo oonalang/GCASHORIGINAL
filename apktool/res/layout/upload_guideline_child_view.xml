@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/learn_module_list_item" android:paddingLeft="@dimen/_24sdp" android:paddingRight="@dimen/_24sdp" android:paddingBottom="@dimen/_4sdp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_24sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/childImageLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="2.0">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_upload_photo_1" android:layout_width="match_parent" android:layout_height="@dimen/_148sdp" android:src="@drawable/ic_loan_document_new" android:contentDescription="@string/icon" />
+            <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Secondary.Default.Base" android:textColor="@color/font_445C85" android:gravity="center" android:id="@id/txt_child_1_description" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/lorem_ipsum_desc" />
+        </rSTe01.cXkVN9.usKwO3>
+        <Space android:layout_width="8.0dp" android:layout_height="match_parent" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_upload_photo_2" android:layout_width="match_parent" android:layout_height="@dimen/_148sdp" android:src="@drawable/ic_loan_document_new" android:contentDescription="@string/icon" />
+            <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Secondary.Default.Base" android:textColor="@color/font_445C85" android:gravity="center" android:id="@id/txt_child_2_description" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/lorem_ipsum_desc" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.usKwO3>

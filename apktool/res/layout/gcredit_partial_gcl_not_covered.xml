@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_parent_not_covered" android:padding="@dimen/_19sdp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0a2757" android:id="@id/tv_header_not_covered" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/gcredit_whats_excluded" app:drawableEndCompat="@drawable/ic_close_circle_blue_border" app:layout_constraintTop_toTopOf="parent" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:id="@id/tv_desc_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:text="@string/gcredit_benefit_exclusions_message" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" app:layout_constraintTop_toBottomOf="@id/tv_header_not_covered" />
+    <rSTe01.cXkVN9.ei68c7 android:id="@id/tl_bullets_not_covered" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintTop_toBottomOf="@id/tv_desc_1">
+        <rSTe01.cXkVN9.cv9HF5>
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_tpd_exclusion_self_inflicted" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+        <rSTe01.cXkVN9.cv9HF5 android:layout_marginTop="3.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_tpd_exclusion_insurrection" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+        <rSTe01.cXkVN9.cv9HF5 android:layout_marginTop="3.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_tpd_exclusion_preexisting" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+        <rSTe01.cXkVN9.cv9HF5 android:layout_marginTop="3.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_tpd_exclusion_substance_abuse" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+        <rSTe01.cXkVN9.cv9HF5 android:layout_marginTop="3.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_tpd_exclusion_mental_conditions" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+        <rSTe01.cXkVN9.cv9HF5 android:layout_marginTop="3.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_tpd_exclusion_crime" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+    </rSTe01.cXkVN9.ei68c7>
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:id="@id/tv_desc_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:text="@string/gcredit_exclusions_disclaimer_message" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" app:layout_constraintTop_toBottomOf="@id/tl_bullets_not_covered" />
+</androidx.constraintlayout.widget.ConstraintLayout>

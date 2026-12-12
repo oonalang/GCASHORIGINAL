@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:id="@id/tv_powered_by" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gcredit_powered_by" android:layout_marginEnd="8.0dp" app:layout_constraintEnd_toStartOf="@id/iv_partner_logo" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/GCredit.PoweredBySection.PoweredByText" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_partner_logo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_marginStart="8.0dp" app:layout_constraintBottom_toBottomOf="@id/tv_powered_by" app:layout_constraintStart_toEndOf="@id/tv_powered_by" app:layout_constraintTop_toTopOf="@id/tv_powered_by" app:srcCompat="@null" />
+</androidx.constraintlayout.widget.ConstraintLayout>

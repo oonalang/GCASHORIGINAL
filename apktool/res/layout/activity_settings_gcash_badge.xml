@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.Toolbar android:id="@id/tbSettingsGcashBadge" android:background="?colorPrimaryDark" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:layout_constraintTop_toTopOf="parent" app:titleTextAppearance="@style/GcToolbar" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:paddingTop="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0sp" android:textColor="@color/font_0041" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/settings_gcash_badge" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" app:lineHeight="20.0dp" />
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0sp" android:textColor="@color/font_0035" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/show_gcash_badge" android:fontFamily="@font/hiraya_sans_regular" app:layout_constraintBottom_toBottomOf="@id/switchSettingsGcashBadge" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/switchSettingsGcashBadge" app:lineHeight="16.0dp" />
+                <androidx.appcompat.widget.SwitchCompat android:theme="@style/switchStyle2" android:id="@id/switchSettingsGcashBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <rSTe01.cXkVN9.q69WT0 android:background="@color/bg_0112" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="20.0dp" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</androidx.constraintlayout.widget.ConstraintLayout>

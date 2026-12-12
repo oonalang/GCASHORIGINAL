@@ -1,0 +1,242 @@
+.class public final Lp/haeg/w/dp;
+.super Lp/haeg/w/zo;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000 \n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0007\n\u0002\u0018\u0002\n\u0002\u0008\u0004\u0008\u0000\u0018\u00002\u00020\u0001B\u0011\u0012\u0008\u0010\u000e\u001a\u0004\u0018\u00010\r\u00a2\u0006\u0004\u0008\u000f\u0010\u0010J\u0008\u0010\u0003\u001a\u00020\u0002H\u0014J\u0008\u0010\u0004\u001a\u00020\u0002H\u0002R\"\u0010\u000c\u001a\u00020\u00058\u0006@\u0006X\u0086.\u00a2\u0006\u0012\n\u0004\u0008\u0006\u0010\u0007\u001a\u0004\u0008\u0008\u0010\t\"\u0004\u0008\n\u0010\u000b\u00a8\u0006\u0011"
+    }
+    d2 = {
+        "Lp/haeg/w/dp;",
+        "Lp/haeg/w/zo;",
+        "",
+        "q",
+        "s",
+        "Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;",
+        "i",
+        "Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;",
+        "r",
+        "()Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;",
+        "a",
+        "(Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;)V",
+        "urls",
+        "Lorg/json/JSONObject;",
+        "obj",
+        "<init>",
+        "(Lorg/json/JSONObject;)V",
+        "appharbr_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+.end annotation
+
+
+# instance fields
+.field public i:Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;
+
+
+# direct methods
+.method public constructor <init>(Lorg/json/JSONObject;)V
+    .locals 1
+    .param p1    # Lorg/json/JSONObject;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    const-string v0, "interstitial"
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p1, v0}, Lp/haeg/w/zo;-><init>(Lorg/json/JSONObject;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;)V
+    .locals 1
+    .param p1    # Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    const-string v0, "<set-?>"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iput-object p1, p0, Lp/haeg/w/dp;->i:Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public q()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-super {p0}, Lp/haeg/w/zo;->q()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lp/haeg/w/dp;->s()V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final r()Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lp/haeg/w/dp;->i:Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_1
+
+    .line 4
+    .line 5
+    return-object v0
+
+    .line 6
+    :cond_1
+    const-string v0, "urls"
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->throwUninitializedPropertyAccessException(Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    const/4 v0, 0x0
+
+    .line 12
+    return-object v0
+.end method
+
+.method public final s()V
+    .locals 3
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    new-instance v0, Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Lp/haeg/w/zo;->e()Lorg/json/JSONObject;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    if-eqz v1, :cond_1
+
+    .line 8
+    .line 9
+    const-string v2, "urls"
+
+    .line 10
+    .line 11
+    invoke-virtual {v1, v2}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v1
+
+    .line 15
+    goto :goto_1
+
+    .line 16
+    :cond_1
+    const/4 v1, 0x0
+
+    .line 17
+    :goto_1
+    invoke-direct {v0, v1}, Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;-><init>(Lorg/json/JSONObject;)V
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-virtual {p0, v0}, Lp/haeg/w/dp;->a(Lcom/appharbr/sdk/configuration/model/adnetworks/RefGenericConfigAdNetworksDetails;)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-void
+.end method

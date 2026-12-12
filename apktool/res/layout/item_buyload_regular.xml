@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:gravity="center" android:id="@id/sku_wrapper" android:background="@drawable/bg_0016" android:layout_width="@dimen/regularload_bg_hw" android:layout_height="@dimen/regularload_bg_hw" android:layout_centerHorizontal="true" style="@style/GCashImageButton">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="20.0sp" android:textColor="@color/variant_blue" android:id="@id/tv_sku_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:id="@id/tv_php" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-5.0dp" android:text="PHP" android:fontFamily="@font/hiraya_sans_regular" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.f7WII2>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:gravity="center" android:orientation="vertical" android:id="@id/cvNonVerifiedUser" android:padding="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" app:cardCornerRadius="4.0dp" app:cardElevation="0.0dp">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:background="@drawable/bg_non_verified_account" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.q69WT0 android:background="@color/bg_0113f" android:layout_width="6.0dp" android:layout_height="match_parent" />
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Headlines.Block" android:textColor="@color/font_B50707" android:id="@id/tvNonVerifiedUserHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="@string/non_verified_tag_header" />
+                <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Secondary.Default.Caption" android:textColor="@color/font_B50707" android:layout_gravity="end|center" android:id="@id/tvNonVerifiedUserMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/non_verified_tag_body" android:lineSpacingExtra="6.0sp" android:alpha="0.6" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+    </androidx.cardview.widget.CardView>
+</merge>

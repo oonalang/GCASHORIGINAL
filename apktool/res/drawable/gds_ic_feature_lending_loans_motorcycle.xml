@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_loans_motorcycle__0" android:pathData="M34,14.475c0,-0.291 0.164,-0.557 0.425,-0.687l6.464,-3.232a0.768,0.768 0,0 1,1.111 0.687v5.989a0.768,0.768 0,0 1,-0.768 0.768h-6.464a0.768,0.768 0,0 1,-0.768 -0.768v-2.757z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_loans_motorcycle__1" android:pathData="M26.5,13L29.5,13A1.5,1.5 0,0 1,31 14.5L31,14.5A1.5,1.5 0,0 1,29.5 16L26.5,16A1.5,1.5 0,0 1,25 14.5L25,14.5A1.5,1.5 0,0 1,26.5 13z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_loans_motorcycle__2" android:pathData="M35.37,10c0.825,0 1.524,0.639 1.644,1.5l2.968,21.493C40.128,34.05 39.352,35 38.34,35H7.66c-0.917,0 -1.66,-0.785 -1.661,-1.754v-7.018c0,-3.512 2.696,-6.36 6.021,-6.36h4.153c0.917,0 1.66,0.786 1.66,1.755v2.34c0,0.887 0.717,1.607 1.6,1.607h8.636c0.883,0 1.6,-0.72 1.6,-1.607V11.754c0,-0.969 0.744,-1.754 1.661,-1.754h4.039z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_loans_motorcycle__3" android:pathData="M7.92,17L17.08,17A1.92,1.92 0,0 1,19 18.92L19,19.08A1.92,1.92 0,0 1,17.08 21L7.92,21A1.92,1.92 0,0 1,6 19.08L6,18.92A1.92,1.92 0,0 1,7.92 17z" />
+    <path android:fillColor="#002cca" android:pathData="M11,37m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path android:fillColor="#0b00a8" android:pathData="M11,32a5,5 0,0 1,4.583 3H7.661a1.6,1.6 0,0 1,-1.05 -0.395A4.999,4.999 0,0 1,11 32z" />
+    <path android:fillColor="#002cca" android:pathData="M37,37m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path android:fillColor="#0b00a8" android:pathData="M37,32c1.117,0 2.149,0.366 2.981,0.985l0.001,0.007C40.13,34.051 39.352,35 38.34,35h-5.922A5,5 0,0 1,37 32z" />
+</vector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:paddingLeft="@dimen/_9sdp" android:paddingTop="@dimen/_32sdp" android:paddingRight="@dimen/_9sdp" android:paddingBottom="@dimen/_32sdp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_9sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp">
+        <rSTe01.cXkVN9.wLlXh5 android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gcredit_dashboard_categories" android:layout_centerVertical="true" android:layout_alignParentStart="true" style="@style/GCredit.Category.TitleText" />
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/btnClose" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@null" android:layout_centerVertical="true" android:importantForAccessibility="no" android:layout_alignParentEnd="true" />
+    </rSTe01.cXkVN9.f7WII2>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvMoreCategories" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_10dp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginRight="@dimen/_10dp" android:layout_marginHorizontal="@dimen/_10dp" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:spanCount="4" />
+</rSTe01.cXkVN9.usKwO3>

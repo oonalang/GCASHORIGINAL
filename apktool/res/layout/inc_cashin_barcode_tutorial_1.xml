@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.tfL8l2 android:orientation="vertical" android:background="@color/bg_0052" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:id="@id/lbl_barcode_tutorial" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="50.0dp" android:text="You can now Cash in via Barcode" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_regular" />
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.tfL8l2>

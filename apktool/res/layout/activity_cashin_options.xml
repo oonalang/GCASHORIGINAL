@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/wrapper_send_money_confirmation" android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.f7WII2 android:background="@color/bg_0009" android:paddingTop="30.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapper_a" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+                <include layout="@layout/inc_cashin_options_list" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.f7WII2>
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/footer" android:background="@color/bg_0009" android:padding="@dimen/padding_regular" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="To view all your Cash-In options, visit" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0023" android:gravity="center" android:id="@id/link_gcash_cashin" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="www.gcash.com/cash-in" android:fontFamily="@font/hiraya_sans_regular" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/wrapper_success_v1" android:background="@color/bg_0099" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/rl_success_container" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="100.0">
+            <rSTe01.cXkVN9.q69WT0 android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="15.0" />
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/outerLayer" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="85.0">
+                <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="match_parent">
+                    <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/firstLayer" android:paddingLeft="35.0dp" android:paddingTop="5.0dp" android:paddingRight="35.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivLogo" android:layout_width="130.0dp" android:layout_height="130.0dp" android:scaleType="fitCenter" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:id="@id/txt_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_marginBottom="15.0dp" android:fontFamily="@font/hiraya_sans_medium" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:id="@id/txt_description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_regular" />
+                    </rSTe01.cXkVN9.usKwO3>
+                    <rSTe01.cXkVN9.f7WII2 android:id="@id/fragment_ad" android:background="@color/bg_0052" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/firstLayer" android:animateLayoutChanges="false">
+                        <rSTe01.cXkVN9.f7WII2 android:id="@id/img_ad_wrapper" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_centerVertical="true" android:animateLayoutChanges="false">
+                            <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_collapse_ad" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/img_ad_default" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+                        </rSTe01.cXkVN9.f7WII2>
+                    </rSTe01.cXkVN9.f7WII2>
+                </rSTe01.cXkVN9.f7WII2>
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.bA1To6 android:id="@id/x_wrapper" android:background="@drawable/bg_transparent_hover_10" android:padding="20.0dp" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.yVD4b0 android:gravity="center" android:id="@id/x" android:clickable="true" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@null" android:onClick="onClick" />
+        </rSTe01.cXkVN9.bA1To6>
+        <gcash.common.android.util.adtech.AdLoaderView android:gravity="center|top" android:id="@id/ad_loader_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/container_button" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/container_button" android:padding="@dimen/padding_regular" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:gravity="center" android:layout_gravity="center" android:id="@id/btn_done" android:paddingTop="@dimen/btn_01_padding_top" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="OK" android:onClick="onClick" style="@style/GCashWhiteButton" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.bA1To6>

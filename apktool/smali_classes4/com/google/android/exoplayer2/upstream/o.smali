@@ -1,0 +1,30 @@
+.class public final synthetic Lcom/google/android/exoplayer2/upstream/o;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static bridge synthetic a(Lcom/google/android/exoplayer2/upstream/HttpDataSource$Factory;)Lcom/google/android/exoplayer2/upstream/DataSource;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-interface {p0}, Lcom/google/android/exoplayer2/upstream/HttpDataSource$Factory;->createDataSource()Lcom/google/android/exoplayer2/upstream/HttpDataSource;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method

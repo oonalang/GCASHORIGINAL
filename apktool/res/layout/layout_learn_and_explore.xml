@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/layout_learn_explore_container" android:background="@drawable/background_square_no_radius" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:backgroundTint="@color/white" android:paddingVertical="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_445C85" android:id="@id/tv_learn_explore_section_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="@string/lbl_learn_and_explore" android:layout_marginStart="16.0dp" style="@style/Primary.Label.Base.Light" />
+    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/rv_learn_explore_carousel" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:paddingHorizontal="16.0dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+</rSTe01.cXkVN9.usKwO3>

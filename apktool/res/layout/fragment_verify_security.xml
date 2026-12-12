@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:background="#f7f7f9" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/ll_setup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:layout_centerHorizontal="true">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="24.0sp" android:textColor="#ff000000" android:id="@id/tv_center" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </rSTe01.cXkVN9.usKwO3>
+    <ListView android:id="@id/listView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="15.0dp" android:listSelector="@android:color/transparent" android:divider="@null" android:layout_above="@id/tv_confirm" android:layout_below="@id/ll_setup" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="18.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/tv_confirm" android:background="@drawable/verify_confirm_unselected" android:layout_width="match_parent" android:layout_height="47.0dp" android:layout_marginLeft="17.0dp" android:layout_marginRight="17.0dp" android:layout_marginBottom="60.0dp" android:text="SUBMIT" android:layout_alignParentBottom="true" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="17.0sp" android:textColor="#00bdf1" android:id="@id/change_method" android:padding="5.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</rSTe01.cXkVN9.f7WII2>

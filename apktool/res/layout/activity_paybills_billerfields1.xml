@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:orientation="vertical" android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapper_fields" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.tfL8l2 android:orientation="vertical" android:id="@id/scrollView" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:layout_weight="1.0">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+                        <rSTe01.cXkVN9.f7WII2 android:id="@id/biller_name" android:paddingBottom="@dimen/pay_bill_layout_padding" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivLogo" android:visibility="gone" android:layout_width="@dimen/pay_bill_view_dim" android:layout_height="@dimen/pay_bill_view_dim" android:layout_marginTop="@dimen/pay_bill_view_margintop" android:layout_centerHorizontal="true" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@android:color/white" android:gravity="center" android:id="@id/img_biller" android:background="@drawable/bg_circle_gray" android:layout_width="@dimen/pay_bill_view_dim" android:layout_height="@dimen/pay_bill_view_dim" android:layout_marginTop="@dimen/pay_bill_view_margintop" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_regular" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:id="@id/txt_biller_name" android:padding="@dimen/pay_bill_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/pay_bill_view_padding" android:layout_below="@id/img_biller" android:layout_centerHorizontal="true" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:id="@id/tv_biller_spiel" android:padding="@dimen/pay_bill_padding" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/pay_bill_text_margin_top" android:layout_below="@id/txt_biller_name" android:layout_centerHorizontal="true" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+                        </rSTe01.cXkVN9.f7WII2>
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/field_wrapper" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                        <rSTe01.cXkVN9.q69WT0 android:background="#d3d3d3" android:layout_width="match_parent" android:layout_height="1.0px" />
+                    </rSTe01.cXkVN9.usKwO3>
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0024" android:gravity="center" android:id="@id/tv_reminder" android:paddingTop="@dimen/pay_bill_view_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/pay_bill_layout_margin" android:fontFamily="@font/hiraya_sans_regular" android:paddingStart="@dimen/pay_bill_view_padding" android:paddingEnd="@dimen/pay_bill_view_padding" />
+                    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/powered_by_wrapper" android:background="@color/bg_0009" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/pay_bill_layout_height" android:layout_marginBottom="@dimen/pay_bill_layout_margin">
+                        <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivPoweredBy" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.tfL8l2>
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/padding_regular" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+                <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:layout_gravity="center" android:id="@id/btn_next" android:paddingTop="@dimen/btn_01_padding_top" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="20.0dp" android:text="NEXT" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:onClick="onClick" style="@style/GCashBlueButton2" />
+                <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/poweredByWrapperBottom" android:background="@color/bg_0009" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/pay_bill_layout_height" android:layout_marginTop="@dimen/pay_bill_layout_margin">
+                    <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivPoweredByBottom" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:layout_gravity="center" android:id="@id/no_fields" android:layout_width="match_parent" android:layout_height="match_parent" android:fontFamily="@font/hiraya_sans_regular" />
+</rSTe01.cXkVN9.bA1To6>

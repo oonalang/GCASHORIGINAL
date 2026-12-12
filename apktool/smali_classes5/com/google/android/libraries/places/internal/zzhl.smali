@@ -1,0 +1,51 @@
+.class final Lcom/google/android/libraries/places/internal/zzhl;
+.super Lcom/google/android/libraries/places/internal/zzhu;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/android/libraries/places/internal/zzhu<",
+        "Ljava/lang/Object;",
+        "Lcom/google/android/libraries/places/api/net/FindAutocompletePredictionsResponse;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field errorMessage:Ljava/lang/String;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+.end field
+
+.field predictions:[Lcom/google/android/libraries/places/internal/zzgz;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+.end field
+
+.field status:Ljava/lang/String;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+.end field
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Lcom/google/android/libraries/places/internal/zzhu;-><init>()V
+
+    return-void
+.end method

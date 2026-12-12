@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/debitPull_ofi_webpage" android:background="@color/new_header_blue" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <gcash.common_presentation.custom.CustomToolbar android:id="@id/ct_ofi_page" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_semibold" app:layout_constraintTop_toTopOf="parent" />
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/vw_db_background" android:background="@color/bg_0138" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/wvOfiWebpage" app:layout_constraintEnd_toEndOf="@id/wvOfiWebpage" app:layout_constraintStart_toStartOf="@id/wvOfiWebpage" app:layout_constraintTop_toTopOf="@id/wvOfiWebpage" />
+    <rSTe01.cXkVN9.wavB62 android:id="@id/wvOfiWebpage" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/ct_ofi_page" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.f7WII2 android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include layout="@layout/toolbar" />
+            <rSTe01.cXkVN9.f7WII2 android:id="@id/wrapperMovieTab" android:background="@color/bg_0009" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/toolbar">
+                <com.google.android.material.tabs.TabLayout android:id="@id/tab_movies" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6.0dp" app:tabIndicatorColor="@color/bg_0052" app:tabSelectedTextColor="@color/bg_0052" />
+                <androidx.viewpager.widget.ViewPager android:id="@id/pager_movies" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/tab_movies" />
+            </rSTe01.cXkVN9.f7WII2>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

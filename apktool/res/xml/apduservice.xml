@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<host-apdu-service android:description="@string/antelopApduServiceText" android:requireDeviceUnlock="@bool/antelopDeviceUnlockRequiredForNfcTransactions" android:apduServiceBanner="@drawable/antelopApduServiceBanner" android:requireDeviceScreenOn="@bool/antelopDeviceScreenOnRequiredForNfcTransactions"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <aid-group android:description="@string/antelopApduServiceText" android:category="payment">
+        <aid-filter android:name="325041592E5359532E4444463031" />
+        <aid-filter android:name="A0000000031010" />
+        <aid-filter android:name="A0000000032010" />
+        <aid-filter android:name="A0000000032020" />
+        <aid-filter android:name="A0000000980840" />
+        <aid-filter android:name="A000000003101001" />
+        <aid-filter android:name="A000000003101002" />
+        <aid-filter android:name="A00000000310" />
+        <aid-filter android:name="A0000000032010" />
+        <aid-filter android:name="A0000000032020" />
+        <aid-filter android:name="A0000000041010" />
+        <aid-filter android:name="A0000000042203" />
+        <aid-filter android:name="A0000000043060" />
+        <aid-filter android:name="A000000004306001" />
+        <aid-filter android:name="A0000000421010" />
+        <aid-filter android:name="A0000000422010" />
+        <aid-filter android:name="A0000000426010" />
+        <aid-filter android:name="A0000000426020" />
+        <aid-filter android:name="A0000007271010" />
+        <aid-filter android:name="A0000005372010" />
+        <aid-filter android:name="A0000005372020" />
+        <aid-filter android:name="A0000005372060" />
+        <aid-filter android:name="A0000005372050" />
+        <aid-filter android:name="A0000005372040" />
+        <aid-filter android:name="A0000005372030" />
+        <aid-filter android:name="A000000004101012" />
+        <aid-filter android:name="D2500000121010" />
+        <aid-filter android:name="A0000000425010" />
+        <aid-filter android:name="A0000000651010" />
+        <aid-filter android:name="A00000011101" />
+    </aid-group>
+</host-apdu-service>

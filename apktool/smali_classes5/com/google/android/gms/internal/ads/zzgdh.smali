@@ -1,0 +1,80 @@
+.class final synthetic Lcom/google/android/gms/internal/ads/zzgdh;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzhbn;
+
+
+# instance fields
+.field private final synthetic zza:Lcom/google/android/gms/internal/ads/zzgdj;
+
+.field private final synthetic zzb:Landroid/content/Context;
+
+.field private final synthetic zzc:Ljava/lang/String;
+
+.field private final synthetic zzd:Landroid/view/View;
+
+
+# direct methods
+.method synthetic constructor <init>(Lcom/google/android/gms/internal/ads/zzgdj;Landroid/content/Context;Ljava/lang/String;Landroid/view/View;Landroid/app/Activity;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzgdh;->zza:Lcom/google/android/gms/internal/ads/zzgdj;
+
+    iput-object p2, p0, Lcom/google/android/gms/internal/ads/zzgdh;->zzb:Landroid/content/Context;
+
+    iput-object p3, p0, Lcom/google/android/gms/internal/ads/zzgdh;->zzc:Ljava/lang/String;
+
+    iput-object p4, p0, Lcom/google/android/gms/internal/ads/zzgdh;->zzd:Landroid/view/View;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic zza(Ljava/lang/Object;)Lcom/google/common/util/concurrent/ListenableFuture;
+    .locals 6
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    move-object v5, p1
+
+    check-cast v5, Ljava/lang/Void;
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzgdh;->zza:Lcom/google/android/gms/internal/ads/zzgdj;
+
+    iget-object v1, p0, Lcom/google/android/gms/internal/ads/zzgdh;->zzb:Landroid/content/Context;
+
+    iget-object v2, p0, Lcom/google/android/gms/internal/ads/zzgdh;->zzc:Ljava/lang/String;
+
+    iget-object v3, p0, Lcom/google/android/gms/internal/ads/zzgdh;->zzd:Landroid/view/View;
+
+    const/4 v4, 0x0
+
+    invoke-virtual/range {v0 .. v5}, Lcom/google/android/gms/internal/ads/zzgdj;->zzi(Landroid/content/Context;Ljava/lang/String;Landroid/view/View;Landroid/app/Activity;Ljava/lang/Void;)Lcom/google/common/util/concurrent/ListenableFuture;
+
+    move-result-object p1
+
+    return-object p1
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="?android:selectableItemBackground" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:clickable="true" android:layout_width="80.0dp" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:id="@id/iv_channel" android:background="@drawable/griver_core_round_white_background" android:padding="10.0dp" android:layout_width="48.0dp" android:layout_height="48.0dp" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="13.0sp" android:textColor="@color/griver_text_color" android:ellipsize="end" android:layout_gravity="center" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:singleLine="true" />
+</rSTe01.cXkVN9.usKwO3>

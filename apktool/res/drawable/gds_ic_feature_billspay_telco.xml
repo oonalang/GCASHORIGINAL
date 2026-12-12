@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_telco__0" android:pathData="M10,8a2,2 0,0 1,2 -2h17.438a3,3 0,0 1,2.458 1.28l5.38,7.687A4,4 0,0 1,38 17.261V40a2,2 0,0 1,-2 2H12a2,2 0,0 1,-2 -2V8z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_telco__1" android:pathData="M17.5,21L30.5,21A1.5,1.5 0,0 1,32 22.5L32,35.5A1.5,1.5 0,0 1,30.5 37L17.5,37A1.5,1.5 0,0 1,16 35.5L16,22.5A1.5,1.5 0,0 1,17.5 21z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_telco__2" android:pathData="M22,37h-2v-4h-4v-2h4v-4h-4v-2h4v-4h2v16z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_telco__3" android:pathData="M28,25h4v2h-4v4h4v2h-4v4h-2V21h2v4z" />
+</vector>

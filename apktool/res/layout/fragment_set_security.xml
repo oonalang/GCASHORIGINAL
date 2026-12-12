@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/ll_setup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:layout_below="@id/rl_title" android:layout_centerHorizontal="true">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="24.0sp" android:textStyle="bold" android:textColor="#ff000000" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_center" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </rSTe01.cXkVN9.usKwO3>
+    <ListView android:id="@id/listView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="15.0dp" android:layout_marginBottom="20.0dp" android:listSelector="@android:color/transparent" android:divider="@null" android:layout_above="@id/ll_bottom_sq" android:layout_below="@id/ll_setup" />
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_bottom_sq" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_alignParentBottom="true">
+        <com.alipay.androidinter.app.safepaybase.widget.CenterTextView android:textSize="12.0sp" android:textColor="#888888" android:id="@id/tv_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:layout_marginRight="40.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="18.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/tv_confirm" android:background="@drawable/sq_confirm_unselected" android:layout_width="match_parent" android:layout_height="47.0dp" android:layout_marginLeft="17.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="17.0dp" android:text="CONFIRM" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.f7WII2>

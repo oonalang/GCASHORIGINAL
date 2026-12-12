@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:id="@id/tv_label" android:layout_width="0.0dp" android:layout_height="wrap_content" android:textAlignment="gravity" android:paddingEnd="5.0dp" app:layout_constraintEnd_toStartOf="@id/tv_value" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintHorizontal_weight="0.45" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Outbound_Tracker_Field_Label" />
+    <rSTe01.cXkVN9.wLlXh5 android:id="@id/tv_value" android:layout_width="0.0dp" android:layout_height="wrap_content" android:textAlignment="gravity" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_weight="0.55" app:layout_constraintStart_toEndOf="@id/tv_label" app:layout_constraintTop_toTopOf="parent" style="@style/Outbound_Tracker_Field_Value" />
+</androidx.constraintlayout.widget.ConstraintLayout>

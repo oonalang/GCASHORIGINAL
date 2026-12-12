@@ -1,0 +1,291 @@
+.class public final Lio/reactivex/rxjava3/internal/jdk8/FlowableFlatMapStream;
+.super Lio/reactivex/rxjava3/core/Flowable;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lio/reactivex/rxjava3/internal/jdk8/FlowableFlatMapStream$FlatMapStreamSubscriber;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        "R:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lio/reactivex/rxjava3/core/Flowable<",
+        "TR;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final f:Lio/reactivex/rxjava3/core/Flowable;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lio/reactivex/rxjava3/core/Flowable<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
+
+.field final g:Lio/reactivex/rxjava3/functions/Function;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lio/reactivex/rxjava3/functions/Function<",
+            "-TT;+",
+            "Lj$/util/stream/Stream<",
+            "+TR;>;>;"
+        }
+    .end annotation
+.end field
+
+.field final h:I
+
+
+# direct methods
+.method public constructor <init>(Lio/reactivex/rxjava3/core/Flowable;Lio/reactivex/rxjava3/functions/Function;I)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lio/reactivex/rxjava3/core/Flowable<",
+            "TT;>;",
+            "Lio/reactivex/rxjava3/functions/Function<",
+            "-TT;+",
+            "Lj$/util/stream/Stream<",
+            "+TR;>;>;I)V"
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Lio/reactivex/rxjava3/core/Flowable;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lio/reactivex/rxjava3/internal/jdk8/FlowableFlatMapStream;->f:Lio/reactivex/rxjava3/core/Flowable;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lio/reactivex/rxjava3/internal/jdk8/FlowableFlatMapStream;->g:Lio/reactivex/rxjava3/functions/Function;
+
+    .line 7
+    .line 8
+    iput p3, p0, Lio/reactivex/rxjava3/internal/jdk8/FlowableFlatMapStream;->h:I
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public static subscribe(Lorg/reactivestreams/Subscriber;Lio/reactivex/rxjava3/functions/Function;I)Lorg/reactivestreams/Subscriber;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            "R:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lorg/reactivestreams/Subscriber<",
+            "-TR;>;",
+            "Lio/reactivex/rxjava3/functions/Function<",
+            "-TT;+",
+            "Lj$/util/stream/Stream<",
+            "+TR;>;>;I)",
+            "Lorg/reactivestreams/Subscriber<",
+            "TT;>;"
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    new-instance v0, Lio/reactivex/rxjava3/internal/jdk8/FlowableFlatMapStream$FlatMapStreamSubscriber;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/rxjava3/internal/jdk8/FlowableFlatMapStream$FlatMapStreamSubscriber;-><init>(Lorg/reactivestreams/Subscriber;Lio/reactivex/rxjava3/functions/Function;I)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+
+# virtual methods
+.method protected subscribeActual(Lorg/reactivestreams/Subscriber;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lorg/reactivestreams/Subscriber<",
+            "-TR;>;)V"
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lio/reactivex/rxjava3/internal/jdk8/FlowableFlatMapStream;->f:Lio/reactivex/rxjava3/core/Flowable;
+
+    .line 2
+    .line 3
+    instance-of v1, v0, Lio/reactivex/rxjava3/functions/Supplier;
+
+    .line 4
+    .line 5
+    if-eqz v1, :cond_3
+
+    .line 6
+    .line 7
+    :try_start_0
+    check-cast v0, Lio/reactivex/rxjava3/functions/Supplier;
+
+    .line 8
+    .line 9
+    invoke-interface {v0}, Lio/reactivex/rxjava3/functions/Supplier;->get()Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    if-eqz v0, :cond_1
+
+    .line 14
+    .line 15
+    iget-object v1, p0, Lio/reactivex/rxjava3/internal/jdk8/FlowableFlatMapStream;->g:Lio/reactivex/rxjava3/functions/Function;
+
+    .line 16
+    .line 17
+    invoke-interface {v1, v0}, Lio/reactivex/rxjava3/functions/Function;->apply(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v0
+
+    .line 21
+    const-string v1, "The mapper returned a null Stream"
+
+    .line 22
+    .line 23
+    invoke-static {v0, v1}, Lj$/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    .line 26
+    check-cast v0, Lj$/util/stream/Stream;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 27
+    .line 28
+    goto :goto_1
+
+    .line 29
+    :catchall_0
+    move-exception v0
+
+    .line 30
+    goto :goto_2
+
+    .line 31
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 32
+    :goto_1
+    if-eqz v0, :cond_2
+
+    .line 33
+    .line 34
+    invoke-static {p1, v0}, Lio/reactivex/rxjava3/internal/jdk8/FlowableFromStream;->subscribeStream(Lorg/reactivestreams/Subscriber;Lj$/util/stream/Stream;)V
+
+    .line 35
+    .line 36
+    .line 37
+    return-void
+
+    .line 38
+    :cond_2
+    invoke-static {p1}, Lio/reactivex/rxjava3/internal/subscriptions/EmptySubscription;->complete(Lorg/reactivestreams/Subscriber;)V
+
+    .line 39
+    .line 40
+    .line 41
+    return-void
+
+    .line 42
+    :goto_2
+    invoke-static {v0}, Lio/reactivex/rxjava3/exceptions/Exceptions;->throwIfFatal(Ljava/lang/Throwable;)V
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-static {v0, p1}, Lio/reactivex/rxjava3/internal/subscriptions/EmptySubscription;->error(Ljava/lang/Throwable;Lorg/reactivestreams/Subscriber;)V
+
+    .line 46
+    .line 47
+    .line 48
+    return-void
+
+    .line 49
+    :cond_3
+    iget-object v1, p0, Lio/reactivex/rxjava3/internal/jdk8/FlowableFlatMapStream;->g:Lio/reactivex/rxjava3/functions/Function;
+
+    .line 50
+    .line 51
+    iget v2, p0, Lio/reactivex/rxjava3/internal/jdk8/FlowableFlatMapStream;->h:I
+
+    .line 52
+    .line 53
+    invoke-static {p1, v1, v2}, Lio/reactivex/rxjava3/internal/jdk8/FlowableFlatMapStream;->subscribe(Lorg/reactivestreams/Subscriber;Lio/reactivex/rxjava3/functions/Function;I)Lorg/reactivestreams/Subscriber;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p1
+
+    .line 57
+    invoke-virtual {v0, p1}, Lio/reactivex/rxjava3/core/Flowable;->subscribe(Lorg/reactivestreams/Subscriber;)V
+
+    .line 58
+    .line 59
+    .line 60
+    return-void
+.end method

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h48v48h-48z" />
+        <path android:fillColor="#002cca" android:pathData="M18.034,42.049C19.2,42.049 20.146,41.103 20.146,39.937C20.146,38.77 19.2,37.825 18.034,37.825C16.867,37.825 15.922,38.77 15.922,39.937C15.922,41.103 16.867,42.049 18.034,42.049Z" />
+        <path android:fillColor="#002cca" android:pathData="M29.938,42.049C31.104,42.049 32.05,41.103 32.05,39.937C32.05,38.77 31.104,37.825 29.938,37.825C28.771,37.825 27.826,38.77 27.826,39.937C27.826,41.103 28.771,42.049 29.938,42.049Z" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_travel__0" android:pathData="M17.089,14.017L30.913,14.017A3.072,3.072 0,0 1,33.985 17.089L33.985,36.865A3.072,3.072 0,0 1,30.913 39.937L17.089,39.937A3.072,3.072 0,0 1,14.017 36.865L14.017,17.089A3.072,3.072 0,0 1,17.089 14.017z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_travel__1" android:pathData="M22.013,19.969H18.278C17.613,19.969 17.074,20.567 17.074,21.304V27.849C17.074,28.587 17.613,29.185 18.278,29.185H22.013C22.678,29.185 23.218,28.587 23.218,27.849V21.304C23.218,20.567 22.678,19.969 22.013,19.969Z" android:strokeAlpha="0.7" android:fillAlpha="0.7" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_travel__2" android:pathData="M22.194,31.105H18.098C17.532,31.105 17.074,31.565 17.074,32.133V32.956C17.074,33.524 17.532,33.985 18.098,33.985H22.194C22.759,33.985 23.218,33.524 23.218,32.956V32.133C23.218,31.565 22.759,31.105 22.194,31.105Z" android:strokeAlpha="0.7" android:fillAlpha="0.7" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_travel__3" android:pathData="M27.826,26.113C29.522,26.113 30.898,24.737 30.898,23.041C30.898,21.344 29.522,19.969 27.826,19.969C26.129,19.969 24.754,21.344 24.754,23.041C24.754,24.737 26.129,26.113 27.826,26.113Z" android:strokeAlpha="0.7" android:fillAlpha="0.7" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_travel__4" android:pathData="M25.632,29.377H30.019C30.754,29.377 31.163,30.215 30.704,30.781L28.365,33.66C27.999,34.111 27.296,34.089 26.961,33.616L24.914,30.736C24.507,30.164 24.923,29.377 25.633,29.377H25.632Z" android:strokeAlpha="0.7" android:fillAlpha="0.7" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_travel__5" android:pathData="M15.921,9.6C15.921,8.752 16.609,8.064 17.457,8.064H30.513C31.361,8.064 32.049,8.752 32.049,9.6V10.368C32.049,11.216 31.361,11.904 30.513,11.904H17.457C16.609,11.904 15.921,11.216 15.921,10.368V9.6Z" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_travel__6" android:pathData="M19.185,14.016V9.216C19.185,8.686 19.615,8.256 20.145,8.256C20.675,8.256 21.105,8.686 21.105,9.216V14.016C21.105,14.546 20.675,14.976 20.145,14.976C19.615,14.976 19.185,14.546 19.185,14.016Z" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_travel__7" android:pathData="M26.865,14.016V9.216C26.865,8.686 27.295,8.256 27.825,8.256C28.355,8.256 28.785,8.686 28.785,9.216V14.016C28.785,14.546 28.355,14.976 27.825,14.976C27.295,14.976 26.865,14.546 26.865,14.016Z" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_travel__8" android:pathData="M19.185,14.016H28.785V16.128C28.785,16.552 28.441,16.896 28.017,16.896H19.953C19.529,16.896 19.185,16.552 19.185,16.128V14.016Z" />
+    </group>
+</vector>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:gravity="center_vertical" android:background="@drawable/griver_image_bucket_item_bg" android:layout_width="match_parent" android:layout_height="@dimen/griver_image_albumitem_height" android:paddingStart="16.0dp" android:paddingEnd="26.599976dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/rl_photo" android:layout_width="85.0dp" android:layout_height="85.0dp" android:layout_centerVertical="true">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_album_bg" android:background="@drawable/griver_image_album_item_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" />
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_album" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="5.0dp" android:scaleType="centerCrop" android:layout_marginEnd="5.0dp" />
+    </rSTe01.cXkVN9.f7WII2>
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" android:layout_toEndOf="@id/rl_photo">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="17.0sp" android:textColor="@android:color/black" android:id="@id/tv_album_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="13.0sp" android:id="@id/tv_album_count" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_selected" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/griver_image_album_selected" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</rSTe01.cXkVN9.f7WII2>

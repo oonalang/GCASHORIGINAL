@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.aV9mm2 android:layout_gravity="center" android:id="@id/progress" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="20.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/message" android:layout_width="match_parent" android:layout_height="match_parent" />
+</rSTe01.cXkVN9.usKwO3>

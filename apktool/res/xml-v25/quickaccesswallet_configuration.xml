@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quickaccesswallet-service android:targetActivity="@string/antelopQuickAccessCardListActivity" android:settingsActivity="@string/antelopQuickAccessWalletSettingsActivity" android:shortcutShortLabel="@string/antelopQuickAccessWalletShortWalletDescription" android:shortcutLongLabel="@string/antelopQuickAccessWalletEmptyWalletDescription"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

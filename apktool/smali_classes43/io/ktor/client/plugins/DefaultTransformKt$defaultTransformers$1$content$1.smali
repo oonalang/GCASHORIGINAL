@@ -1,0 +1,195 @@
+.class public final Lio/ktor/client/plugins/DefaultTransformKt$defaultTransformers$1$content$1;
+.super Lio/ktor/http/content/OutgoingContent$ByteArrayContent;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lio/ktor/client/plugins/DefaultTransformKt$defaultTransformers$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000!\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0012\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0010\t\n\u0002\u0008\u0006*\u0001\u0000\u0008\n\u0018\u00002\u00020\u0001J\u000f\u0010\u0003\u001a\u00020\u0002H\u0016\u00a2\u0006\u0004\u0008\u0003\u0010\u0004R\u001a\u0010\n\u001a\u00020\u00058\u0016X\u0096\u0004\u00a2\u0006\u000c\n\u0004\u0008\u0006\u0010\u0007\u001a\u0004\u0008\u0008\u0010\tR\u001a\u0010\u0010\u001a\u00020\u000b8\u0016X\u0096\u0004\u00a2\u0006\u000c\n\u0004\u0008\u000c\u0010\r\u001a\u0004\u0008\u000e\u0010\u000f\u00a8\u0006\u0011"
+    }
+    d2 = {
+        "io/ktor/client/plugins/DefaultTransformKt$defaultTransformers$1$content$1",
+        "Lio/ktor/http/content/OutgoingContent$ByteArrayContent;",
+        "",
+        "bytes",
+        "()[B",
+        "Lio/ktor/http/ContentType;",
+        "b",
+        "Lio/ktor/http/ContentType;",
+        "getContentType",
+        "()Lio/ktor/http/ContentType;",
+        "contentType",
+        "",
+        "c",
+        "J",
+        "getContentLength",
+        "()Ljava/lang/Long;",
+        "contentLength",
+        "ktor-client-core"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x1,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field private final b:Lio/ktor/http/ContentType;
+
+.field private final c:J
+
+.field final synthetic d:Ljava/lang/Object;
+
+
+# direct methods
+.method constructor <init>(Lio/ktor/http/ContentType;Ljava/lang/Object;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput-object p2, p0, Lio/ktor/client/plugins/DefaultTransformKt$defaultTransformers$1$content$1;->d:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Lio/ktor/http/content/OutgoingContent$ByteArrayContent;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    if-nez p1, :cond_1
+
+    .line 7
+    .line 8
+    sget-object p1, Lio/ktor/http/ContentType$Application;->INSTANCE:Lio/ktor/http/ContentType$Application;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Lio/ktor/http/ContentType$Application;->getOctetStream()Lio/ktor/http/ContentType;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    :cond_1
+    iput-object p1, p0, Lio/ktor/client/plugins/DefaultTransformKt$defaultTransformers$1$content$1;->b:Lio/ktor/http/ContentType;
+
+    .line 15
+    .line 16
+    check-cast p2, [B
+
+    .line 17
+    .line 18
+    array-length p1, p2
+
+    .line 19
+    int-to-long p1, p1
+
+    .line 20
+    iput-wide p1, p0, Lio/ktor/client/plugins/DefaultTransformKt$defaultTransformers$1$content$1;->c:J
+
+    .line 21
+    .line 22
+    return-void
+.end method
+
+
+# virtual methods
+.method public bytes()[B
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lio/ktor/client/plugins/DefaultTransformKt$defaultTransformers$1$content$1;->d:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, [B
+
+    .line 4
+    .line 5
+    return-object v0
+.end method
+
+.method public getContentLength()Ljava/lang/Long;
+    .locals 2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-wide v0, p0, Lio/ktor/client/plugins/DefaultTransformKt$defaultTransformers$1$content$1;->c:J
+
+    .line 2
+    .line 3
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public getContentType()Lio/ktor/http/ContentType;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lio/ktor/client/plugins/DefaultTransformKt$defaultTransformers$1$content$1;->b:Lio/ktor/http/ContentType;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

@@ -1,0 +1,45 @@
+.class public final Lkotlin/collections/ArraysKt;
+.super Lkotlin/collections/ArraysKt___ArraysKt;
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "kotlin/collections/d",
+        "kotlin/collections/e",
+        "kotlin/collections/ArraysKt___ArraysJvmKt",
+        "kotlin/collections/ArraysKt___ArraysKt"
+    }
+    d2 = {}
+    k = 0x4
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x31
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Lkotlin/collections/ArraysKt___ArraysKt;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/action_sheet_dialog" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/griver_core_main_text_color" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_title" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="50.0dp" android:maxLines="2" android:paddingHorizontal="20.0dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_actionsheet" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</rSTe01.cXkVN9.usKwO3>

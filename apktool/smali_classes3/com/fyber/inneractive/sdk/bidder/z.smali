@@ -1,0 +1,38 @@
+.class public final Lcom/fyber/inneractive/sdk/bidder/z;
+.super Lcom/fyber/inneractive/sdk/protobuf/t0;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/fyber/inneractive/sdk/protobuf/e2;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {}, Lcom/fyber/inneractive/sdk/bidder/TokenParametersOuterClass$TokenParameters$NullableString;->access$5400()Lcom/fyber/inneractive/sdk/bidder/TokenParametersOuterClass$TokenParameters$NullableString;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-direct {p0, v0}, Lcom/fyber/inneractive/sdk/protobuf/t0;-><init>(Lcom/fyber/inneractive/sdk/protobuf/z0;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method

@@ -1,0 +1,44 @@
+{
+  ConstraintSets: {
+    start: {
+      header: {
+        top: ['parent', 'top'],
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+      },
+      form: {
+        top: ['header', 'bottom'],
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+      },
+      button: {
+        top: ['form', 'bottom'],
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+      }
+    },
+    end: {
+      header: {
+        bottom: ['parent', 'top'],
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+      },
+      form: {
+        top: ['parent', 'top'],
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+      },
+      button: {
+        top: ['form', 'bottom'],
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+      }
+    }
+  },
+  Transitions: {
+    default: {
+      from: 'start',
+      to: 'end'
+    }
+  }
+}

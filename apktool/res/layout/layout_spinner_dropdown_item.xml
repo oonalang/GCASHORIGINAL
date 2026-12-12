@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wx2AJ2 android:id="@id/tvSpinnerItem" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Item" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Header" />
+    <rSTe01.cXkVN9.q69WT0 android:background="@color/bg_0011" android:layout_width="match_parent" android:layout_height="1.0dp" />
+</rSTe01.cXkVN9.usKwO3>

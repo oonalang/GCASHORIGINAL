@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/apx_survey_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/apx_survey_request_layout" />
+    <com.apxor.androidsdk.plugins.survey.views.ApxScrollView android:id="@id/apx_survey_scroll" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/apx_main_fragment" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.apxor.androidsdk.plugins.survey.views.ApxScrollView>
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/apx_survey_thank_you_msg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</rSTe01.cXkVN9.usKwO3>

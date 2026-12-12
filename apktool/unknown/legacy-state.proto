@@ -1,0 +1,33 @@
+syntax = "proto3";
+package state_proto.v1;
+option java_package = "com.contentsquare.proto.state.v1";
+
+import "google/protobuf/timestamp.proto";
+
+message LegacyHeapSdkState {
+    string env_id = 1;
+    optional string user_id = 2;
+    optional string identity = 3;
+    map<string, Value> properties = 4;
+
+    SessionOrPageviewInfo session_info = 8;
+    SessionOrPageviewInfo unattributed_pageview_info = 9;
+    google.protobuf.Timestamp session_expiration_date = 10;
+
+    optional ApplicationInfo last_observed_version = 7;
+
+    message Value {
+        string string = 1;
+    }
+
+    message SessionOrPageviewInfo {
+        string id = 1;
+        google.protobuf.Timestamp time = 2;
+    }
+
+    message ApplicationInfo {
+        optional string name = 1;
+        optional string identifier = 2;
+        optional string version_string = 3;
+    }
+}

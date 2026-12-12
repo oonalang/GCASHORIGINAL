@@ -1,0 +1,747 @@
+.class public final Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Landroidx/compose/material3/ExitAlwaysScrollBehavior;-><init>(Landroidx/compose/material3/BottomAppBarState;Landroidx/compose/animation/core/AnimationSpec;Landroidx/compose/animation/core/DecayAnimationSpec;Lkotlin/jvm/functions/Function0;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000#\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0003*\u0001\u0000\u0008\n\u0018\u00002\u00020\u0001J\'\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u00032\u0006\u0010\u0005\u001a\u00020\u00032\u0006\u0010\u0006\u001a\u00020\u0007H\u0016\u00a2\u0006\u0004\u0008\u0008\u0010\tJ \u0010\n\u001a\u00020\u000b2\u0006\u0010\u0004\u001a\u00020\u000b2\u0006\u0010\u0005\u001a\u00020\u000bH\u0096@\u00a2\u0006\u0004\u0008\u000c\u0010\r\u00a8\u0006\u000e"
+    }
+    d2 = {
+        "androidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1",
+        "Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;",
+        "onPostScroll",
+        "Landroidx/compose/ui/geometry/Offset;",
+        "consumed",
+        "available",
+        "source",
+        "Landroidx/compose/ui/input/nestedscroll/NestedScrollSource;",
+        "onPostScroll-DzOQY0M",
+        "(JJI)J",
+        "onPostFling",
+        "Landroidx/compose/ui/unit/Velocity;",
+        "onPostFling-RZ2iAVY",
+        "(JJLkotlin/coroutines/Continuation;)Ljava/lang/Object;",
+        "material3"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x0,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/SourceDebugExtension;
+    value = {
+        "SMAP\nAppBar.kt\nKotlin\n*S Kotlin\n*F\n+ 1 AppBar.kt\nandroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1\n+ 2 Offset.kt\nandroidx/compose/ui/geometry/Offset\n+ 3 InlineClassHelper.kt\nandroidx/compose/ui/util/InlineClassHelperKt\n+ 4 InlineClassHelper.jvm.kt\nandroidx/compose/ui/util/InlineClassHelper_jvmKt\n*L\n1#1,3517:1\n69#2:3518\n69#2:3521\n70#3:3519\n70#3:3522\n22#4:3520\n22#4:3523\n*S KotlinDebug\n*F\n+ 1 AppBar.kt\nandroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1\n*L\n2380#1:3518\n2381#1:3521\n2380#1:3519\n2381#1:3522\n2380#1:3520\n2381#1:3523\n*E\n"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+
+# direct methods
+.method constructor <init>(Landroidx/compose/material3/ExitAlwaysScrollBehavior;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput-object p1, p0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;->e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public onPostFling-RZ2iAVY(JJLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 8
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(JJ",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Landroidx/compose/ui/unit/Velocity;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    instance-of v0, p5, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_1
+
+    .line 4
+    .line 5
+    move-object v0, p5
+
+    .line 6
+    check-cast v0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;
+
+    .line 7
+    .line 8
+    iget v1, v0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;->label:I
+
+    .line 9
+    .line 10
+    const/high16 v2, -0x80000000
+
+    .line 11
+    .line 12
+    and-int v3, v1, v2
+
+    .line 13
+    .line 14
+    if-eqz v3, :cond_1
+
+    .line 15
+    .line 16
+    sub-int/2addr v1, v2
+
+    .line 17
+    iput v1, v0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;->label:I
+
+    .line 18
+    .line 19
+    :goto_1
+    move-object v6, v0
+
+    .line 20
+    goto :goto_2
+
+    .line 21
+    :cond_1
+    new-instance v0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;
+
+    .line 22
+    .line 23
+    invoke-direct {v0, p0, p5}, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;-><init>(Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;Lkotlin/coroutines/Continuation;)V
+
+    .line 24
+    .line 25
+    .line 26
+    goto :goto_1
+
+    .line 27
+    :goto_2
+    iget-object p5, v6, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;->result:Ljava/lang/Object;
+
+    .line 28
+    .line 29
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    iget v1, v6, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;->label:I
+
+    .line 34
+    .line 35
+    const/4 v7, 0x2
+
+    .line 36
+    const/4 v2, 0x1
+
+    .line 37
+    if-eqz v1, :cond_4
+
+    .line 38
+    .line 39
+    if-eq v1, v2, :cond_3
+
+    .line 40
+    .line 41
+    if-ne v1, v7, :cond_2
+
+    .line 42
+    .line 43
+    iget-wide p1, v6, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;->J$0:J
+
+    .line 44
+    .line 45
+    invoke-static {p5}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 46
+    .line 47
+    .line 48
+    move-object v1, p0
+
+    .line 49
+    goto/16 :goto_6
+
+    .line 50
+    .line 51
+    :cond_2
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 52
+    .line 53
+    const-string p2, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 54
+    .line 55
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 56
+    .line 57
+    .line 58
+    throw p1
+
+    .line 59
+    :cond_3
+    iget-wide p3, v6, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;->J$0:J
+
+    .line 60
+    .line 61
+    invoke-static {p5}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 62
+    .line 63
+    .line 64
+    move-object v1, p0
+
+    .line 65
+    goto :goto_4
+
+    .line 66
+    :cond_4
+    invoke-static {p5}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 67
+    .line 68
+    .line 69
+    invoke-static {p3, p4}, Landroidx/compose/ui/unit/Velocity;->getY-impl(J)F
+
+    .line 70
+    .line 71
+    .line 72
+    move-result p5
+
+    .line 73
+    const/4 v1, 0x0
+
+    .line 74
+    cmpl-float p5, p5, v1
+
+    .line 75
+    .line 76
+    if-lez p5, :cond_6
+
+    .line 77
+    .line 78
+    iget-object p5, p0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;->e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+    .line 79
+    .line 80
+    invoke-virtual {p5}, Landroidx/compose/material3/ExitAlwaysScrollBehavior;->getState()Landroidx/compose/material3/BottomAppBarState;
+
+    .line 81
+    .line 82
+    .line 83
+    move-result-object p5
+
+    .line 84
+    invoke-interface {p5}, Landroidx/compose/material3/BottomAppBarState;->getHeightOffset()F
+
+    .line 85
+    .line 86
+    .line 87
+    move-result p5
+
+    .line 88
+    cmpg-float p5, p5, v1
+
+    .line 89
+    .line 90
+    if-nez p5, :cond_5
+
+    .line 91
+    .line 92
+    goto :goto_3
+
+    .line 93
+    :cond_5
+    iget-object p5, p0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;->e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+    .line 94
+    .line 95
+    invoke-virtual {p5}, Landroidx/compose/material3/ExitAlwaysScrollBehavior;->getState()Landroidx/compose/material3/BottomAppBarState;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object p5
+
+    .line 99
+    invoke-interface {p5}, Landroidx/compose/material3/BottomAppBarState;->getHeightOffset()F
+
+    .line 100
+    .line 101
+    .line 102
+    move-result p5
+
+    .line 103
+    iget-object v3, p0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;->e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+    .line 104
+    .line 105
+    invoke-virtual {v3}, Landroidx/compose/material3/ExitAlwaysScrollBehavior;->getState()Landroidx/compose/material3/BottomAppBarState;
+
+    .line 106
+    .line 107
+    .line 108
+    move-result-object v3
+
+    .line 109
+    invoke-interface {v3}, Landroidx/compose/material3/BottomAppBarState;->getHeightOffsetLimit()F
+
+    .line 110
+    .line 111
+    .line 112
+    move-result v3
+
+    .line 113
+    cmpg-float p5, p5, v3
+
+    .line 114
+    .line 115
+    if-nez p5, :cond_6
+
+    .line 116
+    .line 117
+    :goto_3
+    iget-object p5, p0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;->e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+    .line 118
+    .line 119
+    invoke-virtual {p5}, Landroidx/compose/material3/ExitAlwaysScrollBehavior;->getState()Landroidx/compose/material3/BottomAppBarState;
+
+    .line 120
+    .line 121
+    .line 122
+    move-result-object p5
+
+    .line 123
+    invoke-interface {p5, v1}, Landroidx/compose/material3/BottomAppBarState;->setContentOffset(F)V
+
+    .line 124
+    .line 125
+    .line 126
+    :cond_6
+    iput-wide p3, v6, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;->J$0:J
+
+    .line 127
+    .line 128
+    iput v2, v6, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;->label:I
+
+    .line 129
+    .line 130
+    move-object v1, p0
+
+    .line 131
+    move-wide v2, p1
+
+    .line 132
+    move-wide v4, p3
+
+    .line 133
+    invoke-static/range {v1 .. v6}, Landroidx/compose/ui/input/nestedscroll/a;->a(Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;JJLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    .line 134
+    .line 135
+    .line 136
+    move-result-object p5
+
+    .line 137
+    if-ne p5, v0, :cond_7
+
+    .line 138
+    .line 139
+    goto :goto_5
+
+    .line 140
+    :cond_7
+    move-wide p3, v4
+
+    .line 141
+    :goto_4
+    check-cast p5, Landroidx/compose/ui/unit/Velocity;
+
+    .line 142
+    .line 143
+    invoke-virtual {p5}, Landroidx/compose/ui/unit/Velocity;->unbox-impl()J
+
+    .line 144
+    .line 145
+    .line 146
+    move-result-wide p1
+
+    .line 147
+    iget-object p5, v1, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;->e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+    .line 148
+    .line 149
+    invoke-virtual {p5}, Landroidx/compose/material3/ExitAlwaysScrollBehavior;->getState()Landroidx/compose/material3/BottomAppBarState;
+
+    .line 150
+    .line 151
+    .line 152
+    move-result-object p5
+
+    .line 153
+    invoke-static {p3, p4}, Landroidx/compose/ui/unit/Velocity;->getY-impl(J)F
+
+    .line 154
+    .line 155
+    .line 156
+    move-result p3
+
+    .line 157
+    iget-object p4, v1, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;->e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+    .line 158
+    .line 159
+    invoke-virtual {p4}, Landroidx/compose/material3/ExitAlwaysScrollBehavior;->getFlingAnimationSpec()Landroidx/compose/animation/core/DecayAnimationSpec;
+
+    .line 160
+    .line 161
+    .line 162
+    move-result-object p4
+
+    .line 163
+    iget-object v2, v1, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;->e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+    .line 164
+    .line 165
+    invoke-virtual {v2}, Landroidx/compose/material3/ExitAlwaysScrollBehavior;->getSnapAnimationSpec()Landroidx/compose/animation/core/AnimationSpec;
+
+    .line 166
+    .line 167
+    .line 168
+    move-result-object v2
+
+    .line 169
+    iput-wide p1, v6, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;->J$0:J
+
+    .line 170
+    .line 171
+    iput v7, v6, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1$onPostFling$1;->label:I
+
+    .line 172
+    .line 173
+    invoke-static {p5, p3, p4, v2, v6}, Landroidx/compose/material3/AppBarKt;->access$settleAppBarBottom(Landroidx/compose/material3/BottomAppBarState;FLandroidx/compose/animation/core/DecayAnimationSpec;Landroidx/compose/animation/core/AnimationSpec;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    .line 174
+    .line 175
+    .line 176
+    move-result-object p5
+
+    .line 177
+    if-ne p5, v0, :cond_8
+
+    .line 178
+    .line 179
+    :goto_5
+    return-object v0
+
+    .line 180
+    :cond_8
+    :goto_6
+    check-cast p5, Landroidx/compose/ui/unit/Velocity;
+
+    .line 181
+    .line 182
+    invoke-virtual {p5}, Landroidx/compose/ui/unit/Velocity;->unbox-impl()J
+
+    .line 183
+    .line 184
+    .line 185
+    move-result-wide p3
+
+    .line 186
+    invoke-static {p1, p2, p3, p4}, Landroidx/compose/ui/unit/Velocity;->plus-AH228Gc(JJ)J
+
+    .line 187
+    .line 188
+    .line 189
+    move-result-wide p1
+
+    .line 190
+    invoke-static {p1, p2}, Landroidx/compose/ui/unit/Velocity;->box-impl(J)Landroidx/compose/ui/unit/Velocity;
+
+    .line 191
+    .line 192
+    .line 193
+    move-result-object p1
+
+    .line 194
+    return-object p1
+.end method
+
+.method public onPostScroll-DzOQY0M(JJI)J
+    .locals 2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object p3, p0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;->e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+    .line 2
+    .line 3
+    invoke-virtual {p3}, Landroidx/compose/material3/ExitAlwaysScrollBehavior;->a()Lkotlin/jvm/functions/Function0;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p3
+
+    .line 7
+    invoke-interface {p3}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p3
+
+    .line 11
+    check-cast p3, Ljava/lang/Boolean;
+
+    .line 12
+    .line 13
+    invoke-virtual {p3}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p3
+
+    .line 17
+    if-nez p3, :cond_1
+
+    .line 18
+    .line 19
+    sget-object p1, Landroidx/compose/ui/geometry/Offset;->Companion:Landroidx/compose/ui/geometry/Offset$Companion;
+
+    .line 20
+    .line 21
+    invoke-virtual {p1}, Landroidx/compose/ui/geometry/Offset$Companion;->getZero-F1C5BW0()J
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-wide p1
+
+    .line 25
+    return-wide p1
+
+    .line 26
+    :cond_1
+    iget-object p3, p0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;->e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+    .line 27
+    .line 28
+    invoke-virtual {p3}, Landroidx/compose/material3/ExitAlwaysScrollBehavior;->getState()Landroidx/compose/material3/BottomAppBarState;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p3
+
+    .line 32
+    invoke-interface {p3}, Landroidx/compose/material3/BottomAppBarState;->getContentOffset()F
+
+    .line 33
+    .line 34
+    .line 35
+    move-result p4
+
+    .line 36
+    const-wide v0, 0xffffffffL
+
+    .line 37
+    .line 38
+    .line 39
+    .line 40
+    .line 41
+    and-long/2addr p1, v0
+
+    .line 42
+    long-to-int p1, p1
+
+    .line 43
+    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 44
+    .line 45
+    .line 46
+    move-result p2
+
+    .line 47
+    add-float/2addr p4, p2
+
+    .line 48
+    invoke-interface {p3, p4}, Landroidx/compose/material3/BottomAppBarState;->setContentOffset(F)V
+
+    .line 49
+    .line 50
+    .line 51
+    iget-object p2, p0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;->e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+    .line 52
+    .line 53
+    invoke-virtual {p2}, Landroidx/compose/material3/ExitAlwaysScrollBehavior;->getState()Landroidx/compose/material3/BottomAppBarState;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p2
+
+    .line 57
+    iget-object p3, p0, Landroidx/compose/material3/ExitAlwaysScrollBehavior$nestedScrollConnection$1;->e:Landroidx/compose/material3/ExitAlwaysScrollBehavior;
+
+    .line 58
+    .line 59
+    invoke-virtual {p3}, Landroidx/compose/material3/ExitAlwaysScrollBehavior;->getState()Landroidx/compose/material3/BottomAppBarState;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object p3
+
+    .line 63
+    invoke-interface {p3}, Landroidx/compose/material3/BottomAppBarState;->getHeightOffset()F
+
+    .line 64
+    .line 65
+    .line 66
+    move-result p3
+
+    .line 67
+    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 68
+    .line 69
+    .line 70
+    move-result p1
+
+    .line 71
+    add-float/2addr p3, p1
+
+    .line 72
+    invoke-interface {p2, p3}, Landroidx/compose/material3/BottomAppBarState;->setHeightOffset(F)V
+
+    .line 73
+    .line 74
+    .line 75
+    sget-object p1, Landroidx/compose/ui/geometry/Offset;->Companion:Landroidx/compose/ui/geometry/Offset$Companion;
+
+    .line 76
+    .line 77
+    invoke-virtual {p1}, Landroidx/compose/ui/geometry/Offset$Companion;->getZero-F1C5BW0()J
+
+    .line 78
+    .line 79
+    .line 80
+    move-result-wide p1
+
+    .line 81
+    return-wide p1
+.end method
+
+.method public synthetic onPreFling-QWom1Mo(JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p0, p1, p2, p3}, Landroidx/compose/ui/input/nestedscroll/a;->c(Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public synthetic onPreScroll-OzD1aCk(JI)J
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p0, p1, p2, p3}, Landroidx/compose/ui/input/nestedscroll/a;->d(Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;JI)J
+
+    move-result-wide p1
+
+    return-wide p1
+.end method

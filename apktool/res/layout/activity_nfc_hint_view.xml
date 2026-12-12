@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:layout_gravity="bottom" android:background="#80000000" android:layout_width="match_parent" android:layout_height="match_parent" android:filterTouchesWhenObscured="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/dialog_content" android:background="@android:color/white" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <rSTe01.cXkVN9.usKwO3 android:id="@id/cancel" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+            <rSTe01.cXkVN9.yVD4b0 android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/znfc_close" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/znfc_divider" android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_below="@id/cancel" />
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/nfc_icon" android:layout_width="130.0dp" android:layout_height="150.0dp" android:layout_marginTop="20.0dp" android:src="@drawable/znfc_prepare" android:layout_below="@id/znfc_divider" android:layout_centerHorizontal="true" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="18.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/dialog_content_title" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="Please prepare to begin NFC Recognition" android:layout_below="@id/nfc_icon" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0sp" android:textColor="#ffaaaaaa" android:gravity="center" android:id="@id/nfc_hint" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="Hold your passport near this phone, And then hold on still..." android:layout_below="@id/dialog_content_title" />
+        <rSTe01.cXkVN9.aV9mm2 android:layout_gravity="center" android:id="@id/progress_bar_h" android:visibility="invisible" android:layout_width="300.0dp" android:layout_height="8.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="30.0dp" android:max="100" android:progressDrawable="@drawable/znfc_progress_bar_bg" android:layout_below="@id/nfc_hint" android:layout_centerHorizontal="true" style="?android:progressBarStyleHorizontal" />
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.f7WII2>

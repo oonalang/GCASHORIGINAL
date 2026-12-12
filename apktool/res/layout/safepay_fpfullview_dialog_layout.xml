@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@drawable/safepay_fp_dialog_bg" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:minWidth="10000.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="221.0dp">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="47.0dp">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <rSTe01.cXkVN9.yVD4b0 android:textColor="#999999" android:gravity="center" android:layout_gravity="left|center" android:id="@id/safepay_fpfullview_dialog_cancel" android:background="#ffffff" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/safepay_close" />
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0dp" android:textColor="#1284e6" android:gravity="center" android:layout_gravity="right|center" android:id="@id/safepay_fpfullview_dialog_pwd" android:background="#ffffff" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/safepay_fp_to_pwd" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.q69WT0 android:background="#dddddd" android:layout_width="match_parent" android:layout_height="0.30000007dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0dp" android:textColor="#333333" android:gravity="center" android:id="@id/safepay_fpfullview_dialog_tips" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.usKwO3>

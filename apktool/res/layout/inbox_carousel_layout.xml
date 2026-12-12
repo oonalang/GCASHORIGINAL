@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:id="@id/carousel_message_relative_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:id="@id/body_linear_layout" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/carousel_linear_layout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.clevertap.android.sdk.inbox.CTCarouselViewPager android:id="@id/image_carousel_viewpager" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="horizontal" android:id="@id/sliderDots" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <rSTe01.cXkVN9.usKwO3 android:layout_gravity="end" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-20.0dp">
+                <rSTe01.cXkVN9.wLlXh5 android:textColor="@android:color/darker_gray" android:gravity="end" android:id="@id/carousel_timestamp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:text="timestamp" android:layout_marginEnd="5.0dp" />
+                <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center" android:id="@id/read_circle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" android:src="@drawable/ct_read_circle" android:layout_marginEnd="20.0dp" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.f7WII2>

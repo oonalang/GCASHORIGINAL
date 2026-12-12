@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_product_gigs__0" android:pathData="M13.327,15H18c2,0 3,1.5 4.3,3 0.734,0.847 12.4,13.96 12.4,13.96s0.3,0.7 -0.7,2.04c0,0 -0.919,1.47 -2.523,0.886 0,0 -0.775,2.293 -2.839,1.529 0,0 -0.677,1.237 -1.695,1.364s-1.827,-0.306 -2.408,-0.826c0,0 -0.999,1.463 -2.617,0.93 0,0 -1.43,-0.654 -3.725,-2.912 0,0 -3.5,-2.731 -4.866,-3.471C11.96,30.76 6,31 6,31V15.005L13.327,15Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gigs__1" android:pathData="M33.158,15.067c-2.684,0 -4.405,-0.042 -5.449,-0.422 0,0 -2.102,-0.607 -3.146,-0.637 0,0 -2.118,-0.238 -3.903,1.837l-4.55,4.513S14.5,22 15.58,23.661c0,0 1.45,1.888 4.092,0l4.206,-3.876L34.73,32c2.205,-1.388 5.632,-1.059 7.27,-1.059V15.067h-8.842Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gigs__2" android:pathData="M34.698,31.96v0.004l-2.685,-3.023 2.685,3.02Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gigs__3" android:pathData="M20.491,16.012c0.628,0.553 1.184,1.27 1.807,1.989 0.147,0.17 0.734,0.83 1.576,1.78l-4.202,3.88c-2.642,1.887 -4.092,0 -4.092,0 -1.073,-1.65 0.507,-3.28 0.53,-3.303l4.381,-4.346Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gigs__4" android:pathData="M38.915,13L41.085,13A0.915,0.915 0,0 1,42 13.915L42,32.085A0.915,0.915 0,0 1,41.085 33L38.915,33A0.915,0.915 0,0 1,38 32.085L38,13.915A0.915,0.915 0,0 1,38.915 13z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gigs__5" android:pathData="M42.002,15.066v15.875c-0.93,0 -2.438,-0.106 -3.97,0.057V15.066h3.97Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gigs__6" android:pathData="M6.8,13L9.2,13A0.8,0.8 0,0 1,10 13.8L10,32.2A0.8,0.8 0,0 1,9.2 33L6.8,33A0.8,0.8 0,0 1,6 32.2L6,13.8A0.8,0.8 0,0 1,6.8 13z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gigs__7" android:pathData="M10.016,30.999a57.377,57.377 0,0 0,-4 0V15.004l4,-0.002v15.997Z" />
+</vector>

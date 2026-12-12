@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.f7WII2 android:background="#000" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/btnWrapper">
+                <rSTe01.cXkVN9.aV9mm2 android:id="@id/progressBarCircle" android:background="@drawable/inner_circle" android:layout_width="200.0dp" android:layout_height="200.0dp" android:max="60" android:indeterminate="false" android:progressDrawable="@drawable/outer_circle" android:layout_centerInParent="true" android:rotation="-90.0" android:layoutDirection="ltr" style="?android:progressBarStyleHorizontal" />
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivMic" android:layout_width="70.0dp" android:layout_height="70.0dp" android:src="@drawable/ic_audio_mic" android:layout_centerInParent="true" />
+                <gcash.module.sendmoney.personalizedsend.sendwithaudio.CustomChrono android:textAppearance="@android:style/TextAppearance.Large" android:textColor="#fff" android:id="@id/customChrono" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/ivMic" android:layout_centerInParent="true" />
+                <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@android:style/TextAppearance.Large" android:textColor="#fff" android:id="@id/tvTimer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:maxLength="8" android:layout_below="@id/customChrono" android:layout_centerInParent="true" />
+            </rSTe01.cXkVN9.f7WII2>
+            <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0026" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="Record a message up to 60 secs." android:layout_above="@id/btnWrapper" android:layout_centerInParent="true" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.f7WII2 android:id="@id/btnWrapper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true"> android:textColor="#fff"/> 
+                <rSTe01.cXkVN9.wLlXh5 android:textColor="#fff" android:id="@id/tvWhiteCircle" android:background="@drawable/circle_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+                <rSTe01.cXkVN9.wLlXh5 android:textColor="#fff" android:id="@id/btnRecord" android:background="@drawable/red_circle" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_centerInParent="true" />
+                <rSTe01.cXkVN9.wLlXh5 android:textColor="#fff" android:id="@id/btnStop" android:background="@drawable/start_record_button" android:clickable="true" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_centerInParent="true" />
+            </rSTe01.cXkVN9.f7WII2>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

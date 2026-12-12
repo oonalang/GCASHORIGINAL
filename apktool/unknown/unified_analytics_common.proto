@@ -1,0 +1,97 @@
+syntax = "proto3";
+
+package unified_analytics.ingest.v1;
+option go_package = "./;unified_analytics_ingest_v1";
+option java_package = "com.contentsquare.proto.unifiedanalytics.ingest.v1";
+option java_outer_classname = "UnifiedAnalyticsCommonProtos";
+
+message Value {
+  string string = 1;
+}
+
+// A node in a UI hierarchy (used across PA/DXA-style events).
+message ElementNode {
+  optional string node_name = 1;
+  optional string node_html_class = 2;
+  optional string node_id = 3;
+  optional string node_text = 4;
+  optional string href = 5;
+  optional string accessibility_label = 6;
+  map<string, Value> attributes = 7;
+}
+
+// Event/user identifiers used across headers.
+message EventIdentifier {
+  int64 javascript_compatible_id = 1;
+  string uuid = 2;
+}
+
+message UserIdentifier {
+  int64 user_id = 1;
+  optional string visitor_id = 2;
+}
+
+// Library/app/device/environment metadata.
+message LibraryInfo {
+  string name = 1;
+  string version_string = 2;
+  optional int32 build_number = 3;
+  optional string flavor = 4;  // e.g. "release" / "debug"
+  string platform = 5; // e.g. "React Native 0.80.0", "iOS 17.5"
+}
+
+message ApplicationInfo {
+  string name = 1;
+  string bundle_identifier = 2;
+  string version_string = 3;
+  int32 build_number = 4;
+}
+
+message DeviceInfo {
+  string model = 1;
+  string platform = 2; // OS name + version (matches LibraryInfo.platform)
+  optional string manufacturer = 4;
+  DeviceType type = 5;
+  optional string vendor_id = 6;
+  optional string advertiser_id = 7;
+
+  enum DeviceType {
+    DEVICE_TYPE_UNKNOWN_UNSPECIFIED = 0;
+
+    // These first 3 types align with Asimov's existing DeviceType for web.
+    DEVICE_TYPE_DESKTOP_WEB = 1;
+    DEVICE_TYPE_MOBILE_WEB = 2;
+    DEVICE_TYPE_TABLET_WEB = 3;
+    
+    // These next 2 types align with Asimov's existing DeviceTypes for apps but are also used in
+    //  raw_events for device types which are encoded as strings.
+    DEVICE_TYPE_MOBILE = 4;
+    DEVICE_TYPE_TABLET = 5;
+
+    // The remaining types previously only existed in raw_events, encoded as strings.
+    DEVICE_TYPE_DESKTOP = 6;
+    DEVICE_TYPE_TV = 7;
+    DEVICE_TYPE_WATCH = 8;
+    DEVICE_TYPE_AUTOMOTIVE = 9;
+    DEVICE_TYPE_HEADSET = 10;
+  }
+}
+
+message EnvironmentInfo {
+  optional uint32 dxa_project_id = 1; // CS project id
+  optional int64 environment_id = 2; // Heap env id
+}
+
+// URL parts used in ScreenviewInfo.
+message URL {
+  string domain = 1;
+  string path = 2;
+  string query = 3;
+  string hash = 4;
+}
+
+message ScreenCustomVariable {
+  int32 index = 1;
+  string name = 2;
+  Value value = 3;
+}

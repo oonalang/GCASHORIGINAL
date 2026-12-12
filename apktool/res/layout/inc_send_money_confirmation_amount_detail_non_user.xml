@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/lLNonGcashUser" android:background="@drawable/bg_rectangle_rounded_light_pink_border" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="6.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+            <rSTe01.cXkVN9.yVD4b0 android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@null" android:layout_marginEnd="10.0dp" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0sp" android:textColor="@color/font_0046" android:id="@id/tvNonGcashUserHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sending to a Non-GCash Number" android:fontFamily="@font/hiraya_sans_medium" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="#292b30" android:layout_gravity="end|center" android:id="@id/tvNonGcashUserMessage" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Your recipient is currently not registered. They'll be able to use the money once they create a GCash account." android:lineSpacingExtra="6.0sp" android:fontFamily="@font/hiraya_sans_regular" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+</merge>

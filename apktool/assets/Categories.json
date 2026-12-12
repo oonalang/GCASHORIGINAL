@@ -1,0 +1,172 @@
+{
+  "categories": [
+    {
+      "title": "Your Account",
+      "icon": "profile",
+      "serial_no": 1,
+      "url": "https://help.gcash.com/hc/en-us/categories/360001975993"
+    },
+    {
+      "title": "Load",
+      "icon": "load",
+      "serial_no": 2,
+      "url": "https://help.gcash.com/hc/en-us/categories/20497010779673"
+    },
+    {
+      "title": "Transfer",
+      "icon": "bank_transfer",
+      "serial_no": 3,
+      "url": "https://help.gcash.com/hc/en-us/categories/35089719201689"
+    },
+    {
+      "title": "GLoan",
+      "icon": "gloans",
+      "serial_no": 4,
+      "url": "https://help.gcash.com/hc/en-us/sections/900000959246-GLoan"
+    },
+    {
+      "title": "GCredit",
+      "icon": "gcredit",
+      "serial_no": 5,
+      "url": "https://help.gcash.com/hc/en-us/sections/360004696213-GCredit"
+    },
+    {
+      "title": "Send",
+      "icon": "send",
+      "serial_no": 6,
+      "url": "https://help.gcash.com/hc/en-us/categories/20493622503577"
+    },
+    {
+      "title": "Bills",
+      "icon": "bills",
+      "serial_no": 7,
+      "url": "https://help.gcash.com/hc/en-us/categories/20497114713369"
+    },
+    {
+      "title": "GGives",
+      "icon": "ggives",
+      "serial_no": 8,
+      "url": "https://help.gcash.com/hc/en-us/sections/4404775296921-GGives"
+    },
+    {
+      "title": "GSave",
+      "icon": "save",
+      "serial_no": 9,
+      "url": "https://help.gcash.com/hc/en-us/categories/360001959834-GSave"
+    },
+    {
+      "title": "Cash In",
+      "icon": "cash_in",
+      "serial_no": 10,
+      "url": "https://help.gcash.com/hc/en-us/categories/360001959874"
+    },
+    {
+      "title": "Pay",
+      "icon": "pay_online",
+      "serial_no": 11,
+      "url": "https://help.gcash.com/hc/en-us/categories/20517123700889"
+    },
+    {
+      "title": "Cards",
+      "icon": "cards",
+      "serial_no": 12,
+      "url": "https://help.gcash.com/hc/en-us/categories/20378129688217"
+    },
+    {
+      "title": "GInsure",
+      "icon": "ginsure",
+      "serial_no": 13,
+      "url": "https://help.gcash.com/hc/en-us/categories/20837076273817-GInsure"
+    },
+    {
+      "title": "GFunds",
+      "icon": "gfunds",
+      "serial_no": 14,
+      "url": "https://help.gcash.com/hc/en-us/sections/360004696433"
+    },
+    {
+      "title": "GCrypto",
+      "icon": "gcrypto",
+      "serial_no": 15,
+      "url": "https://help.gcash.com/hc/en-us/sections/15635777518105"
+    },
+    {
+      "title": "GStocks PH",
+      "icon": "local_stocks",
+      "serial_no": 16,
+      "url": "https://help.gcash.com/hc/en-us/sections/12736977790233"
+    },
+    {
+      "title": "GLife",
+      "icon": "glife",
+      "serial_no": 17,
+      "url": "https://help.gcash.com/hc/en-us/sections/4403742562585"
+    },
+    {
+      "title": "GCash for Business",
+      "icon": "gcash_business",
+      "serial_no": 18,
+      "url": "https://help.gcash.com/hc/en-us/categories/4407779324185"
+    },
+    {
+      "title": "Promos",
+      "icon": "voucher_v2",
+      "serial_no": 19,
+      "url": "https://help.gcash.com/hc/en-us/categories/360001976053"
+    },
+    {
+      "title": "GForest",
+      "icon": "gforest",
+      "serial_no": 20,
+      "url": "https://help.gcash.com/hc/en-us/sections/360004684094"
+    },
+    {
+      "title": "A+ Rewards",
+      "icon": "a_rewards",
+      "serial_no": 21,
+      "url": "https://help.gcash.com/hc/en-us/articles/4404397487257-Use-A-Rewards-vouchers"
+    },
+    {
+      "title": "Ship & Deliver",
+      "icon": "shipping",
+      "serial_no": 22,
+      "url": "https://help.gcash.com/hc/en-us/sections/23650083389721-Ship-Deliver"
+    },
+    {
+      "title": "Jobs",
+      "icon": "sole_proprietorship",
+      "serial_no": 23,
+      "url": "https://help.gcash.com/hc/en-us/sections/23650068895385"
+    },
+    {
+      "title": "GBonds",
+      "icon": "ic_gbonds_new",
+      "serial_no": 24,
+      "url": "https://help.gcash.com/hc/en-us/sections/48140382392473-GBonds"
+    },
+    {
+      "title": "GCash Jr",
+      "icon": "ic_hc_gcashjr",
+      "serial_no": 25,
+      "url": "https://help.gcash.com/hc/en-us/categories/34041967193497-GCash-Jr"
+    },
+    {
+      "title": "Pera Outlet",
+      "icon": "ic_peraoutlet_new",
+      "serial_no": 26,
+      "url": "https://help.gcash.com/hc/en-us/categories/51321074397977"
+    },
+    {
+      "title": "Commute",
+      "icon": "ic_hc_commute",
+      "serial_no": 27,
+      "url": "https://help.gcash.com/hc/en-us/categories/48271799391385"
+    },
+    {
+      "title": "Travel",
+      "icon": "travel",
+      "serial_no": 28,
+      "url": "https://help.gcash.com/hc/en-us/sections/51231115437337-Travel"
+    }
+  ]
+}

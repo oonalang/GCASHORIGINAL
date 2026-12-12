@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layout_billerView" android:background="@color/bg_F6F9FD" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/primary_dark_blue" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <androidx.appcompat.widget.Toolbar android:gravity="center" android:layout_gravity="top" android:id="@id/toolbar" android:background="?colorPrimaryDark" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:titleTextAppearance="@style/GcToolbarPayBills" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.f7WII2 android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_27sdp">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/_20sdp" android:textStyle="bold" android:textColor="@color/light_blue" android:id="@id/tv_schediledlbl" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Payment Schedule" android:fontFamily="@font/hiraya_sans_semibold" android:layout_marginStart="@dimen/_16sdp" android:lineHeight="@dimen/_27sdp" />
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_infoicon" android:layout_width="25.0dp" android:layout_height="25.0dp" android:layout_marginTop="5.0dp" android:src="@drawable/info_blue" android:layout_alignRight="@id/tv_schediledlbl" android:layout_marginEnd="20.0dp" />
+            </rSTe01.cXkVN9.f7WII2>
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/_11sdp" android:textStyle="normal" android:textColor="@color/light_blue" android:id="@id/tv_schedule_datas" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_5sdp" android:text="Monthly starting Apr 1, 2022 untill Mar 1, 2023" android:maxLines="2" android:alpha="0.7" android:fontFamily="@font/hiraya_sans_semibold" android:layout_marginStart="@dimen/_16sdp" />
+            <ListView android:id="@id/rv_scheduledates" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/_27sdp" android:divider="#ffffff" android:layout_marginEnd="16.0dp" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</androidx.constraintlayout.widget.ConstraintLayout>

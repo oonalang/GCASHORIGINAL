@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_buyload_gaming__0" android:pathData="M34.366,10c1.364,0.034 4.333,1.11 5.295,5.148l2.333,16.96c0.07,1.514 -0.461,4.745 -3.14,5.552 -0.958,0.37 -3.34,0.586 -5.206,-1.514l-4.375,-6.151a0.936,0.936 0,0 0,-0.76 -0.41h-7.132l-0.008,-0.001h-1.966a0.939,0.939 0,0 0,-0.77 0.425l-4.285,6.238c-1.867,2.1 -4.248,1.884 -5.205,1.514 -2.68,-0.808 -3.21,-4.038 -3.141,-5.552l2.333,-16.96c0.962,-4.038 3.797,-5.215 5.161,-5.249 3.56,0 5.452,2.608 6.093,4.408 0.17,0.479 0.56,0.841 1.019,0.841h0.093a0.886,0.886 0,0 1,0.132 -0.012l6.56,-0.08c0.454,-0.005 0.838,-0.366 1.007,-0.84C29.042,12.516 30.8,10 34.366,10z" />
+    <path android:fillColor="#0026ac" android:pathData="M14,18a1,1 0,0 1,1 1v1.5h1.5a1,1 0,1 1,0 2H15V24a1,1 0,1 1,-2 0v-1.5h-1.5a1,1 0,1 1,0 -2H13V19a1,1 0,0 1,1 -1z" />
+    <path android:fillColor="#fff" android:pathData="M22,20.5a1,1 0,1 1,0 2h-1a1,1 0,1 1,0 -2h1zM27,20.5a1,1 0,1 1,0 2h-1a1,1 0,1 1,0 -2h1z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_buyload_gaming__1" android:pathData="M34.25,22.75a1.25,1.25 0,1 1,0 2.5,1.25 1.25,0 0,1 0,-2.5zM36.5,20.25a1.25,1.25 0,1 1,0 2.5,1.25 1.25,0 0,1 0,-2.5zM32,20.242a1.25,1.25 0,1 1,0 2.5,1.25 1.25,0 0,1 0,-2.5zM34.25,17.75a1.25,1.25 0,1 1,0 2.5,1.25 1.25,0 0,1 0,-2.5z" />
+</vector>

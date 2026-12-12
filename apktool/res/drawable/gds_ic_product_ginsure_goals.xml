@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_product_ginsure_goals__0" android:pathData="M24,41.999C33.941,41.999 42,33.94 42,23.999C42,14.058 33.941,5.999 24,5.999C14.059,5.999 6,14.058 6,23.999C6,33.94 14.059,41.999 24,41.999Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_ginsure_goals__1" android:pathData="M24,36C30.627,36 36,30.627 36,24C36,17.372 30.627,12 24,12C17.373,12 12,17.372 12,24C12,30.627 17.373,36 24,36Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_ginsure_goals__2" android:pathData="M24,29.999C27.314,29.999 30,27.312 30,23.999C30,20.685 27.314,17.999 24,17.999C20.686,17.999 18,20.685 18,23.999C18,27.312 20.686,29.999 24,29.999Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_ginsure_goals__3" android:pathData="M41.149,10.908H37.086V6.849C37.086,6.094 36.173,5.716 35.639,6.249L33.538,8.35L32.721,9.168L31.718,10.171L30.294,11.597V15.109L22.537,22.867C21.821,23.583 21.821,24.746 22.537,25.462C23.254,26.179 24.415,26.179 25.131,25.462L32.888,17.703H36.404L37.825,16.281L39.646,14.46L41.75,12.356C42.284,11.822 41.905,10.908 41.151,10.908H41.149Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+</vector>

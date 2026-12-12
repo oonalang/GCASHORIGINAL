@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_loans_personal__0" android:pathData="M24.154,22C28.488,22 32,25.562 32,29.956V37a3,3 0,0 1,-3 3H9a3,3 0,0 1,-3 -3v-7.044C6,25.562 8.909,22 13.242,22h10.912z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_loans_personal__1" android:pathData="M19,6a7,7 0,1 1,0 14,7 7,0 1,1 0,-14z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_loans_personal__2" android:pathData="M33,33m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_loans_personal__3" android:pathData="M29.907,24.546A7.986,7.986 0,0 1,32 29.952v7.044a3,3 0,0 1,-3 3h-1.66a9.003,9.003 0,0 1,2.567 -15.45z" />
+    <path android:fillColor="#fff" android:pathData="M37.8,31.548c-0.017,-0.375 -0.307,-0.693 -0.699,-0.693h-0.498c-0.326,-1.351 -1.589,-2.355 -3.093,-2.355h-2.729a0.767,0.767 0,0 0,-0.629 0.32,0.752 0.752,0 0,0 -0.176,0.483v1.552L29.5,30.855c-0.365,0 -0.715,0.319 -0.698,0.693 0.017,0.375 0.306,0.693 0.698,0.693h0.477v4.42c0,0.47 0.39,0.868 0.86,0.838 0.42,-0.027 0.753,-0.361 0.753,-0.771v-2.14h1.921c1.505,0 2.76,-1.004 3.09,-2.347h0.5c0.366,0 0.716,-0.319 0.7,-0.693m-4.29,-1.592a1.66,1.66 0,0 1,1.492 0.9L31.59,30.856v-0.9h1.921zM33.511,33.131h-1.92v-0.89h3.408c-0.27,0.526 -0.832,0.89 -1.487,0.89" />
+</vector>

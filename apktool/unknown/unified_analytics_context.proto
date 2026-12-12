@@ -1,0 +1,80 @@
+syntax = "proto3";
+
+package unified_analytics.ingest.v1;
+option go_package = "./;unified_analytics_ingest_v1";
+option java_package = "com.contentsquare.proto.unifiedanalytics.ingest.v1";
+option java_outer_classname = "UnifiedAnalyticsContextProtos";
+
+import "google/protobuf/timestamp.proto";
+import "unified_analytics_common.proto";
+
+// Context enums.
+enum AppVisibility {
+  APP_VISIBILITY_UNKNOWN_UNSPECIFIED = 0;
+  APP_VISIBILITY_BACKGROUNDED = 1;
+  APP_VISIBILITY_FOREGROUNDED = 2;
+}
+
+enum NetworkConnectionType {
+  NETWORK_CONNECTION_TYPE_UNKNOWN = 0;
+  NETWORK_CONNECTION_TYPE_OFFLINE = 100;
+  NETWORK_CONNECTION_TYPE_WIFI = 1;
+  NETWORK_CONNECTION_TYPE_ETHERNET = 101;
+  NETWORK_CONNECTION_TYPE_SATELLITE = 102;
+  NETWORK_CONNECTION_TYPE_2G = 2;
+  NETWORK_CONNECTION_TYPE_3G = 3;
+  NETWORK_CONNECTION_TYPE_4G = 4;
+  NETWORK_CONNECTION_TYPE_5G = 5;
+}
+
+enum ScreenOrientation {
+  SCREEN_ORIENTATION_UNKNOWN = 0;
+  SCREEN_ORIENTATION_PORTRAIT = 1;
+  SCREEN_ORIENTATION_LANDSCAPE = 2;
+}
+
+// Screen geometry at event time.
+message ScreenDimensions {
+  int32 width = 1;                    // logical px
+  int32 height = 2;                   // logical px
+  float pixel_density = 3;            // physical px per logical px
+  optional int32 status_bar_height = 4;
+  optional int32 multiplied_aspect_ratio = 5; // 1000 * h / w
+  ScreenOrientation orientation = 6;
+}
+
+// Event-time context (visibility, language, timezone, connectivity, etc).
+message ContextInfo {
+  AppVisibility app_visibility_state = 1;
+  map<string, Value> properties = 2;         // CSQ.addEventProperties
+  string language_code = 3;
+  string timezone_id = 4;
+  ScreenDimensions screen_dimensions = 5;
+  NetworkConnectionType network_connection_type = 6;
+  repeated ElementNode active_contexts = 7;  // e.g. visible fragments
+}
+
+// Screenview and session/user envelopes used by headers.
+message ScreenviewInfo {
+  EventIdentifier id = 1;
+  int32 screen_number = 2;
+  google.protobuf.Timestamp screen_start_time = 3;
+  optional string screen_name = 4;
+  optional string title = 5;
+  repeated ScreenCustomVariable custom_variables = 6;
+  optional URL url = 7;
+  string data_encoding_url = 8;
+  reserved 9;
+  map<string, Value> source_properties = 10;
+}
+
+message SessionInfo {
+  EventIdentifier id = 1;
+  int32 session_number = 2;
+  google.protobuf.Timestamp session_start_time = 3;
+}
+
+message UserInfo {
+  UserIdentifier id = 1;
+  optional string identity = 2;
+}

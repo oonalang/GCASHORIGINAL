@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/wrapper_send_money_confirmation" android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.f7WII2 android:background="@color/bg_0110" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.tfL8l2 android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:layout_above="@id/wrapperFooter">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <include layout="@layout/inc_send_money_confirmation_amount_detail_1" />
+                    <include layout="@layout/inc_send_money_confirmation_amount_detail_2" />
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.tfL8l2>
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapperFooter" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:id="@id/txt_footer" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Please review to ensure that the details are correct before you proceed." android:fontFamily="@font/hiraya_sans_regular" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/warning_message" android:fontFamily="@font/hiraya_sans_medium" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:gravity="center" android:layout_gravity="center" android:id="@id/btn_next" android:paddingLeft="@dimen/btn_01_padding_left" android:paddingTop="@dimen/btn_01_padding_top" android:paddingRight="@dimen/btn_01_padding_right" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="20.0dp" android:text="CONFIRM" android:fontFamily="@font/hiraya_sans_medium" style="@style/GCashBlueButton2" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

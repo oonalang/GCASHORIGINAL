@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/header_blue" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:gravity="center" android:layout_gravity="top" android:id="@id/toolbar" android:background="?colorPrimaryDark" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:layout_constraintTop_toTopOf="parent" app:titleTextAppearance="@style/GcToolbarOld" />
+    <rSTe01.cXkVN9.tfL8l2 android:background="@color/bg_0096" android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/toolbar">
+        <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_wrapper" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:background="@color/bg_0009" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp">
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/start_saving_money_header" android:fontFamily="@font/hiraya_sans_medium" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0040" android:gravity="center" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/start_saving_money_sub_text" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:layout_width="56.0dp" android:layout_height="56.0dp" android:src="@drawable/ic_interest" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0040" android:gravity="center" android:id="@id/tvInterestRate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/gsave_interest_percent" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+                        </rSTe01.cXkVN9.usKwO3>
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:layout_width="56.0dp" android:layout_height="56.0dp" android:src="@drawable/ic_gsave_balance" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0040" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="No maintaining balance" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+                        </rSTe01.cXkVN9.usKwO3>
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:layout_width="56.0dp" android:layout_height="56.0dp" android:src="@drawable/ic_withdraw_deposit" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0040" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Withdraw and Deposit anytime!" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+                        </rSTe01.cXkVN9.usKwO3>
+                    </rSTe01.cXkVN9.usKwO3>
+                    <rSTe01.cXkVN9.slM7U0 android:gravity="center" android:layout_gravity="center" android:id="@id/btn_open" android:paddingTop="@dimen/btn_01_padding_top" android:paddingBottom="@dimen/btn_01_padding_bottom" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="30.0dp" android:text="@string/open_a_savings_account" style="@style/GCashBlueButton2" />
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.usKwO3>
+            <include android:id="@id/in_cimb" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/ll_wrapper" android:layout_alignParentBottom="true" layout="@layout/inc_cimb_rm" />
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.tfL8l2>
+</androidx.constraintlayout.widget.ConstraintLayout>

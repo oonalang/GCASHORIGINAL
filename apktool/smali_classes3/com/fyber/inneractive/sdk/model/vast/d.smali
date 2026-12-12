@@ -1,0 +1,64 @@
+.class public final Lcom/fyber/inneractive/sdk/model/vast/d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    check-cast p1, Lcom/fyber/inneractive/sdk/model/vast/e;
+
+    .line 2
+    .line 3
+    check-cast p2, Lcom/fyber/inneractive/sdk/model/vast/e;
+
+    .line 4
+    .line 5
+    iget p1, p1, Lcom/fyber/inneractive/sdk/model/vast/e;->c:I
+
+    .line 6
+    .line 7
+    iget p2, p2, Lcom/fyber/inneractive/sdk/model/vast/e;->c:I
+
+    .line 8
+    .line 9
+    sub-int/2addr p1, p2
+
+    .line 10
+    return p1
+.end method

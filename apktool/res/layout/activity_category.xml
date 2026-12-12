@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:ginsure="http://gcash.config.com/fonts">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_parent" android:background="@color/bg_0130f" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/toolbar_layout" layout="@layout/content_new_toolbar" />
+        <include android:id="@id/inc_banner" layout="@layout/banner_list_item" />
+        <include android:id="@id/inc_search_specific_category" layout="@layout/search_layout_category_page" />
+        <androidx.core.widget.NestedScrollView android:id="@id/nsv_wrapper" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_wrapper" android:background="@color/bg_0130f" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.iBWNf6 android:id="@id/vs" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/tv_footer" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="spread_inside">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_products" android:layout_width="match_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_wrapper_empty_search_result" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="74.0dp" android:layout_marginTop="24.0dp" android:layout_marginRight="74.0dp" android:layout_marginBottom="34.0dp" android:layout_marginHorizontal="74.0dp">
+                        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_empty_search_result" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/empty_search_result_icon" android:contentDescription="@string/content_description_empty_search_result_image" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0a2757" android:gravity="center" android:id="@id/tv_empty_state" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/empty_search_result_text_1" ginsure:fontConfig="primaryHeadlineSegment" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_292b30" android:gravity="center" android:id="@id/tv_empty_state2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/please_try_a_different_search" android:alpha="0.6" ginsure:fontConfig="secondaryDefaultCaptionBold" />
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.iBWNf6>
+                <include android:id="@id/tv_footer" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/vs" layout="@layout/footer_list_item" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.core.widget.NestedScrollView>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

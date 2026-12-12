@@ -1,0 +1,62 @@
+.class public final synthetic Landroidx/media3/exoplayer/source/ads/b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic e:Landroidx/media3/exoplayer/source/ads/AdsMediaSource;
+
+.field public final synthetic f:Landroidx/media3/exoplayer/source/ads/AdsMediaSource$ComponentListener;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroidx/media3/exoplayer/source/ads/AdsMediaSource;Landroidx/media3/exoplayer/source/ads/AdsMediaSource$ComponentListener;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Landroidx/media3/exoplayer/source/ads/b;->e:Landroidx/media3/exoplayer/source/ads/AdsMediaSource;
+
+    iput-object p2, p0, Landroidx/media3/exoplayer/source/ads/b;->f:Landroidx/media3/exoplayer/source/ads/AdsMediaSource$ComponentListener;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Landroidx/media3/exoplayer/source/ads/b;->e:Landroidx/media3/exoplayer/source/ads/AdsMediaSource;
+
+    iget-object v1, p0, Landroidx/media3/exoplayer/source/ads/b;->f:Landroidx/media3/exoplayer/source/ads/AdsMediaSource$ComponentListener;
+
+    invoke-static {v0, v1}, Landroidx/media3/exoplayer/source/ads/AdsMediaSource;->b(Landroidx/media3/exoplayer/source/ads/AdsMediaSource;Landroidx/media3/exoplayer/source/ads/AdsMediaSource$ComponentListener;)V
+
+    return-void
+.end method

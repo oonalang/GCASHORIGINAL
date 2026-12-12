@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0024" android:id="@id/recipient_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:id="@id/txt_separator" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" - " android:layout_toRightOf="@id/recipient_number" android:layout_centerVertical="true" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:ellipsize="end" android:id="@id/recipient_name" android:layout_width="150.0dp" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:layout_toRightOf="@id/txt_separator" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_remove_contact" android:clickable="true" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</rSTe01.cXkVN9.f7WII2>

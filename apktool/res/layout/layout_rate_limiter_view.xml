@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/bg_f8e6e6" android:paddingLeft="8.0dp" android:paddingTop="6.0dp" android:paddingRight="8.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="8.0dp" android:paddingVertical="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_8d0510" android:id="@id/lbl_rate_limiter" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/lbl_please_switch_your_wifi_or_data_connection_and_try_again" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/image_icon" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/GCashFont.Content.Caption.Bold" />
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/image_icon" android:background="@drawable/ic_info_shape" android:layout_width="16.0dp" android:layout_height="16.0dp" android:importantForAccessibility="no" android:backgroundTint="@color/bg_0102" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/lbl_rate_limiter" />
+</androidx.constraintlayout.widget.ConstraintLayout>

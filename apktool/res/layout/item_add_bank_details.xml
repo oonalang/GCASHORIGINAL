@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/llAddBankDetails" android:background="@color/bg_0009" android:paddingLeft="24.0dp" android:paddingRight="24.0dp" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:id="@id/tvAddBankLabel" android:layout_width="match_parent" android:text="@string/label_account_name" style="@style/bank_transfer_to_label" />
+    <rSTe01.cXkVN9.wLlXh5 android:id="@id/tvAddBankValue" android:layout_width="match_parent" android:maxLines="2" style="@style/bank_transfer_to_value" />
+</rSTe01.cXkVN9.usKwO3>

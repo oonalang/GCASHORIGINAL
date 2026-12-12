@@ -1,0 +1,60 @@
+.class public final synthetic Landroidx/navigationevent/compose/i;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# instance fields
+.field public final synthetic e:Landroidx/navigationevent/compose/NavigationEventState;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroidx/navigationevent/compose/NavigationEventState;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Landroidx/navigationevent/compose/i;->e:Landroidx/navigationevent/compose/NavigationEventState;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Landroidx/navigationevent/compose/i;->e:Landroidx/navigationevent/compose/NavigationEventState;
+
+    check-cast p1, Landroidx/navigationevent/NavigationEventTransitionState;
+
+    invoke-static {v0, p1}, Landroidx/navigationevent/compose/NavigationEventHandlerKt;->j(Landroidx/navigationevent/compose/NavigationEventState;Landroidx/navigationevent/NavigationEventTransitionState;)Lkotlin/Unit;
+
+    move-result-object p1
+
+    return-object p1
+.end method

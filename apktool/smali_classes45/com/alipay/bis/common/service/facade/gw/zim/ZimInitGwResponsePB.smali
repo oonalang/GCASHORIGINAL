@@ -1,0 +1,741 @@
+.class public final Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;
+.super Lcom/zoloz/builder/wire/Message;
+.source "SourceFile"
+
+
+# static fields
+.field public static final DEFAULT_MESSAGE:Ljava/lang/String; = ""
+
+.field public static final DEFAULT_PROTOCOL:Ljava/lang/String; = ""
+
+.field public static final DEFAULT_RETCODE:Ljava/lang/Integer;
+
+.field public static final DEFAULT_RETCODESUB:Ljava/lang/String; = ""
+
+.field public static final DEFAULT_RETMESSAGESUB:Ljava/lang/String; = ""
+
+.field public static final DEFAULT_ZIMID:Ljava/lang/String; = ""
+
+.field public static final TAG_EXTPARAMS:I = 0x5
+
+.field public static final TAG_MESSAGE:I = 0x2
+
+.field public static final TAG_PROTOCOL:I = 0x4
+
+.field public static final TAG_RETCODE:I = 0x1
+
+.field public static final TAG_RETCODESUB:I = 0x6
+
+.field public static final TAG_RETMESSAGESUB:I = 0x7
+
+.field public static final TAG_ZIMID:I = 0x3
+
+
+# instance fields
+.field public extParams:Lcom/alipay/bis/common/service/facade/gw/zim/MapStringString;
+    .annotation runtime Lcom/zoloz/builder/wire/ProtoField;
+        tag = 0x5
+    .end annotation
+.end field
+
+.field public message:Ljava/lang/String;
+    .annotation runtime Lcom/zoloz/builder/wire/ProtoField;
+        tag = 0x2
+        type = .enum Lcom/zoloz/builder/wire/Message$Datatype;->STRING:Lcom/zoloz/builder/wire/Message$Datatype;
+    .end annotation
+.end field
+
+.field public protocol:Ljava/lang/String;
+    .annotation runtime Lcom/zoloz/builder/wire/ProtoField;
+        tag = 0x4
+        type = .enum Lcom/zoloz/builder/wire/Message$Datatype;->STRING:Lcom/zoloz/builder/wire/Message$Datatype;
+    .end annotation
+.end field
+
+.field public retCode:Ljava/lang/Integer;
+    .annotation runtime Lcom/zoloz/builder/wire/ProtoField;
+        tag = 0x1
+        type = .enum Lcom/zoloz/builder/wire/Message$Datatype;->INT32:Lcom/zoloz/builder/wire/Message$Datatype;
+    .end annotation
+.end field
+
+.field public retCodeSub:Ljava/lang/String;
+    .annotation runtime Lcom/zoloz/builder/wire/ProtoField;
+        tag = 0x6
+        type = .enum Lcom/zoloz/builder/wire/Message$Datatype;->STRING:Lcom/zoloz/builder/wire/Message$Datatype;
+    .end annotation
+.end field
+
+.field public retMessageSub:Ljava/lang/String;
+    .annotation runtime Lcom/zoloz/builder/wire/ProtoField;
+        tag = 0x7
+        type = .enum Lcom/zoloz/builder/wire/Message$Datatype;->STRING:Lcom/zoloz/builder/wire/Message$Datatype;
+    .end annotation
+.end field
+
+.field public zimId:Ljava/lang/String;
+    .annotation runtime Lcom/zoloz/builder/wire/ProtoField;
+        tag = 0x3
+        type = .enum Lcom/zoloz/builder/wire/Message$Datatype;->STRING:Lcom/zoloz/builder/wire/Message$Datatype;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    sput-object v0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->DEFAULT_RETCODE:Ljava/lang/Integer;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 9
+    :goto_0
+    invoke-direct {p0}, Lcom/zoloz/builder/wire/Message;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0, p1}, Lcom/zoloz/builder/wire/Message;-><init>(Lcom/zoloz/builder/wire/Message;)V
+
+    if-nez p1, :cond_1
+
+    return-void
+
+    .line 2
+    :cond_1
+    iget-object v0, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retCode:Ljava/lang/Integer;
+
+    iput-object v0, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retCode:Ljava/lang/Integer;
+
+    .line 3
+    iget-object v0, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->message:Ljava/lang/String;
+
+    iput-object v0, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->message:Ljava/lang/String;
+
+    .line 4
+    iget-object v0, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->zimId:Ljava/lang/String;
+
+    iput-object v0, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->zimId:Ljava/lang/String;
+
+    .line 5
+    iget-object v0, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->protocol:Ljava/lang/String;
+
+    iput-object v0, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->protocol:Ljava/lang/String;
+
+    .line 6
+    iget-object v0, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->extParams:Lcom/alipay/bis/common/service/facade/gw/zim/MapStringString;
+
+    iput-object v0, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->extParams:Lcom/alipay/bis/common/service/facade/gw/zim/MapStringString;
+
+    .line 7
+    iget-object v0, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retCodeSub:Ljava/lang/String;
+
+    iput-object v0, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retCodeSub:Ljava/lang/String;
+
+    .line 8
+    iget-object p1, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retMessageSub:Ljava/lang/String;
+
+    iput-object p1, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retMessageSub:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p1, p0, :cond_1
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_1
+    instance-of v1, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_2
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_2
+    check-cast p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;
+
+    .line 12
+    .line 13
+    iget-object v1, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retCode:Ljava/lang/Integer;
+
+    .line 14
+    .line 15
+    iget-object v3, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retCode:Ljava/lang/Integer;
+
+    .line 16
+    .line 17
+    invoke-virtual {p0, v1, v3}, Lcom/zoloz/builder/wire/Message;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    if-eqz v1, :cond_3
+
+    .line 22
+    .line 23
+    iget-object v1, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->message:Ljava/lang/String;
+
+    .line 24
+    .line 25
+    iget-object v3, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->message:Ljava/lang/String;
+
+    .line 26
+    .line 27
+    invoke-virtual {p0, v1, v3}, Lcom/zoloz/builder/wire/Message;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v1
+
+    .line 31
+    if-eqz v1, :cond_3
+
+    .line 32
+    .line 33
+    iget-object v1, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->zimId:Ljava/lang/String;
+
+    .line 34
+    .line 35
+    iget-object v3, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->zimId:Ljava/lang/String;
+
+    .line 36
+    .line 37
+    invoke-virtual {p0, v1, v3}, Lcom/zoloz/builder/wire/Message;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v1
+
+    .line 41
+    if-eqz v1, :cond_3
+
+    .line 42
+    .line 43
+    iget-object v1, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->protocol:Ljava/lang/String;
+
+    .line 44
+    .line 45
+    iget-object v3, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->protocol:Ljava/lang/String;
+
+    .line 46
+    .line 47
+    invoke-virtual {p0, v1, v3}, Lcom/zoloz/builder/wire/Message;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v1
+
+    .line 51
+    if-eqz v1, :cond_3
+
+    .line 52
+    .line 53
+    iget-object v1, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->extParams:Lcom/alipay/bis/common/service/facade/gw/zim/MapStringString;
+
+    .line 54
+    .line 55
+    iget-object v3, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->extParams:Lcom/alipay/bis/common/service/facade/gw/zim/MapStringString;
+
+    .line 56
+    .line 57
+    invoke-virtual {p0, v1, v3}, Lcom/zoloz/builder/wire/Message;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 58
+    .line 59
+    .line 60
+    move-result v1
+
+    .line 61
+    if-eqz v1, :cond_3
+
+    .line 62
+    .line 63
+    iget-object v1, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retCodeSub:Ljava/lang/String;
+
+    .line 64
+    .line 65
+    iget-object v3, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retCodeSub:Ljava/lang/String;
+
+    .line 66
+    .line 67
+    invoke-virtual {p0, v1, v3}, Lcom/zoloz/builder/wire/Message;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v1
+
+    .line 71
+    if-eqz v1, :cond_3
+
+    .line 72
+    .line 73
+    iget-object v1, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retMessageSub:Ljava/lang/String;
+
+    .line 74
+    .line 75
+    iget-object p1, p1, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retMessageSub:Ljava/lang/String;
+
+    .line 76
+    .line 77
+    invoke-virtual {p0, v1, p1}, Lcom/zoloz/builder/wire/Message;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 78
+    .line 79
+    .line 80
+    move-result p1
+
+    .line 81
+    if-eqz p1, :cond_3
+
+    .line 82
+    .line 83
+    return v0
+
+    .line 84
+    :cond_3
+    return v2
+.end method
+
+.method public fillTagValue(ILjava/lang/Object;)Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    packed-switch p1, :pswitch_data_0
+
+    .line 2
+    .line 3
+    .line 4
+    return-object p0
+
+    .line 5
+    :pswitch_0
+    check-cast p2, Ljava/lang/String;
+
+    .line 6
+    .line 7
+    iput-object p2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retMessageSub:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    return-object p0
+
+    .line 10
+    :pswitch_1
+    check-cast p2, Ljava/lang/String;
+
+    .line 11
+    .line 12
+    iput-object p2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retCodeSub:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    return-object p0
+
+    .line 15
+    :pswitch_2
+    check-cast p2, Lcom/alipay/bis/common/service/facade/gw/zim/MapStringString;
+
+    .line 16
+    .line 17
+    iput-object p2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->extParams:Lcom/alipay/bis/common/service/facade/gw/zim/MapStringString;
+
+    .line 18
+    .line 19
+    return-object p0
+
+    .line 20
+    :pswitch_3
+    check-cast p2, Ljava/lang/String;
+
+    .line 21
+    .line 22
+    iput-object p2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->protocol:Ljava/lang/String;
+
+    .line 23
+    .line 24
+    return-object p0
+
+    .line 25
+    :pswitch_4
+    check-cast p2, Ljava/lang/String;
+
+    .line 26
+    .line 27
+    iput-object p2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->zimId:Ljava/lang/String;
+
+    .line 28
+    .line 29
+    return-object p0
+
+    .line 30
+    :pswitch_5
+    check-cast p2, Ljava/lang/String;
+
+    .line 31
+    .line 32
+    iput-object p2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->message:Ljava/lang/String;
+
+    .line 33
+    .line 34
+    return-object p0
+
+    .line 35
+    :pswitch_6
+    check-cast p2, Ljava/lang/Integer;
+
+    .line 36
+    .line 37
+    iput-object p2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retCode:Ljava/lang/Integer;
+
+    .line 38
+    .line 39
+    return-object p0
+
+    .line 40
+    .line 41
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public hashCode()I
+    .locals 3
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget v0, p0, Lcom/zoloz/builder/wire/Message;->hashCode:I
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_8
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retCode:Ljava/lang/Integer;
+
+    .line 6
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    if-eqz v0, :cond_1
+
+    .line 9
+    .line 10
+    invoke-virtual {v0}, Ljava/lang/Integer;->hashCode()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    goto :goto_1
+
+    .line 15
+    :cond_1
+    move v0, v1
+
+    .line 16
+    :goto_1
+    mul-int/lit8 v0, v0, 0x25
+
+    .line 17
+    .line 18
+    iget-object v2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->message:Ljava/lang/String;
+
+    .line 19
+    .line 20
+    if-eqz v2, :cond_2
+
+    .line 21
+    .line 22
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v2
+
+    .line 26
+    goto :goto_2
+
+    .line 27
+    :cond_2
+    move v2, v1
+
+    .line 28
+    :goto_2
+    add-int/2addr v0, v2
+
+    .line 29
+    mul-int/lit8 v0, v0, 0x25
+
+    .line 30
+    .line 31
+    iget-object v2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->zimId:Ljava/lang/String;
+
+    .line 32
+    .line 33
+    if-eqz v2, :cond_3
+
+    .line 34
+    .line 35
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v2
+
+    .line 39
+    goto :goto_3
+
+    .line 40
+    :cond_3
+    move v2, v1
+
+    .line 41
+    :goto_3
+    add-int/2addr v0, v2
+
+    .line 42
+    mul-int/lit8 v0, v0, 0x25
+
+    .line 43
+    .line 44
+    iget-object v2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->protocol:Ljava/lang/String;
+
+    .line 45
+    .line 46
+    if-eqz v2, :cond_4
+
+    .line 47
+    .line 48
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v2
+
+    .line 52
+    goto :goto_4
+
+    .line 53
+    :cond_4
+    move v2, v1
+
+    .line 54
+    :goto_4
+    add-int/2addr v0, v2
+
+    .line 55
+    mul-int/lit8 v0, v0, 0x25
+
+    .line 56
+    .line 57
+    iget-object v2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->extParams:Lcom/alipay/bis/common/service/facade/gw/zim/MapStringString;
+
+    .line 58
+    .line 59
+    if-eqz v2, :cond_5
+
+    .line 60
+    .line 61
+    invoke-virtual {v2}, Lcom/alipay/bis/common/service/facade/gw/zim/MapStringString;->hashCode()I
+
+    .line 62
+    .line 63
+    .line 64
+    move-result v2
+
+    .line 65
+    goto :goto_5
+
+    .line 66
+    :cond_5
+    move v2, v1
+
+    .line 67
+    :goto_5
+    add-int/2addr v0, v2
+
+    .line 68
+    mul-int/lit8 v0, v0, 0x25
+
+    .line 69
+    .line 70
+    iget-object v2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retCodeSub:Ljava/lang/String;
+
+    .line 71
+    .line 72
+    if-eqz v2, :cond_6
+
+    .line 73
+    .line 74
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    .line 75
+    .line 76
+    .line 77
+    move-result v2
+
+    .line 78
+    goto :goto_6
+
+    .line 79
+    :cond_6
+    move v2, v1
+
+    .line 80
+    :goto_6
+    add-int/2addr v0, v2
+
+    .line 81
+    mul-int/lit8 v0, v0, 0x25
+
+    .line 82
+    .line 83
+    iget-object v2, p0, Lcom/alipay/bis/common/service/facade/gw/zim/ZimInitGwResponsePB;->retMessageSub:Ljava/lang/String;
+
+    .line 84
+    .line 85
+    if-eqz v2, :cond_7
+
+    .line 86
+    .line 87
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    .line 88
+    .line 89
+    .line 90
+    move-result v1
+
+    .line 91
+    :cond_7
+    add-int/2addr v0, v1
+
+    .line 92
+    iput v0, p0, Lcom/zoloz/builder/wire/Message;->hashCode:I
+
+    .line 93
+    .line 94
+    :cond_8
+    return v0
+.end method

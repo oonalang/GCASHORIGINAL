@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/wrapper_change_pin" android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.f7WII2 android:id="@id/recent_transaction_view" android:background="@color/bg_0050" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/ll_no_data" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <rSTe01.cXkVN9.yVD4b0 android:layout_width="80.0dp" android:layout_height="80.0dp" android:src="@drawable/ic_no_transactions" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0026" android:gravity="center" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="You don't have any\ntransactions at the moment." android:fontFamily="@font/hiraya_sans_regular" />
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.q69WT0 android:orientation="vertical" android:background="#f6f9fd" android:layout_width="match_parent" android:layout_height="8.0dp" android:layout_below="@id/amountLayout" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_transactions_sell" android:paddingTop="10.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp" android:listSelector="@drawable/bg_transparent_hover_10" android:layout_below="@id/amountLayout" />
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

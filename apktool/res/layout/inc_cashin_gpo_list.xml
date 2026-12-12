@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapperGpoList" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <rSTe01.cXkVN9.wLlXh5 android:gravity="center_vertical" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:text="GO TO OUR PARTNER OUTLETS" android:fontFamily="@font/hiraya_sans_regular" />
+        <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+        <ListView android:id="@id/lvGpo" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </rSTe01.cXkVN9.usKwO3>
+</merge>

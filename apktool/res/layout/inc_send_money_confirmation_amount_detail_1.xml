@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:background="@color/bg_0095" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="18.0dp">
+        <include android:id="@id/incNonUser" layout="@layout/inc_send_money_confirmation_amount_detail_non_user" />
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/img" android:layout_width="72.0dp" android:layout_height="72.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0025" android:gravity="center" android:id="@id/txt_name" android:focusable="true" android:focusableInTouchMode="true" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_medium" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0025" android:id="@id/txt_number" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+        <rSTe01.cXkVN9.q69WT0 android:layout_width="match_parent" android:layout_height="18.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+</merge>

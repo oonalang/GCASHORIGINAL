@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.q69WT0 android:background="@color/bg_0002" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="100.0">
+        <include layout="@layout/inc_merge_cash_in" />
+        <include layout="@layout/inc_merge_send_money" />
+        <include layout="@layout/inc_merge_pay_bills" />
+        <include layout="@layout/inc_merge_buy_load" />
+        <include layout="@layout/inc_merge_pay_qr" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.usKwO3>

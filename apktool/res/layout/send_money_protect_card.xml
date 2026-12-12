@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:id="@id/fl" android:background="@color/bg_0009" android:paddingLeft="24.0dp" android:paddingTop="@dimen/_5sdp" android:paddingRight="24.0dp" android:paddingBottom="@dimen/_10sdp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/view1" layout="@layout/item_scam_protect_offer_card" />
+    <include android:id="@id/view2" layout="@layout/item_scam_protect_subscribe_card" />
+</rSTe01.cXkVN9.usKwO3>

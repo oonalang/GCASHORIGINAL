@@ -1,0 +1,195 @@
+syntax = "proto3";
+
+package unified_analytics.ingest.v1;
+option go_package = "./;unified_analytics_ingest_v1";
+option java_package = "com.contentsquare.proto.unifiedanalytics.ingest.v1";
+option java_outer_classname = "UnifiedAnalyticsEventsProtos";
+
+import "unified_analytics_common.proto";
+import "google/protobuf/timestamp.proto";
+
+// 004
+message ScreenviewStartEvent {
+  int64 load_time_ms = 1;
+}
+
+// 005
+message ScreenResizeEvent {
+  int64 duration_ms = 1;
+}
+
+// 006
+message TapEvent {
+  optional string target_view_path = 1;  // zoning
+  repeated ElementNode nodes = 2;
+  bool is_unresponsive = 3;
+  optional HeatmapPositionData heatmap_position = 4;
+}
+
+message HeatmapPositionData {
+  HeatmapPosition id = 1;
+  optional HeatmapPosition tag = 2;
+}
+
+message HeatmapPosition {
+  string reference = 1;
+  int32 x = 2;
+  int32 y = 3;
+}
+
+// 008
+message LongPressEvent {
+  optional string target_view_path = 1;
+  repeated ElementNode nodes = 2;
+}
+
+// 009 / 010
+message SwipeEvent {
+  optional string target_view_path = 1;
+  repeated ElementNode nodes = 2;
+  FingerDirection direction = 3;
+  int32 distance_travelled = 4; // device px
+  int32 velocity = 5;           // device px/s
+}
+
+enum FingerDirection {
+  DIRECTION_UNSPECIFIED = 0;
+  DIRECTION_UP = 1;
+  DIRECTION_DOWN = 2;
+  DIRECTION_LEFT = 3;
+  DIRECTION_RIGHT = 4;
+  DIRECTION_COMPLEX_PATTERN = 5;
+}
+
+// 016
+message TransactionEvent {
+  double value = 1;
+  int64 currency_code = 2;
+  optional string product_id = 3;
+  repeated TransactionItem items = 4;
+}
+
+message TransactionItem {
+  string id = 1;
+  string name = 2;
+  double price = 3;
+  int64 quantity = 4;
+  string sku = 5;
+  string category = 6;
+  optional string merchant = 7;
+}
+
+// 018
+message DynamicVariableEvent {
+  string key = 1;
+  DynamicVariableValue value = 2;
+}
+
+message DynamicVariableValue {
+  oneof kind {
+    string string = 1;
+    int64 integer = 2;
+  }
+}
+
+// 021
+message NetworkRequestMetric {
+  // A similar payload exists in ../mobile-sr/session_recording_v1.proto so matching fields use the
+  // same field number to support potential pipeline unification in the future.
+  reserved 1, 4, 5, 7 to 16, 18 to 21, 23; 
+  string url = 2;
+  string http_method = 3;
+  uint32 status_code = 6;
+  string source = 17; // e.g. "flutter", "native"
+  map<string, Value> plain_response_body_attributes = 22;
+  repeated string matching_body_content = 24;
+
+  // Equivalent to request_time and response_time in SR, but formatted as a timestamp.
+  google.protobuf.Timestamp request_start_timestamp = 25;
+  google.protobuf.Timestamp response_end_timestamp = 26;
+}
+
+// 022
+message UserIdentifierEvent {
+  string custom_hashed_identifier = 1;
+}
+
+// 023
+message ScrollEvent {
+  int64 scroll_duration_ms = 1;
+  int32 final_scroll_x = 2;
+  int32 final_scroll_y = 3;
+}
+
+// 025
+message CustomErrorEvent {
+  string error_message = 1;
+  uint64 time_since_last_screenview_ms = 2;
+  map<string, string> custom_attributes = 3;
+  string source = 4; // e.g. "flutter", "native"
+}
+
+// 026
+message CodeBasedErrorEvent {
+  uint64 time_since_last_screenview_ms = 1;
+  string error_message = 2;
+  optional string filename = 3;
+  uint32 line_number = 4;
+  uint32 column_number = 5;
+  string source = 6;            // e.g. "flutter", "native"
+  optional string page_url = 8;
+}
+
+// 028 / 029
+message TriggerReplayEvent {
+  string name = 1;
+}
+
+// 030 / 031
+message ContainerAppearedEvent {
+  string component_name = 1; // Activity / ViewController name
+}
+
+// 032
+message CustomEvent {
+  string name = 1;
+  map<string, Value> properties = 2;
+}
+
+// 033 / 034 / 035 / 039 / 040
+message InteractionEvent {
+  repeated ElementNode nodes = 1;
+  map<string, Value> source_properties = 2;
+  optional string callback_name = 3;
+  optional string placeholder_text = 4;
+  optional int64 page_index = 5;
+  optional string serialized_hierarchy = 6;
+}
+
+// 036
+message AppVersionChangeEvent {
+  optional ApplicationInfo previous_version = 1;
+}
+
+// 037
+message VisibleComponentTransitionEvent {
+  repeated ElementNode invisible_to_visible = 1;
+  repeated ElementNode visible_to_invisible = 2;
+}
+
+// 038
+message NotificationInteraction {
+  enum NotificationSource {
+    SOURCE_UNKNOWN = 0;
+    SOURCE_PUSH_SERVICE = 1;
+    SOURCE_GEOFENCE = 2;
+    SOURCE_CALENDAR = 3;
+    SOURCE_TIME_INTERVAL = 4;
+  }
+  NotificationSource notification_source = 1;
+  optional string title_text = 2;
+  optional string body_text = 3;
+  optional string action = 4;
+  optional string category = 5;
+  optional string component_or_class_name = 6;
+}

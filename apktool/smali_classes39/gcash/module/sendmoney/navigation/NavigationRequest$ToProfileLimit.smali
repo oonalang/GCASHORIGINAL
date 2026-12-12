@@ -1,0 +1,116 @@
+.class public final Lgcash/module/sendmoney/navigation/NavigationRequest$ToProfileLimit;
+.super Lgcash/module/sendmoney/navigation/NavigationRequest;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Landroidx/compose/runtime/internal/StabilityInferred;
+    parameters = 0x0
+.end annotation
+
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lgcash/module/sendmoney/navigation/NavigationRequest;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "ToProfileLimit"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008\u00c7\u0002\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0002\u0010\u0003\u00a8\u0006\u0004"
+    }
+    d2 = {
+        "Lgcash/module/sendmoney/navigation/NavigationRequest$ToProfileLimit;",
+        "Lgcash/module/sendmoney/navigation/NavigationRequest;",
+        "<init>",
+        "()V",
+        "module-send-money_prodRelease"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final $stable:I
+
+.field public static final INSTANCE:Lgcash/module/sendmoney/navigation/NavigationRequest$ToProfileLimit;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    new-instance v0, Lgcash/module/sendmoney/navigation/NavigationRequest$ToProfileLimit;
+
+    invoke-direct {v0}, Lgcash/module/sendmoney/navigation/NavigationRequest$ToProfileLimit;-><init>()V
+
+    sput-object v0, Lgcash/module/sendmoney/navigation/NavigationRequest$ToProfileLimit;->INSTANCE:Lgcash/module/sendmoney/navigation/NavigationRequest$ToProfileLimit;
+
+    const/16 v0, 0x8
+
+    sput v0, Lgcash/module/sendmoney/navigation/NavigationRequest$ToProfileLimit;->$stable:I
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 4
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    new-instance v0, Lgcash/common_presentation/navigation/Direction$MicroAppActivityDirection;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    const-string v2, "006300020200"
+
+    .line 5
+    .line 6
+    const/4 v3, 0x0
+
+    .line 7
+    invoke-direct {v0, v2, v3, v1, v3}, Lgcash/common_presentation/navigation/Direction$MicroAppActivityDirection;-><init>(Ljava/lang/String;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-direct {p0, v0, v3}, Lgcash/module/sendmoney/navigation/NavigationRequest;-><init>(Lgcash/common_presentation/navigation/Direction;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method

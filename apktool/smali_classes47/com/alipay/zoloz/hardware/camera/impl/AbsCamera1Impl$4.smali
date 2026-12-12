@@ -1,0 +1,67 @@
+.class Lcom/alipay/zoloz/hardware/camera/impl/AbsCamera1Impl$4;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/hardware/Camera$ShutterCallback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/alipay/zoloz/hardware/camera/impl/AbsCamera1Impl;->getExif(Z)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/alipay/zoloz/hardware/camera/impl/AbsCamera1Impl;
+
+
+# direct methods
+.method constructor <init>(Lcom/alipay/zoloz/hardware/camera/impl/AbsCamera1Impl;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput-object p1, p0, Lcom/alipay/zoloz/hardware/camera/impl/AbsCamera1Impl$4;->this$0:Lcom/alipay/zoloz/hardware/camera/impl/AbsCamera1Impl;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public onShutter()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    return-void
+.end method

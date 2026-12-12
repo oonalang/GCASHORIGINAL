@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@android:color/white" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/constraintLayout" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp" android:paddingEnd="22.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0a2757" android:ellipsize="end" android:id="@id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginEnd="16.0dp" android:letterSpacing="0.01" app:layout_constraintEnd_toStartOf="@id/amount" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0a2757" android:id="@id/amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16.0dp" app:layout_constraintEnd_toStartOf="@id/detail" app:layout_constraintTop_toTopOf="parent" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0097" android:id="@id/description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:fontFamily="@font/hiraya_sans_medium" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/name" />
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/detail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="desc" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:srcCompat="@drawable/blue_dot_circle" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <include android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="0.8000001dp" layout="@layout/gct_border" />
+</rSTe01.cXkVN9.bA1To6>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="actionButtonBackground">#000000</color>
+    <color name="antelopIconColor">#dedee2</color>
+    <color name="antelopPromptBackgroundColor">#f5121212</color>
+    <color name="antelopPromptPrimaryColor">#ffffffff</color>
+    <color name="antelopPromptSecondaryColor">#ff606060</color>
+    <color name="antelopSecureDisplayBackgroundColor">#121212</color>
+    <color name="antelopSecureDisplayPrimaryColor">#fff</color>
+    <color name="antelopSecurePinInputColorPrimary">#ffffffff</color>
+    <color name="antelopSecurePinInputColorSecondary">#ff606060</color>
+    <color name="buttonClicked">#121314</color>
+    <color name="customButtonBackground">#404040</color>
+    <color name="messageColor">#a0a0a0</color>
+    <color name="metaColor">#c9c9c9</color>
+    <color name="tapandpay_sdk_default_color_background">#ff202124</color>
+    <color name="tapandpay_sdk_default_color_primary_variant">#ff669df6</color>
+    <color name="tapandpay_sdk_default_color_secondary">#ff394557</color>
+    <color name="titleColor">#c9c9c9</color>
+</resources>

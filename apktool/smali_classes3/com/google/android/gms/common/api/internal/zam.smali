@@ -1,0 +1,84 @@
+.class final Lcom/google/android/gms/common/api/internal/zam;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field private final zaa:I
+
+.field private final zab:Lcom/google/android/gms/common/ConnectionResult;
+
+
+# direct methods
+.method constructor <init>(Lcom/google/android/gms/common/ConnectionResult;I)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p1}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    iput-object p1, p0, Lcom/google/android/gms/common/api/internal/zam;->zab:Lcom/google/android/gms/common/ConnectionResult;
+
+    .line 8
+    .line 9
+    iput p2, p0, Lcom/google/android/gms/common/api/internal/zam;->zaa:I
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method final zaa()I
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    iget v0, p0, Lcom/google/android/gms/common/api/internal/zam;->zaa:I
+
+    return v0
+.end method
+
+.method final zab()Lcom/google/android/gms/common/ConnectionResult;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    iget-object v0, p0, Lcom/google/android/gms/common/api/internal/zam;->zab:Lcom/google/android/gms/common/ConnectionResult;
+
+    return-object v0
+.end method

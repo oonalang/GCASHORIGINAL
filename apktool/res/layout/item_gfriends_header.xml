@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_gfriends_contact_header_container" android:background="@android:color/white" android:paddingLeft="24.0dp" android:paddingTop="16.0dp" android:paddingRight="24.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="24.0dp" android:paddingVertical="16.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="20.0dp" android:textColor="@color/font_0a2757" android:id="@id/tv_initial" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingMultiplier="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:lineHeight="27.0dp" style="@style/GCashFontPrimary.Bold" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/view_gfriends_contacts_divider" android:background="#207c7a7a" android:layout_width="wrap_content" android:layout_height="1.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/cl_gfriends_contact_header_container" />
+</androidx.constraintlayout.widget.ConstraintLayout>

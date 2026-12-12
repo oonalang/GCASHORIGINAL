@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/bg_0052" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.tfL8l2 android:orientation="vertical" android:id="@id/svLayout" android:background="@color/bg_0052" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:layout_above="@id/btn_got_it">
+            <rSTe01.cXkVN9.f7WII2 android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:id="@id/lbl_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/text_0033" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_medium" />
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center_horizontal" android:id="@id/lbl_1" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/text_0034" android:layout_below="@id/lbl_title" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+                    <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:id="@id/step_1" android:layout_width="150.0dp" android:layout_height="150.0dp" android:src="@drawable/ic_mastercard_tutorial" android:layout_marginStart="5.0dp" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center_horizontal" android:id="@id/lbl_2" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_0035" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.f7WII2>
+        </rSTe01.cXkVN9.tfL8l2>
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:id="@id/btn_got_it" android:background="@drawable/bg_transparent_hover_10" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Got it!" android:layout_alignParentBottom="true" android:onClick="onClick" android:fontFamily="@font/hiraya_sans_regular" />
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.bA1To6>

@@ -1,0 +1,50 @@
+.class public final synthetic Lj7/b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lgcash/common_data/utility/retrofit/GreyListingProvider;
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final isWhiteListed(Ljava/lang/String;)Z
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p1}, Lcom/globe/gcash/android/di/Injector;->a(Ljava/lang/String;)Z
+
+    move-result p1
+
+    return p1
+.end method

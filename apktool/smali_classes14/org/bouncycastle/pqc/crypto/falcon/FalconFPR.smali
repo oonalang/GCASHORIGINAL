@@ -1,0 +1,28 @@
+.class Lorg/bouncycastle/pqc/crypto/falcon/FalconFPR;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field v:D
+
+
+# direct methods
+.method constructor <init>(D)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-wide p1, p0, Lorg/bouncycastle/pqc/crypto/falcon/FalconFPR;->v:D
+
+    return-void
+.end method

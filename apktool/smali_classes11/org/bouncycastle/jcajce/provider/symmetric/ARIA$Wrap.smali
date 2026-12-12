@@ -1,0 +1,37 @@
+.class public Lorg/bouncycastle/jcajce/provider/symmetric/ARIA$Wrap;
+.super Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseWrapCipher;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/bouncycastle/jcajce/provider/symmetric/ARIA;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "Wrap"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    new-instance v0, Lorg/bouncycastle/crypto/engines/ARIAWrapEngine;
+
+    invoke-direct {v0}, Lorg/bouncycastle/crypto/engines/ARIAWrapEngine;-><init>()V
+
+    invoke-direct {p0, v0}, Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseWrapCipher;-><init>(Lorg/bouncycastle/crypto/Wrapper;)V
+
+    return-void
+.end method

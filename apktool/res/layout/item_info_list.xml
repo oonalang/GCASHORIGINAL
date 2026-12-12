@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:id="@id/rl_info_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/ll_info_list" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/iv_info_list_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginEnd="8.0dp" app:srcCompat="@drawable/ic_info_default" />
+        <androidx.appcompat.widget.AppCompatTextView android:textAppearance="@style/Primary.Label.Small" android:textColor="@color/font_0a2757" android:layout_gravity="center_vertical" android:id="@id/tv_info_list_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GCash Number" />
+    </rSTe01.cXkVN9.usKwO3>
+    <androidx.appcompat.widget.AppCompatTextView android:textAppearance="@style/Secondary.Default.Caption" android:textColor="@color/font_445C85" android:layout_gravity="center_vertical" android:id="@id/tv_user_info" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GCash Number" android:layout_below="@id/ll_info_list" android:layout_marginStart="32.0dp" />
+</rSTe01.cXkVN9.f7WII2>

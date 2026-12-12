@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 style="@style/contentsquare_PopUpDialogLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.ezPNI4.vmhwz6 android:id="@id/developer_password" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/contentsquare_value_16dp" android:hint="@string/contentsquare_developer_settings_password_hint" android:inputType="textPassword" android:imeOptions="actionGo" android:importantForAutofill="no" />
+    <rSTe01.cXkVN9.slM7U0 android:textColor="@color/contentsquare_white_mid" android:id="@id/developer_password_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/contentsquare_value_16dp" android:text="@string/contentsquare_developer_settings_password_button" android:layout_below="@id/developer_password" android:layout_centerInParent="true" app:backgroundTint="@color/contentsquare_settings_color_accent" />
+</rSTe01.cXkVN9.f7WII2>

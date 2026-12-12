@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/dismiss_area" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <rSTe01.cXkVN9.bA1To6 android:id="@id/bottom_sheet" android:paddingTop="?actionBarSize" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:behavior_hideable="true" app:behavior_peekHeight="@dimen/belvedere_bottom_sheet_height" app:layout_behavior="@string/bottom_sheet_behavior">
+        <androidx.recyclerview.widget.RecyclerView android:layout_gravity="bottom" android:id="@id/image_list" android:background="#ffffffff" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" />
+    </rSTe01.cXkVN9.bA1To6>
+    <zendesk.belvedere.FloatingActionMenu android:layout_gravity="end|bottom" android:id="@id/floating_action_menu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dp" android:layout_marginEnd="4.0dp" android:accessibilityTraversalBefore="@id/image_list" />
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/image_stream_toolbar_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/ThemeOverlay.AppCompat.ActionBar" android:id="@id/image_stream_toolbar" android:background="?colorPrimary" android:layout_width="match_parent" android:layout_height="?actionBarSize" android:elevation="4.0dp" app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+        <rSTe01.cXkVN9.q69WT0 android:id="@id/image_stream_compat_shadow" android:background="@drawable/belvedere_toolbar_shadow" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="4.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

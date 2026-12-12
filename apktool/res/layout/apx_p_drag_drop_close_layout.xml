@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/apx_pip_close_ll" android:background="@drawable/apx_close_pip_bg" android:layout_width="match_parent" android:layout_height="100.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:layout_gravity="center" android:id="@id/apx_drag_tcv_close" android:background="@drawable/apx_close_bg" android:layout_width="80.0dp" android:layout_height="80.0dp">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/apx_drag_icon" android:visibility="visible" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@null" android:backgroundTint="@android:color/holo_red_dark" android:backgroundTintMode="add" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.usKwO3>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/biller_list_layout" android:background="@color/bg_F6F9FD" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/root_layout" android:background="@color/primary_dark_blue" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.Toolbar android:gravity="center" android:layout_gravity="top" android:id="@id/toolbar" android:background="@color/primary_dark_blue" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:titleTextAppearance="@style/GcToolbarPayBills"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+        <rSTe01.cXkVN9.f7WII2 android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.f7WII2 android:id="@id/search_view" android:background="@color/background_blue" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.f7WII2 android:gravity="center_vertical" android:background="@drawable/bg_search_bar" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <rSTe01.cXkVN9.yVD4b0 android:id="@id/search_iv" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@null" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" />
+                    <rSTe01.ezPNI4.vmhwz6 android:textAppearance="@style/search_some" android:textSize="@null" android:id="@id/searchEditText" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/search_some" android:layout_toRightOf="@id/search_iv" android:layout_centerVertical="true" android:lineSpacingExtra="10.0sp" android:inputType="text" android:fontFamily="@font/hiraya_sans_regular" android:paddingStart="5.0dp" />
+                    <rSTe01.cXkVN9.yVD4b0 android:id="@id/closeIv" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@null" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" android:layout_alignParentEnd="true" />
+                </rSTe01.cXkVN9.f7WII2>
+            </rSTe01.cXkVN9.f7WII2>
+            <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipe_refresh" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/search_view">
+                <ListView android:id="@id/lvBillers" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent" android:listSelector="@color/bg_0009" />
+            </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/noBillerLayout" android:background="@color/bg_0009" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:layout_width="200.0dp" android:layout_height="200.0dp" android:src="@drawable/img_gcat_sad_gray" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/bg_0027" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Pay Bills is currently not available.\nPlease check back later" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:id="@id/txtAdd" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="Add your favorites\nfrom the Billers' List" android:fontFamily="@font/hiraya_sans_regular" />
+</rSTe01.cXkVN9.bA1To6>

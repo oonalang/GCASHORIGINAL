@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:paddingLeft="@dimen/padding_regular" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SECURITY" android:fontFamily="@font/hiraya_sans_regular" />
+        <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+        <rSTe01.cXkVN9.f7WII2 android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_change_pin" android:background="@drawable/bg_transparent_hover_10" android:paddingLeft="@dimen/padding_regular" android:paddingTop="10.0dp" android:paddingRight="15.0dp" android:paddingBottom="10.0dp" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/change_mpin_iv" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@null" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/padding_regular" android:text="Change GCash MPIN" android:layout_toRightOf="@id/change_mpin_iv" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.yVD4b0 android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/ic_chevron_iris_blue" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        </rSTe01.cXkVN9.f7WII2>
+        <include android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="50.0dp" layout="@layout/inc_hr_0001" />
+        <rSTe01.cXkVN9.f7WII2 android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/btn_account_recovery" android:background="@drawable/bg_transparent_hover_10" android:paddingLeft="@dimen/padding_regular" android:paddingTop="10.0dp" android:paddingRight="15.0dp" android:paddingBottom="10.0dp" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/account_recovery_iv" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/ic_account_recovery_2" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/padding_regular" android:text="Account Authentication" android:layout_toRightOf="@id/account_recovery_iv" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_account_recovery_arrow" android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/ic_chevron_iris_blue" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="#00bdf1" android:id="@id/tv_recovery_is_set" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Set Now" android:layout_toLeftOf="@id/iv_account_recovery_arrow" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginEnd="10.0dp" />
+        </rSTe01.cXkVN9.f7WII2>
+        <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+    </rSTe01.cXkVN9.usKwO3>
+</merge>

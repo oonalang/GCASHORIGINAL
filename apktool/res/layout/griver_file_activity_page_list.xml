@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_file_list_root" android:background="@color/griver_file_viewer_bg" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.alibaba.griver.ui.ant.AUTitleBar android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <rSTe01.cXkVN9.bA1To6 android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.alibaba.griver.file.ui.ZoomRecyclerView android:id="@id/list" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.alibaba.griver.ui.ant.layout.AULinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_file_not_support" android:background="@color/griver_white" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.alibaba.griver.ui.ant.AUImageView android:id="@id/iv_file_not_support" android:layout_width="55.0dp" android:layout_height="55.0dp" android:layout_marginTop="90.0dp" android:src="@null" />
+            <com.alibaba.griver.ui.ant.text.AUTextView android:textSize="20.0sp" android:textColor="@color/griver_file_desc" android:gravity="center_horizontal" android:id="@id/tv_filename" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" />
+            <com.alibaba.griver.ui.ant.text.AUTextView android:textSize="16.0sp" android:textColor="@color/griver_file_desc" android:gravity="center_horizontal" android:id="@id/tv_file_not_support_desc" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_marginTop="16.0dp" android:text="@string/griver_unable_to_open_file_desc" android:layout_weight="1.0" android:lineSpacingMultiplier="1.5" android:layout_marginStart="33.0dp" android:layout_marginEnd="33.0dp" />
+            <com.alibaba.griver.ui.ant.text.AUTextView android:textSize="17.0sp" android:textColor="@color/griver_white" android:gravity="center" android:id="@id/tv_share_btn" android:background="@drawable/open_btn_background" android:layout_width="183.0dp" android:layout_height="48.0dp" android:layout_marginBottom="150.0dp" android:text="@string/griver_open_file_with" />
+        </com.alibaba.griver.ui.ant.layout.AULinearLayout>
+    </rSTe01.cXkVN9.bA1To6>
+</rSTe01.cXkVN9.usKwO3>

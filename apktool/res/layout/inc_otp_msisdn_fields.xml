@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:layout_below="@id/gcash" android:layout_centerHorizontal="true">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="10.0dp" android:text="Enter your Mobile Number" android:fontFamily="@font/hiraya_sans_medium" />
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+63" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.ezPNI4.vmhwz6 android:textSize="@null" android:textColor="@color/font_0002" android:textColorHint="@color/font_0021" android:id="@id/txt_msisdn" android:background="@null" android:layout_width="wrap_content" android:layout_height="40.0dp" android:maxLength="10" android:inputType="number" android:imeOptions="actionGo" android:textCursorDrawable="@null" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="1.0dp" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="Now available for all networks!" android:fontFamily="@font/hiraya_sans_medium" />
+    </rSTe01.cXkVN9.usKwO3>
+</merge>

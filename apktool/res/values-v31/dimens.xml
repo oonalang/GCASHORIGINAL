@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="five_cta_padding">0.0dp</dimen>
+    <dimen name="m3_control_ripple_color_selector_default_alpha">0.2</dimen>
+    <dimen name="m3_control_ripple_color_selector_hovered_alpha">0.1</dimen>
+    <dimen name="m3_control_ripple_color_selector_pressed_alpha">0.12</dimen>
+    <dimen name="product_display_margin_top">4.0dp</dimen>
+</resources>

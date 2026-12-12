@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/hc_revamp_v3_item_list_cl" android:background="@color/white" android:paddingLeft="24.0dp" android:paddingTop="12.0dp" android:paddingRight="24.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="24.0dp" android:paddingVertical="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/GCashFont.Headline.Block" android:textSize="16.0sp" android:textColor="#0a2757" android:gravity="start" android:id="@id/hc_revamp_v3_item_list_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/help_article_item_placeholder_long" android:drawablePadding="8.0dp" android:fontFamily="@font/hiraya_sans_medium" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

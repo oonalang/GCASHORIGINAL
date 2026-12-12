@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_f6f9fd" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="65.0dp" android:layout_marginLeft="24.0dp" android:layout_marginRight="24.0dp" android:layout_marginHorizontal="24.0dp">
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/TabLayoutStyleWith16SpSizeAndBoldFont_PrimaryLabelBase" android:textColor="@color/font_092367" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Filter" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.google.android.material.tabs.TabLayout android:id="@id/tab_layout" android:layout_width="wrap_content" android:layout_height="45.0dp" android:foregroundGravity="top" android:layout_marginStart="20.0dp" app:tabBackground="@drawable/tab_bg_inset" app:tabGravity="fill" app:tabIndicator="@drawable/tab_active_bg" app:tabIndicatorColor="@android:color/transparent" app:tabIndicatorGravity="center" app:tabIndicatorHeight="45.0dp" app:tabMinWidth="50.0dp" app:tabMode="auto" app:tabPaddingBottom="2.0dp" app:tabPaddingEnd="12.0dp" app:tabPaddingStart="12.0dp" app:tabPaddingTop="2.0dp" app:tabRippleColor="@null" app:tabSelectedTextColor="#005ce5" app:tabTextAppearance="@style/TabLayoutStyleWith16SpSizeAndBoldFont_PrimaryLabelBase" app:tabTextColor="@color/font_8593ab" />
+    </rSTe01.cXkVN9.usKwO3>
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipe_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.bA1To6 android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_message_list" android:paddingTop="@dimen/_8dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/cl_empty_state" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                <rSTe01.cXkVN9.yVD4b0 android:layout_width="57.0dp" android:layout_height="41.0dp" android:layout_marginBottom="24.0dp" android:scaleType="fitXY" android:contentDescription="@string/app_name" app:srcCompat="@drawable/ic_inbox_empty" />
+                <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Headlines.Segment" android:textColor="@color/font_025ae9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="There’s nothing here" />
+                <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Secondary.Bold.Caption" android:textColor="@color/font_0035" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="Keep an eye out for notifications in this space." />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.bA1To6>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</rSTe01.cXkVN9.usKwO3>

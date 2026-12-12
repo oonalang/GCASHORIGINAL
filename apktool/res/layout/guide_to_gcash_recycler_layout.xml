@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_margin="6.0dp" app:cardCornerRadius="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/main_container" android:background="@color/bg_F6F9FD" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/imageview" android:layout_width="match_parent" android:layout_height="120.0dp" android:scaleType="fitXY" />
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/GCashFont.Headline.Block" android:textSize="18.0sp" android:textColor="@color/font_0A2757" android:id="@id/textView" android:paddingLeft="16.0dp" android:paddingTop="12.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="@color/font_6780A9" android:id="@id/textView1" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_semibold" />
+    </rSTe01.cXkVN9.usKwO3>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="#ffffff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/linearLayout" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/content_ginvest_toolbar" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/risk_layout" android:background="@null" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:paddingEnd="13.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="@color/font_0099" android:id="@id/riskProfile" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/risk_appetite_label" android:lineSpacingExtra="6.0sp" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="24.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textStyle="normal" android:textColor="@color/dark_blue" android:id="@id/tvRiskProfile" android:background="@drawable/light_blue_ripple_button" android:paddingLeft="7.0dp" android:paddingRight="7.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingExtra="6.0sp" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="8.0dp" app:layout_constraintBottom_toBottomOf="@id/riskProfile" app:layout_constraintStart_toEndOf="@id/riskProfile" app:layout_constraintTop_toTopOf="@id/riskProfile" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <rSTe01.cXkVN9.f7WII2 android:id="@id/custom_layout" android:background="@color/bg_0009" android:focusableInTouchMode="true" android:descendantFocusability="beforeDescendants" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/risk_layout">
+                <com.google.android.material.tabs.TabLayout android:id="@id/custom_tabs" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="wrap_content" app:tabIndicatorColor="@color/blue_b500" app:tabSelectedTextColor="@color/blue_b500" app:tabTextAppearance="@style/tab_text.2" app:tabTextColor="#9e9e9e" />
+                <androidx.viewpager.widget.ViewPager android:id="@id/buy_sell_viewpager" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/custom_tabs" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+            </rSTe01.cXkVN9.f7WII2>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </rSTe01.cXkVN9.usKwO3>
+</androidx.constraintlayout.widget.ConstraintLayout>

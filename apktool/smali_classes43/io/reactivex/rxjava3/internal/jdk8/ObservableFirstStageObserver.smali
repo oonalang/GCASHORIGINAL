@@ -1,0 +1,163 @@
+.class public final Lio/reactivex/rxjava3/internal/jdk8/ObservableFirstStageObserver;
+.super Lio/reactivex/rxjava3/internal/jdk8/i;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lio/reactivex/rxjava3/internal/jdk8/i<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final g:Z
+
+.field final h:Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TT;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(ZLjava/lang/Object;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(ZTT;)V"
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Lio/reactivex/rxjava3/internal/jdk8/i;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-boolean p1, p0, Lio/reactivex/rxjava3/internal/jdk8/ObservableFirstStageObserver;->g:Z
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lio/reactivex/rxjava3/internal/jdk8/ObservableFirstStageObserver;->h:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public onComplete()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p0}, Lio/reactivex/rxjava3/internal/jdk8/f;->a(Lio/reactivex/rxjava3/internal/jdk8/ObservableFirstStageObserver;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-nez v0, :cond_2
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Lio/reactivex/rxjava3/internal/jdk8/i;->clear()V
+
+    .line 8
+    .line 9
+    .line 10
+    iget-boolean v0, p0, Lio/reactivex/rxjava3/internal/jdk8/ObservableFirstStageObserver;->g:Z
+
+    .line 11
+    .line 12
+    if-eqz v0, :cond_1
+
+    .line 13
+    .line 14
+    iget-object v0, p0, Lio/reactivex/rxjava3/internal/jdk8/ObservableFirstStageObserver;->h:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    invoke-virtual {p0, v0}, Lio/reactivex/rxjava3/internal/jdk8/i;->complete(Ljava/lang/Object;)Z
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+
+    .line 20
+    :cond_1
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    .line 21
+    .line 22
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {p0, v0}, Lio/reactivex/rxjava3/internal/jdk8/i;->completeExceptionally(Ljava/lang/Throwable;)Z
+
+    .line 26
+    .line 27
+    .line 28
+    :cond_2
+    return-void
+.end method
+
+.method public onNext(Ljava/lang/Object;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-virtual {p0, p1}, Lio/reactivex/rxjava3/internal/jdk8/i;->complete(Ljava/lang/Object;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

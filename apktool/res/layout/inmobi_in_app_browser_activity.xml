@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/inmobi_in_app_browser_webview_container" android:background="@color/im_browser_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/inmobi_in_app_browser_bottom_bar" android:background="@android:drawable/bottom_bar" android:layout_width="match_parent" android:layout_height="48.0dp" android:weightSum="100.0" android:layout_alignParentBottom="true">
+            <rSTe01.cXkVN9.bA1To6 android:id="@id/inmobi_in_app_browser_close_slot" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="25.0" />
+            <rSTe01.cXkVN9.bA1To6 android:id="@id/inmobi_in_app_browser_refresh_slot" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="25.0" />
+            <rSTe01.cXkVN9.bA1To6 android:id="@id/inmobi_in_app_browser_back_slot" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="25.0" />
+            <rSTe01.cXkVN9.bA1To6 android:id="@id/inmobi_in_app_browser_forward_slot" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="25.0" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+    <rSTe01.cXkVN9.bA1To6 android:id="@id/inmobi_in_app_browser_loader_overlay" android:background="@color/im_browser_loader_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.aV9mm2 android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" style="?android:progressBarStyleSmall" />
+    </rSTe01.cXkVN9.bA1To6>
+</rSTe01.cXkVN9.bA1To6>

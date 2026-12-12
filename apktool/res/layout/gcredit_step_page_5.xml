@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolbar_layout" layout="@layout/gcredit_partial_toolbar_standard" />
+    <androidx.cardview.widget.CardView android:id="@id/cardSuccess" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_24sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/toolbar_layout" style="@style/GCredit.CardViewCorner">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:paddingLeft="@dimen/_16sdp" android:paddingTop="@dimen/_48sdp" android:paddingRight="@dimen/_16sdp" android:paddingBottom="@dimen/_24sdp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_16sdp">
+            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:id="@id/ivSuccess" android:layout_width="106.0dp" android:layout_height="106.0dp" android:src="@null" android:importantForAccessibility="no" />
+            <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:id="@id/tvHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:text="@string/gcredit_introduction_success_header" style="@style/GCredit.Success.Header" />
+            <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:id="@id/tvMessage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_8sdp" android:text="@string/gcredit_introduction_success_message" style="@style/GCredit.Success.Message" />
+        </rSTe01.cXkVN9.usKwO3>
+    </androidx.cardview.widget.CardView>
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/viewDimOverlay" android:background="@color/gcredit_dim_overlay" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

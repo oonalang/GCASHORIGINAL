@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/fl_tpr_conatiner" android:background="@color/new_profile_blue" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/tb_nfc_receipt" android:tag="Payment" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/content_new_toolbar" />
+        <rSTe01.cXkVN9.tfL8l2 android:id="@id/sv_tpr" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <rSTe01.cXkVN9.f7WII2 android:id="@id/rl_tpr_receipt_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_tpr_container" android:background="@drawable/bg_rectangle_receipt_top" android:paddingTop="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/ll_tpr_header" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Headlines.Section" android:textColor="@color/font_0047" android:id="@id/tv_tpr_merchant_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Merchant Name" />
+                            <rSTe01.cXkVN9.wLlXh5 android:id="@id/tv_tpr_payment_type_loading" android:background="@color/bg_light_grey" android:layout_width="88.0dp" android:layout_height="wrap_content" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Fine" android:textColor="@color/font_0102" android:id="@id/tv_tpr_payment_type" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Paid via GCash" android:alpha="0.7" />
+                        </rSTe01.cXkVN9.usKwO3>
+                        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_vertical" android:id="@id/iv_tpr_hourglass" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_nfc_pending" />
+                        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_vertical" android:id="@id/iv_tpr_success" android:visibility="gone" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_receipt_success_notification" />
+                    </rSTe01.cXkVN9.usKwO3>
+                    <rSTe01.cXkVN9.q69WT0 android:background="@color/font_D6DCE7" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" />
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/rl_tpr_amount_details" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.f7WII2 android:id="@id/rl_amount_local" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Small.Light" android:textColor="@color/font_0099" android:id="@id/tv_tpr_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Amount" android:alpha="0.6" android:layout_alignParentStart="true" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Small.Light" android:textColor="@color/font_0099" android:id="@id/tv_tpr_amount_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="500.00" android:layout_alignParentEnd="true" />
+                        </rSTe01.cXkVN9.f7WII2>
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_amount_international" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <rSTe01.cXkVN9.q69WT0 android:background="@color/font_D6DCE7" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" />
+                            <rSTe01.cXkVN9.f7WII2 android:id="@id/rl_amount_international" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <rSTe01.cXkVN9.wLlXh5 android:id="@id/tv_tpr_amount_int_loading" android:background="@color/bg_light_grey" android:layout_width="104.0dp" android:layout_height="wrap_content" />
+                                <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Small.Light" android:textColor="@color/font_0099" android:id="@id/tv_tpr_amount_int" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Exchange Rate" android:alpha="0.6" android:layout_alignParentStart="true" />
+                                <rSTe01.cXkVN9.wLlXh5 android:id="@id/tv_tpr_amount_int_value_loading" android:background="@color/bg_light_grey" android:layout_width="104.0dp" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+                                <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Small.Light" android:textColor="@color/font_0099" android:id="@id/tv_tpr_amount_int_value" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SGD 1 = PHP 0.1" android:layout_alignParentEnd="true" />
+                            </rSTe01.cXkVN9.f7WII2>
+                        </rSTe01.cXkVN9.usKwO3>
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_tpr_total" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+                            <rSTe01.cXkVN9.q69WT0 android:background="@color/font_D6DCE7" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" />
+                            <rSTe01.cXkVN9.f7WII2 android:id="@id/ll_tpr_total_details" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Base" android:textColor="@color/font_0102" android:id="@id/ll_tpr_total_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total" android:layout_alignParentStart="true" />
+                                <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Base.Multiline" android:textColor="@color/font_0102" android:id="@id/tv_tpr_total_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="500.00" android:layout_alignParentEnd="true" />
+                            </rSTe01.cXkVN9.f7WII2>
+                        </rSTe01.cXkVN9.usKwO3>
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.usKwO3>
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_tpr_bottom" android:background="@drawable/bg_rectangle_receipt_bottom" android:paddingTop="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/ll_tpr_container" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+                    <rSTe01.cXkVN9.f7WII2 android:id="@id/ll_tpr_date_details" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.wLlXh5 android:id="@id/tv_tpr_date_loading" android:background="@color/bg_light_grey" android:layout_width="88.0dp" android:layout_height="wrap_content" android:layout_marginBottom="3.0dp" android:layout_alignParentStart="true" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Small.Light" android:textColor="@color/font_0099" android:id="@id/tv_tpr_date" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Date" android:alpha="0.6" android:layout_alignParentStart="true" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Secondary.Bold.Caption" android:textColor="@color/font_0099" android:id="@id/tv_tpr_date_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="May 24, 2022 4:30 PM" android:alpha="0.6" android:layout_alignParentEnd="true" />
+                    </rSTe01.cXkVN9.f7WII2>
+                    <rSTe01.cXkVN9.f7WII2 android:id="@id/ll_tpr_reference_details" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.wLlXh5 android:id="@id/tv_tpr_reference_loading" android:background="@color/bg_light_grey" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Small.Light" android:textColor="@color/font_0099" android:id="@id/tv_tpr_reference" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Reference No." android:alpha="0.6" android:layout_alignParentStart="true" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Base" android:textColor="@color/font_0099" android:id="@id/tv_tpr_reference_value" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="165A25912345" android:layout_toStartOf="@id/iv_tpr_copy" />
+                        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_tpr_copy" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:src="@drawable/ic_nfc_copy" android:scaleType="centerCrop" android:adjustViewBounds="true" android:layout_alignParentEnd="true" />
+                    </rSTe01.cXkVN9.f7WII2>
+                    <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_tpr_banner" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_marginTop="20.0dp" android:src="@drawable/img_ad_default" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+                        <androidx.appcompat.widget.AppCompatTextView android:textAppearance="@style/Primary.Label.Fine" android:textColor="@color/font_90A8D0" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_tpr_powered_by" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/msg_powered_by" />
+                        <rSTe01.cXkVN9.usKwO3 android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_tpr_mastercard" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginEnd="@dimen/space_medium" app:layout_constraintHorizontal_chainStyle="packed" app:srcCompat="@drawable/ic_mastercard" />
+                            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_tpr_alipay" android:layout_width="60.0dp" android:layout_height="35.0dp" app:srcCompat="@drawable/ic_alipay_mc" />
+                        </rSTe01.cXkVN9.usKwO3>
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.usKwO3>
+                <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ll_tpr_dl_share_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:weightSum="2.0" android:layout_alignParentBottom="true">
+                    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="horizontal" android:id="@id/ll_tpr_dl_container" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="@dimen/_10sdp" android:layout_weight="1.0" android:paddingStart="50.0dp">
+                        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_tpr_save" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@null" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Base" android:textColor="@color/font_0025" android:id="@id/tv_tpr_download" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Download" android:layout_marginStart="5.0dp" />
+                    </rSTe01.cXkVN9.usKwO3>
+                    <rSTe01.cXkVN9.q69WT0 android:id="@id/v_tpr_div" android:background="#0a60e5" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginStart="24.0dp" android:layout_marginEnd="20.0dp" />
+                    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="horizontal" android:id="@id/ll_tpr_share_contianer" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="@dimen/_10sdp" android:layout_weight="1.0" android:paddingEnd="50.0dp">
+                        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_tpr_share" android:layout_width="24.0dp" android:layout_height="24.0dp" app:srcCompat="@null" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Base" android:textColor="@color/font_0025" android:id="@id/tv_tpr_share" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Share" android:layout_marginStart="5.0dp" />
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.f7WII2>
+        </rSTe01.cXkVN9.tfL8l2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:background="#40808080" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/rich_image" android:padding="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@android:drawable/ic_menu_share" android:contentDescription="@null" />
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/rich_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/rich_image" android:layout_alignParentEnd="true" />
+</rSTe01.cXkVN9.f7WII2>

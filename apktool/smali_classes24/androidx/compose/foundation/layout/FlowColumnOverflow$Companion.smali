@@ -1,0 +1,1427 @@
+.class public final Landroidx/compose/foundation/layout/FlowColumnOverflow$Companion;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Landroidx/compose/foundation/layout/ExperimentalLayoutApi;
+.end annotation
+
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/compose/foundation/layout/FlowColumnOverflow;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+.annotation runtime Lkotlin/Deprecated;
+    message = "FlowLayout overflow is no longer maintained"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000:\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0008\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0010\u0008\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008\u0087\u0003\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J+\u0010\u000c\u001a\u00020\u00052\u001c\u0010\r\u001a\u0018\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u00100\u000e\u00a2\u0006\u0002\u0008\u0011\u00a2\u0006\u0002\u0008\u0012H\u0007\u00a2\u0006\u0002\u0010\u0013J_\u0010\u0014\u001a\u00020\u00052\u001c\u0010\u000c\u001a\u0018\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u00100\u000e\u00a2\u0006\u0002\u0008\u0011\u00a2\u0006\u0002\u0008\u00122\u001c\u0010\u0015\u001a\u0018\u0012\u0004\u0012\u00020\u000f\u0012\u0004\u0012\u00020\u00100\u000e\u00a2\u0006\u0002\u0008\u0011\u00a2\u0006\u0002\u0008\u00122\u0008\u0008\u0002\u0010\u0016\u001a\u00020\u00172\u0008\u0008\u0002\u0010\u0018\u001a\u00020\u0019H\u0007\u00a2\u0006\u0004\u0008\u001a\u0010\u001bR\u001c\u0010\u0004\u001a\u00020\u00058\u0006X\u0087\u0004\u00a2\u0006\u000e\n\u0000\u0012\u0004\u0008\u0006\u0010\u0003\u001a\u0004\u0008\u0007\u0010\u0008R\u001c\u0010\t\u001a\u00020\u00058\u0006X\u0087\u0004\u00a2\u0006\u000e\n\u0000\u0012\u0004\u0008\n\u0010\u0003\u001a\u0004\u0008\u000b\u0010\u0008\u00a8\u0006\u001c"
+    }
+    d2 = {
+        "Landroidx/compose/foundation/layout/FlowColumnOverflow$Companion;",
+        "",
+        "<init>",
+        "()V",
+        "Visible",
+        "Landroidx/compose/foundation/layout/FlowColumnOverflow;",
+        "getVisible$annotations",
+        "getVisible",
+        "()Landroidx/compose/foundation/layout/FlowColumnOverflow;",
+        "Clip",
+        "getClip$annotations",
+        "getClip",
+        "expandIndicator",
+        "content",
+        "Lkotlin/Function1;",
+        "Landroidx/compose/foundation/layout/FlowColumnOverflowScope;",
+        "",
+        "Landroidx/compose/runtime/Composable;",
+        "Lkotlin/ExtensionFunctionType;",
+        "(Lkotlin/jvm/functions/Function3;)Landroidx/compose/foundation/layout/FlowColumnOverflow;",
+        "expandOrCollapseIndicator",
+        "collapseIndicator",
+        "minColumnsToShowCollapse",
+        "",
+        "minWidthToShowCollapse",
+        "Landroidx/compose/ui/unit/Dp;",
+        "expandOrCollapseIndicator--jt2gSs",
+        "(Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;IFLandroidx/compose/runtime/Composer;II)Landroidx/compose/foundation/layout/FlowColumnOverflow;",
+        "foundation-layout"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x0,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/SourceDebugExtension;
+    value = {
+        "SMAP\nFlowLayoutOverflow.kt\nKotlin\n*S Kotlin\n*F\n+ 1 FlowLayoutOverflow.kt\nandroidx/compose/foundation/layout/FlowColumnOverflow$Companion\n+ 2 Dp.kt\nandroidx/compose/ui/unit/DpKt\n+ 3 CompositionLocal.kt\nandroidx/compose/runtime/CompositionLocal\n+ 4 fake.kt\nkotlin/jvm/internal/FakeKt\n+ 5 Composer.kt\nandroidx/compose/runtime/ComposerKt\n*L\n1#1,851:1\n122#2:852\n75#3:853\n1#4:854\n1128#5,6:855\n*S KotlinDebug\n*F\n+ 1 FlowLayoutOverflow.kt\nandroidx/compose/foundation/layout/FlowColumnOverflow$Companion\n*L\n267#1:852\n270#1:853\n271#1:855,6\n*E\n"
+    }
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Landroidx/compose/foundation/layout/FlowColumnOverflow$Companion;-><init>()V
+
+    return-void
+.end method
+
+.method public static synthetic a(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lkotlin/Unit;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p0, p1, p2, p3}, Landroidx/compose/foundation/layout/FlowColumnOverflow$Companion;->j(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lkotlin/Unit;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic b(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lkotlin/Unit;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p0, p1, p2, p3}, Landroidx/compose/foundation/layout/FlowColumnOverflow$Companion;->h(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lkotlin/Unit;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic c(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lkotlin/Unit;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p0, p1, p2, p3}, Landroidx/compose/foundation/layout/FlowColumnOverflow$Companion;->l(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lkotlin/Unit;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic d(Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/layout/FlowLayoutOverflowState;)Lkotlin/jvm/functions/Function2;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p0, p1}, Landroidx/compose/foundation/layout/FlowColumnOverflow$Companion;->k(Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/layout/FlowLayoutOverflowState;)Lkotlin/jvm/functions/Function2;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic e(Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/layout/FlowLayoutOverflowState;)Lkotlin/jvm/functions/Function2;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p0, p1}, Landroidx/compose/foundation/layout/FlowColumnOverflow$Companion;->g(Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/layout/FlowLayoutOverflowState;)Lkotlin/jvm/functions/Function2;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic f(Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/layout/FlowLayoutOverflowState;)Lkotlin/jvm/functions/Function2;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p0, p1}, Landroidx/compose/foundation/layout/FlowColumnOverflow$Companion;->i(Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/layout/FlowLayoutOverflowState;)Lkotlin/jvm/functions/Function2;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static final g(Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/layout/FlowLayoutOverflowState;)Lkotlin/jvm/functions/Function2;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    new-instance v0, Landroidx/compose/foundation/layout/y0;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p1, p0}, Landroidx/compose/foundation/layout/y0;-><init>(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;Lkotlin/jvm/functions/Function3;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const p0, -0x461a2c11
+
+    .line 7
+    .line 8
+    .line 9
+    const/4 p1, 0x1
+
+    .line 10
+    invoke-static {p0, p1, v0}, Landroidx/compose/runtime/internal/ComposableLambdaKt;->composableLambdaInstance(IZLjava/lang/Object;)Landroidx/compose/runtime/internal/ComposableLambda;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    return-object p0
+.end method
+
+.method public static synthetic getClip$annotations()V
+    .locals 1
+    .annotation build Landroidx/compose/foundation/layout/ExperimentalLayoutApi;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    return-void
+.end method
+
+.method public static synthetic getVisible$annotations()V
+    .locals 1
+    .annotation build Landroidx/compose/foundation/layout/ExperimentalLayoutApi;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    return-void
+.end method
+
+.method private static final h(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lkotlin/Unit;
+    .locals 4
+    .annotation build Landroidx/compose/runtime/Composable;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    and-int/lit8 v0, p3, 0x3
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    if-eq v0, v1, :cond_1
+
+    .line 6
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    goto :goto_1
+
+    .line 9
+    :cond_1
+    move v0, v2
+
+    .line 10
+    :goto_1
+    and-int/lit8 v1, p3, 0x1
+
+    .line 11
+    .line 12
+    invoke-interface {p2, v0, v1}, Landroidx/compose/runtime/Composer;->shouldExecute(ZI)Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    if-eqz v0, :cond_3
+
+    .line 17
+    .line 18
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    if-eqz v0, :cond_2
+
+    .line 23
+    .line 24
+    const/4 v0, -0x1
+
+    .line 25
+    const-string v1, "androidx.compose.foundation.layout.FlowColumnOverflow.Companion.expandIndicator.<anonymous>.<anonymous> (FlowLayoutOverflow.kt:231)"
+
+    .line 26
+    .line 27
+    const v3, -0x461a2c11
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-static {v3, p3, v0, v1}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    .line 31
+    .line 32
+    .line 33
+    :cond_2
+    new-instance p3, Landroidx/compose/foundation/layout/FlowColumnOverflowScopeImpl;
+
+    .line 34
+    .line 35
+    invoke-direct {p3, p0}, Landroidx/compose/foundation/layout/FlowColumnOverflowScopeImpl;-><init>(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;)V
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p0
+
+    .line 42
+    invoke-interface {p1, p3, p2, p0}, Lkotlin/jvm/functions/Function3;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 46
+    .line 47
+    .line 48
+    move-result p0
+
+    .line 49
+    if-eqz p0, :cond_4
+
+    .line 50
+    .line 51
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    .line 52
+    .line 53
+    .line 54
+    goto :goto_2
+
+    .line 55
+    :cond_3
+    const-string p0, "androidx.compose.foundation.layout.FlowColumnOverflow$Companion"
+
+    .line 56
+    .line 57
+    const-string p1, "expandIndicator$lambda$0$0"
+
+    .line 58
+    .line 59
+    invoke-static {p2, p0, p1}, Lio/heap/autocapture/compose/instrumentation/HeapInstrumentation;->instrumentSkipToGroupEnd(Landroidx/compose/runtime/Composer;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 60
+    .line 61
+    .line 62
+    :cond_4
+    :goto_2
+    sget-object p0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 63
+    .line 64
+    return-object p0
+.end method
+
+.method private static final i(Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/layout/FlowLayoutOverflowState;)Lkotlin/jvm/functions/Function2;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    new-instance v0, Landroidx/compose/foundation/layout/z0;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p1, p0}, Landroidx/compose/foundation/layout/z0;-><init>(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;Lkotlin/jvm/functions/Function3;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const p0, 0x56c3d76d
+
+    .line 7
+    .line 8
+    .line 9
+    const/4 p1, 0x1
+
+    .line 10
+    invoke-static {p0, p1, v0}, Landroidx/compose/runtime/internal/ComposableLambdaKt;->composableLambdaInstance(IZLjava/lang/Object;)Landroidx/compose/runtime/internal/ComposableLambda;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    return-object p0
+.end method
+
+.method private static final j(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lkotlin/Unit;
+    .locals 4
+    .annotation build Landroidx/compose/runtime/Composable;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    and-int/lit8 v0, p3, 0x3
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    if-eq v0, v1, :cond_1
+
+    .line 6
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    goto :goto_1
+
+    .line 9
+    :cond_1
+    move v0, v2
+
+    .line 10
+    :goto_1
+    and-int/lit8 v1, p3, 0x1
+
+    .line 11
+    .line 12
+    invoke-interface {p2, v0, v1}, Landroidx/compose/runtime/Composer;->shouldExecute(ZI)Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    if-eqz v0, :cond_3
+
+    .line 17
+    .line 18
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    if-eqz v0, :cond_2
+
+    .line 23
+    .line 24
+    const/4 v0, -0x1
+
+    .line 25
+    const-string v1, "androidx.compose.foundation.layout.FlowColumnOverflow.Companion.expandOrCollapseIndicator.<anonymous>.<anonymous>.<anonymous> (FlowLayoutOverflow.kt:278)"
+
+    .line 26
+    .line 27
+    const v3, 0x56c3d76d
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-static {v3, p3, v0, v1}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    .line 31
+    .line 32
+    .line 33
+    :cond_2
+    new-instance p3, Landroidx/compose/foundation/layout/FlowColumnOverflowScopeImpl;
+
+    .line 34
+    .line 35
+    invoke-direct {p3, p0}, Landroidx/compose/foundation/layout/FlowColumnOverflowScopeImpl;-><init>(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;)V
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p0
+
+    .line 42
+    invoke-interface {p1, p3, p2, p0}, Lkotlin/jvm/functions/Function3;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 46
+    .line 47
+    .line 48
+    move-result p0
+
+    .line 49
+    if-eqz p0, :cond_4
+
+    .line 50
+    .line 51
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    .line 52
+    .line 53
+    .line 54
+    goto :goto_2
+
+    .line 55
+    :cond_3
+    const-string p0, "androidx.compose.foundation.layout.FlowColumnOverflow$Companion"
+
+    .line 56
+    .line 57
+    const-string p1, "expandOrCollapseIndicator__jt2gSs$lambda$1$0$0"
+
+    .line 58
+    .line 59
+    invoke-static {p2, p0, p1}, Lio/heap/autocapture/compose/instrumentation/HeapInstrumentation;->instrumentSkipToGroupEnd(Landroidx/compose/runtime/Composer;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 60
+    .line 61
+    .line 62
+    :cond_4
+    :goto_2
+    sget-object p0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 63
+    .line 64
+    return-object p0
+.end method
+
+.method private static final k(Lkotlin/jvm/functions/Function3;Landroidx/compose/foundation/layout/FlowLayoutOverflowState;)Lkotlin/jvm/functions/Function2;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    new-instance v0, Landroidx/compose/foundation/layout/a1;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p1, p0}, Landroidx/compose/foundation/layout/a1;-><init>(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;Lkotlin/jvm/functions/Function3;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const p0, -0x3536214c    # -6614874.0f
+
+    .line 7
+    .line 8
+    .line 9
+    const/4 p1, 0x1
+
+    .line 10
+    invoke-static {p0, p1, v0}, Landroidx/compose/runtime/internal/ComposableLambdaKt;->composableLambdaInstance(IZLjava/lang/Object;)Landroidx/compose/runtime/internal/ComposableLambda;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    return-object p0
+.end method
+
+.method private static final l(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)Lkotlin/Unit;
+    .locals 4
+    .annotation build Landroidx/compose/runtime/Composable;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    and-int/lit8 v0, p3, 0x3
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    if-eq v0, v1, :cond_1
+
+    .line 6
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    goto :goto_1
+
+    .line 9
+    :cond_1
+    move v0, v2
+
+    .line 10
+    :goto_1
+    and-int/lit8 v1, p3, 0x1
+
+    .line 11
+    .line 12
+    invoke-interface {p2, v0, v1}, Landroidx/compose/runtime/Composer;->shouldExecute(ZI)Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    if-eqz v0, :cond_3
+
+    .line 17
+    .line 18
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    if-eqz v0, :cond_2
+
+    .line 23
+    .line 24
+    const/4 v0, -0x1
+
+    .line 25
+    const-string v1, "androidx.compose.foundation.layout.FlowColumnOverflow.Companion.expandOrCollapseIndicator.<anonymous>.<anonymous>.<anonymous> (FlowLayoutOverflow.kt:285)"
+
+    .line 26
+    .line 27
+    const v3, -0x3536214c    # -6614874.0f
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-static {v3, p3, v0, v1}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    .line 31
+    .line 32
+    .line 33
+    :cond_2
+    new-instance p3, Landroidx/compose/foundation/layout/FlowColumnOverflowScopeImpl;
+
+    .line 34
+    .line 35
+    invoke-direct {p3, p0}, Landroidx/compose/foundation/layout/FlowColumnOverflowScopeImpl;-><init>(Landroidx/compose/foundation/layout/FlowLayoutOverflowState;)V
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p0
+
+    .line 42
+    invoke-interface {p1, p3, p2, p0}, Lkotlin/jvm/functions/Function3;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 46
+    .line 47
+    .line 48
+    move-result p0
+
+    .line 49
+    if-eqz p0, :cond_4
+
+    .line 50
+    .line 51
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    .line 52
+    .line 53
+    .line 54
+    goto :goto_2
+
+    .line 55
+    :cond_3
+    const-string p0, "androidx.compose.foundation.layout.FlowColumnOverflow$Companion"
+
+    .line 56
+    .line 57
+    const-string p1, "expandOrCollapseIndicator__jt2gSs$lambda$1$1$0"
+
+    .line 58
+    .line 59
+    invoke-static {p2, p0, p1}, Lio/heap/autocapture/compose/instrumentation/HeapInstrumentation;->instrumentSkipToGroupEnd(Landroidx/compose/runtime/Composer;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 60
+    .line 61
+    .line 62
+    :cond_4
+    :goto_2
+    sget-object p0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 63
+    .line 64
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final expandIndicator(Lkotlin/jvm/functions/Function3;)Landroidx/compose/foundation/layout/FlowColumnOverflow;
+    .locals 8
+    .param p1    # Lkotlin/jvm/functions/Function3;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Landroidx/compose/foundation/layout/ExperimentalLayoutApi;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/jvm/functions/Function3<",
+            "-",
+            "Landroidx/compose/foundation/layout/FlowColumnOverflowScope;",
+            "-",
+            "Landroidx/compose/runtime/Composer;",
+            "-",
+            "Ljava/lang/Integer;",
+            "Lkotlin/Unit;",
+            ">;)",
+            "Landroidx/compose/foundation/layout/FlowColumnOverflow;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    new-instance v4, Landroidx/compose/foundation/layout/v0;
+
+    .line 2
+    .line 3
+    invoke-direct {v4, p1}, Landroidx/compose/foundation/layout/v0;-><init>(Lkotlin/jvm/functions/Function3;)V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Landroidx/compose/foundation/layout/FlowColumnOverflow;
+
+    .line 7
+    .line 8
+    sget-object v1, Landroidx/compose/foundation/layout/FlowLayoutOverflow$OverflowType;->ExpandIndicator:Landroidx/compose/foundation/layout/FlowLayoutOverflow$OverflowType;
+
+    .line 9
+    .line 10
+    const/16 v6, 0x16
+
+    .line 11
+    .line 12
+    const/4 v7, 0x0
+
+    .line 13
+    const/4 v2, 0x0
+
+    .line 14
+    const/4 v3, 0x0
+
+    .line 15
+    const/4 v5, 0x0
+
+    .line 16
+    invoke-direct/range {v0 .. v7}, Landroidx/compose/foundation/layout/FlowColumnOverflow;-><init>(Landroidx/compose/foundation/layout/FlowLayoutOverflow$OverflowType;IILkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-object v0
+.end method
+
+.method public final expandOrCollapseIndicator--jt2gSs(Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;IFLandroidx/compose/runtime/Composer;II)Landroidx/compose/foundation/layout/FlowColumnOverflow;
+    .locals 11
+    .param p1    # Lkotlin/jvm/functions/Function3;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lkotlin/jvm/functions/Function3;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p5    # Landroidx/compose/runtime/Composer;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/compose/foundation/layout/ExperimentalLayoutApi;
+    .end annotation
+
+    .annotation build Landroidx/compose/runtime/Composable;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/jvm/functions/Function3<",
+            "-",
+            "Landroidx/compose/foundation/layout/FlowColumnOverflowScope;",
+            "-",
+            "Landroidx/compose/runtime/Composer;",
+            "-",
+            "Ljava/lang/Integer;",
+            "Lkotlin/Unit;",
+            ">;",
+            "Lkotlin/jvm/functions/Function3<",
+            "-",
+            "Landroidx/compose/foundation/layout/FlowColumnOverflowScope;",
+            "-",
+            "Landroidx/compose/runtime/Composer;",
+            "-",
+            "Ljava/lang/Integer;",
+            "Lkotlin/Unit;",
+            ">;IF",
+            "Landroidx/compose/runtime/Composer;",
+            "II)",
+            "Landroidx/compose/foundation/layout/FlowColumnOverflow;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    move-object/from16 v0, p5
+
+    .line 2
+    .line 3
+    move/from16 v1, p6
+
+    .line 4
+    .line 5
+    and-int/lit8 v2, p7, 0x4
+
+    .line 6
+    .line 7
+    const/4 v3, 0x1
+
+    .line 8
+    if-eqz v2, :cond_1
+
+    .line 9
+    .line 10
+    move v6, v3
+
+    .line 11
+    goto :goto_1
+
+    .line 12
+    :cond_1
+    move v6, p3
+
+    .line 13
+    :goto_1
+    and-int/lit8 p3, p7, 0x8
+
+    .line 14
+    .line 15
+    const/4 v2, 0x0
+
+    .line 16
+    if-eqz p3, :cond_2
+
+    .line 17
+    .line 18
+    int-to-float p3, v2
+
+    .line 19
+    invoke-static {p3}, Landroidx/compose/ui/unit/Dp;->constructor-impl(F)F
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p3
+
+    .line 23
+    goto :goto_2
+
+    .line 24
+    :cond_2
+    move p3, p4
+
+    .line 25
+    :goto_2
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v4
+
+    .line 29
+    if-eqz v4, :cond_3
+
+    .line 30
+    .line 31
+    const/4 v4, -0x1
+
+    .line 32
+    const-string v5, "androidx.compose.foundation.layout.FlowColumnOverflow.Companion.expandOrCollapseIndicator (FlowLayoutOverflow.kt:267)"
+
+    .line 33
+    .line 34
+    const v7, 0x22b3b2d4
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-static {v7, v1, v4, v5}, Landroidx/compose/runtime/ComposerKt;->traceEventStart(IIILjava/lang/String;)V
+
+    .line 38
+    .line 39
+    .line 40
+    :cond_3
+    invoke-static {}, Landroidx/compose/ui/platform/CompositionLocalsKt;->getLocalDensity()Landroidx/compose/runtime/ProvidableCompositionLocal;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v4
+
+    .line 44
+    invoke-interface {v0, v4}, Landroidx/compose/runtime/Composer;->consume(Landroidx/compose/runtime/CompositionLocal;)Ljava/lang/Object;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object v4
+
+    .line 48
+    check-cast v4, Landroidx/compose/ui/unit/Density;
+
+    .line 49
+    .line 50
+    invoke-interface {v4, p3}, Landroidx/compose/ui/unit/Density;->roundToPx-0680j_4(F)I
+
+    .line 51
+    .line 52
+    .line 53
+    move-result v7
+
+    .line 54
+    and-int/lit16 p3, v1, 0x380
+
+    .line 55
+    .line 56
+    xor-int/lit16 p3, p3, 0x180
+
+    .line 57
+    .line 58
+    const/16 v4, 0x100
+
+    .line 59
+    .line 60
+    if-le p3, v4, :cond_4
+
+    .line 61
+    .line 62
+    invoke-interface {v0, v6}, Landroidx/compose/runtime/Composer;->changed(I)Z
+
+    .line 63
+    .line 64
+    .line 65
+    move-result p3
+
+    .line 66
+    if-nez p3, :cond_5
+
+    .line 67
+    .line 68
+    :cond_4
+    and-int/lit16 p3, v1, 0x180
+
+    .line 69
+    .line 70
+    if-ne p3, v4, :cond_6
+
+    .line 71
+    .line 72
+    :cond_5
+    move p3, v3
+
+    .line 73
+    goto :goto_3
+
+    .line 74
+    :cond_6
+    move p3, v2
+
+    .line 75
+    :goto_3
+    invoke-interface {v0, v7}, Landroidx/compose/runtime/Composer;->changed(I)Z
+
+    .line 76
+    .line 77
+    .line 78
+    move-result v4
+
+    .line 79
+    or-int/2addr p3, v4
+
+    .line 80
+    and-int/lit8 v4, v1, 0xe
+
+    .line 81
+    .line 82
+    xor-int/lit8 v4, v4, 0x6
+
+    .line 83
+    .line 84
+    const/4 v5, 0x4
+
+    .line 85
+    if-le v4, v5, :cond_7
+
+    .line 86
+    .line 87
+    invoke-interface {v0, p1}, Landroidx/compose/runtime/Composer;->changed(Ljava/lang/Object;)Z
+
+    .line 88
+    .line 89
+    .line 90
+    move-result v4
+
+    .line 91
+    if-nez v4, :cond_8
+
+    .line 92
+    .line 93
+    :cond_7
+    and-int/lit8 v4, v1, 0x6
+
+    .line 94
+    .line 95
+    if-ne v4, v5, :cond_9
+
+    .line 96
+    .line 97
+    :cond_8
+    move v4, v3
+
+    .line 98
+    goto :goto_4
+
+    .line 99
+    :cond_9
+    move v4, v2
+
+    .line 100
+    :goto_4
+    or-int/2addr p3, v4
+
+    .line 101
+    and-int/lit8 v4, v1, 0x70
+
+    .line 102
+    .line 103
+    xor-int/lit8 v4, v4, 0x30
+
+    .line 104
+    .line 105
+    const/16 v5, 0x20
+
+    .line 106
+    .line 107
+    if-le v4, v5, :cond_a
+
+    .line 108
+    .line 109
+    invoke-interface {v0, p2}, Landroidx/compose/runtime/Composer;->changed(Ljava/lang/Object;)Z
+
+    .line 110
+    .line 111
+    .line 112
+    move-result v4
+
+    .line 113
+    if-nez v4, :cond_c
+
+    .line 114
+    .line 115
+    :cond_a
+    and-int/lit8 v1, v1, 0x30
+
+    .line 116
+    .line 117
+    if-ne v1, v5, :cond_b
+
+    .line 118
+    .line 119
+    goto :goto_5
+
+    .line 120
+    :cond_b
+    move v3, v2
+
+    .line 121
+    :cond_c
+    :goto_5
+    or-int/2addr p3, v3
+
+    .line 122
+    invoke-interface {v0}, Landroidx/compose/runtime/Composer;->rememberedValue()Ljava/lang/Object;
+
+    .line 123
+    .line 124
+    .line 125
+    move-result-object v1
+
+    .line 126
+    if-nez p3, :cond_d
+
+    .line 127
+    .line 128
+    sget-object p3, Landroidx/compose/runtime/Composer;->Companion:Landroidx/compose/runtime/Composer$Companion;
+
+    .line 129
+    .line 130
+    invoke-virtual {p3}, Landroidx/compose/runtime/Composer$Companion;->getEmpty()Ljava/lang/Object;
+
+    .line 131
+    .line 132
+    .line 133
+    move-result-object p3
+
+    .line 134
+    if-ne v1, p3, :cond_e
+
+    .line 135
+    .line 136
+    :cond_d
+    new-instance v8, Landroidx/compose/foundation/layout/w0;
+
+    .line 137
+    .line 138
+    invoke-direct {v8, p1}, Landroidx/compose/foundation/layout/w0;-><init>(Lkotlin/jvm/functions/Function3;)V
+
+    .line 139
+    .line 140
+    .line 141
+    new-instance v9, Landroidx/compose/foundation/layout/x0;
+
+    .line 142
+    .line 143
+    invoke-direct {v9, p2}, Landroidx/compose/foundation/layout/x0;-><init>(Lkotlin/jvm/functions/Function3;)V
+
+    .line 144
+    .line 145
+    .line 146
+    new-instance v4, Landroidx/compose/foundation/layout/FlowColumnOverflow;
+
+    .line 147
+    .line 148
+    sget-object v5, Landroidx/compose/foundation/layout/FlowLayoutOverflow$OverflowType;->ExpandOrCollapseIndicator:Landroidx/compose/foundation/layout/FlowLayoutOverflow$OverflowType;
+
+    .line 149
+    .line 150
+    const/4 v10, 0x0
+
+    .line 151
+    invoke-direct/range {v4 .. v10}, Landroidx/compose/foundation/layout/FlowColumnOverflow;-><init>(Landroidx/compose/foundation/layout/FlowLayoutOverflow$OverflowType;IILkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 152
+    .line 153
+    .line 154
+    invoke-interface {v0, v4}, Landroidx/compose/runtime/Composer;->updateRememberedValue(Ljava/lang/Object;)V
+
+    .line 155
+    .line 156
+    .line 157
+    move-object v1, v4
+
+    .line 158
+    :cond_e
+    check-cast v1, Landroidx/compose/foundation/layout/FlowColumnOverflow;
+
+    .line 159
+    .line 160
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->isTraceInProgress()Z
+
+    .line 161
+    .line 162
+    .line 163
+    move-result p1
+
+    .line 164
+    if-eqz p1, :cond_f
+
+    .line 165
+    .line 166
+    invoke-static {}, Landroidx/compose/runtime/ComposerKt;->traceEventEnd()V
+
+    .line 167
+    .line 168
+    .line 169
+    :cond_f
+    return-object v1
+.end method
+
+.method public final getClip()Landroidx/compose/foundation/layout/FlowColumnOverflow;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {}, Landroidx/compose/foundation/layout/FlowColumnOverflow;->access$getClip$cp()Landroidx/compose/foundation/layout/FlowColumnOverflow;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method
+
+.method public final getVisible()Landroidx/compose/foundation/layout/FlowColumnOverflow;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {}, Landroidx/compose/foundation/layout/FlowColumnOverflow;->access$getVisible$cp()Landroidx/compose/foundation/layout/FlowColumnOverflow;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_dining__0" android:pathData="M23,13.067c0,-1.142 0.951,-2.067 2.125,-2.067h12.75c1.174,0 2.125,0.925 2.125,2.067l-1.368,26.866c0,1.142 -0.951,2.067 -2.125,2.067H26.493c-1.173,0 -2.125,-0.925 -2.125,-2.067L23,13.067z" />
+    <path android:fillColor="#00c2ff" android:pathData="M26,6.783A0.78,0.78 0,0 1,26.776 6h1.448a0.78,0.78 0,0 1,0.776 0.783v7.434a0.78,0.78 0,0 1,-0.776 0.783h-1.448a0.78,0.78 0,0 1,-0.776 -0.783V6.783z" />
+    <path android:fillColor="#007fff" android:pathData="M29,14.374a0.624,0.624 0,0 1,-0.62 0.626h-1.76a0.624,0.624 0,0 1,-0.62 -0.626V11h3v3.374z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_dining__1" android:pathData="M23.336,20h16.308l-0.675,12.998H24L23.336,20z" android:strokeAlpha="0.7" android:fillAlpha="0.7" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_dining__2" android:pathData="M28.876,33.102H10.68c-1.444,0 -2.678,0.898 -2.678,2.208 -0.064,1.69 1.234,2.208 2.678,2.208h18.196c1.444,0 2.626,-1.018 2.626,-2.208 0,-1.19 -1.182,-2.208 -2.626,-2.208z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_dining__3" android:pathData="M11.22,33.093c-0.892,0 -1.417,-0.806 -1.417,-1.524 0.199,-4.069 4.96,-7.631 9.972,-7.631 5.01,0 10.227,3.562 10.297,7.63 0.021,1.248 -0.85,1.525 -1.743,1.525H11.22z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_dining__4" android:pathData="M29.336,37.482c0.406,0 0.736,0.293 0.736,0.653v1.657c0,1.183 -1.082,2.144 -2.416,2.144H11.95c-1.333,0 -2.416,-0.96 -2.416,-2.144v-1.657c0,-0.36 0.33,-0.653 0.736,-0.653h19.067z" />
+</vector>

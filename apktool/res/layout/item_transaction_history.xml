@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/fl_transaction_container" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/constraintLayout2" android:paddingTop="16.0dp" android:paddingBottom="22.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="22.0dp" android:paddingEnd="24.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_445C85" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/GCashFont.Content.Caption.Bold" />
+        <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0a2757" android:ellipsize="end" android:id="@id/tv_use_case" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:maxLines="1" android:layout_marginEnd="6.0dp" app:layout_constraintEnd_toStartOf="@id/tv_amount" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_time" style="@style/GCashFont.Label.Large.Light" />
+        <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0a2757" android:id="@id/tv_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/tv_use_case" style="@style/GCashFont.Label.Large.Light" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <include android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="0.8000001dp" layout="@layout/inc_border_revamp" />
+</rSTe01.cXkVN9.bA1To6>

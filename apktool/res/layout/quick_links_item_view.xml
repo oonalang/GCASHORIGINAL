@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center" android:paddingLeft="4.0dp" android:paddingTop="4.0dp" android:paddingRight="4.0dp" android:paddingBottom="8.0dp" android:clipToPadding="false" android:layout_width="@dimen/_112sdp" android:layout_height="@dimen/_108sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/maintain_cv" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="4.0dp" android:layout_marginRight="4.0dp" app:cardCornerRadius="4.0dp" app:cardElevation="2.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintHorizontal_chainStyle="spread" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_percent="0.33">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/maintain_ll" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/quick_link_icon" android:layout_width="52.0dp" android:layout_height="52.0dp" />
+            <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/gscore_icon_name" android:gravity="center" android:id="@id/quick_link_title_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="@string/cash_in" android:textAlignment="center" />
+        </rSTe01.cXkVN9.usKwO3>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

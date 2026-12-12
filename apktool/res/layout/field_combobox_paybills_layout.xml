@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@android:color/background_light" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/light_blue" android:id="@id/key" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="5.0dp" android:text="Type" android:shadowRadius="2.0" android:fontFamily="@font/hiraya_sans_semibold" android:layout_marginStart="3.0dp" />
+    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/ll_editText" android:background="@drawable/bg_rectangle_stroke_gray" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.AppCompatSpinner android:id="@id/value" android:background="@null" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="0.0dp" android:layout_height="28.0dp" android:layout_weight="1.0" android:spinnerMode="dialog" />
+        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_vertical" android:background="@drawable/blue_arrow" android:layout_width="15.0dp" android:layout_height="7.0dp" android:layout_marginLeft="9.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:id="@id/tv_fee" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="5.0dp" android:hint="+ PHP 5.00 Service Fee" android:fontFamily="@font/hiraya_sans_regular" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_d61b2c" android:id="@id/tv_inline_error" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="5.0dp" android:text="Invalid" android:fontFamily="@font/hiraya_sans_regular" />
+</rSTe01.cXkVN9.usKwO3>

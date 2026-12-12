@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <bitmap android:src="@null" android:tint="?wn_colorProgressBackground" android:tileModeX="repeat" />
+    </item>
+    <item android:id="@android:id/progress">
+        <clip>
+            <bitmap android:src="@null" android:tint="?wn_colorProgressForeground" android:tileModeX="repeat" />
+        </clip>
+    </item>
+</layer-list>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_es_limit_loading" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/cv_limit_1" android:layout_width="match_parent" android:layout_height="135.0dp" app:cardCornerRadius="6.0dp" app:cardElevation="2.0dp" app:cardUseCompatPadding="true">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_send_money_limit" android:layout_width="match_parent" android:layout_height="match_parent">
+            <gcash.common.android.widget.SafeLottieAnimationView android:id="@id/send_money_skeleton_view" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:lottie_autoPlay="true" app:lottie_loop="true" app:lottie_rawRes="@raw/es_limit_loading_anim" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView android:id="@id/cv_limit_2" android:layout_width="match_parent" android:layout_height="135.0dp" app:cardCornerRadius="6.0dp" app:cardElevation="2.0dp" app:cardUseCompatPadding="true">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_receive_money_limit" android:layout_width="match_parent" android:layout_height="match_parent">
+            <gcash.common.android.widget.SafeLottieAnimationView android:id="@id/receive_money_skeleton_view" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:lottie_autoPlay="true" app:lottie_loop="true" app:lottie_rawRes="@raw/es_limit_loading_anim" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_es_limits_error" android:padding="20.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/GCashFont.Content.Base" android:textSize="14.0dp" android:textColor="@color/font_445C85" android:gravity="center" android:id="@id/tv_es_limits_error" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/label_es_limit_error" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/GCashFont.Label.Base" android:textColor="@color/font_0039" android:gravity="center" android:id="@id/tv_es_limits_error_retry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/label_retry" android:drawablePadding="5.0dp" android:drawableStart="@null" app:layout_constraintEnd_toEndOf="@id/tv_es_limits_error" app:layout_constraintStart_toStartOf="@id/tv_es_limits_error" app:layout_constraintTop_toBottomOf="@id/tv_es_limits_error" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</rSTe01.cXkVN9.usKwO3>

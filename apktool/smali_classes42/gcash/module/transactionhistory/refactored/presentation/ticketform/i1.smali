@@ -1,0 +1,60 @@
+.class public final synthetic Lgcash/module/transactionhistory/refactored/presentation/ticketform/i1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# instance fields
+.field public final synthetic e:Lgcash/module/transactionhistory/refactored/presentation/ticketform/ContextualTicketViewModel;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lgcash/module/transactionhistory/refactored/presentation/ticketform/ContextualTicketViewModel;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lgcash/module/transactionhistory/refactored/presentation/ticketform/i1;->e:Lgcash/module/transactionhistory/refactored/presentation/ticketform/ContextualTicketViewModel;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lgcash/module/transactionhistory/refactored/presentation/ticketform/i1;->e:Lgcash/module/transactionhistory/refactored/presentation/ticketform/ContextualTicketViewModel;
+
+    check-cast p1, Lgcash/common/android/network/mvvm/InternalException$TooManyRequestError;
+
+    invoke-static {v0, p1}, Lgcash/module/transactionhistory/refactored/presentation/ticketform/ContextualTicketViewModel;->c0(Lgcash/module/transactionhistory/refactored/presentation/ticketform/ContextualTicketViewModel;Lgcash/common/android/network/mvvm/InternalException$TooManyRequestError;)Lkotlin/Unit;
+
+    move-result-object p1
+
+    return-object p1
+.end method

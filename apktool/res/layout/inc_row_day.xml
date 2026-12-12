@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center_vertical" android:id="@id/clRowDayBody" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_D6DDE9" android:id="@id/tvLabel" android:background="@drawable/bg_round_rectangle_stroke_grey_1dp" android:paddingTop="14.0dp" android:paddingBottom="13.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_medium" android:paddingStart="12.0dp" android:paddingEnd="0.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_arrow_down" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_chevron_down_blue" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toBottomOf="@id/tvLabel" app:layout_constraintEnd_toEndOf="@id/tvLabel" app:layout_constraintTop_toTopOf="@id/tvLabel" />
+</androidx.constraintlayout.widget.ConstraintLayout>

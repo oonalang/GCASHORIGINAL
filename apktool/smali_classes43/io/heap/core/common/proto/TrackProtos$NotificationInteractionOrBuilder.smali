@@ -1,0 +1,70 @@
+.class public interface abstract Lio/heap/core/common/proto/TrackProtos$NotificationInteractionOrBuilder;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/protobuf/MessageLiteOrBuilder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/heap/core/common/proto/TrackProtos;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "NotificationInteractionOrBuilder"
+.end annotation
+
+
+# virtual methods
+.method public abstract getAction()Ljava/lang/String;
+.end method
+
+.method public abstract getActionBytes()Lcom/google/protobuf/ByteString;
+.end method
+
+.method public abstract getBodyText()Ljava/lang/String;
+.end method
+
+.method public abstract getBodyTextBytes()Lcom/google/protobuf/ByteString;
+.end method
+
+.method public abstract getCategory()Ljava/lang/String;
+.end method
+
+.method public abstract getCategoryBytes()Lcom/google/protobuf/ByteString;
+.end method
+
+.method public abstract getComponentOrClassName()Ljava/lang/String;
+.end method
+
+.method public abstract getComponentOrClassNameBytes()Lcom/google/protobuf/ByteString;
+.end method
+
+.method public abstract getSource()Lio/heap/core/common/proto/TrackProtos$NotificationInteraction$NotificationSource;
+.end method
+
+.method public abstract getSourceValue()I
+.end method
+
+.method public abstract getTitleText()Ljava/lang/String;
+.end method
+
+.method public abstract getTitleTextBytes()Lcom/google/protobuf/ByteString;
+.end method
+
+.method public abstract hasAction()Z
+.end method
+
+.method public abstract hasBodyText()Z
+.end method
+
+.method public abstract hasCategory()Z
+.end method
+
+.method public abstract hasComponentOrClassName()Z
+.end method
+
+.method public abstract hasTitleText()Z
+.end method

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.imageview.ShapeableImageView android:id="@id/indicator" android:background="@color/font_0048" android:layout_width="@dimen/circle_list_indicator_diameter" android:layout_height="@dimen/circle_list_indicator_diameter" android:layout_marginEnd="@null" app:shapeAppearanceOverlay="@style/Loan_RoundedShape"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

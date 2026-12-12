@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:background="@color/bg_0012" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/wrapper_swipe" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.bA1To6 android:id="@id/balanceFragment" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <androidx.core.widget.NestedScrollView android:id="@id/dashboard_scrollview" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <rSTe01.cXkVN9.bA1To6 android:id="@id/serviceFragment" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <include android:id="@id/fragment_recent_transaction" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/inc_recent_transaction" />
+                    <rSTe01.cXkVN9.bA1To6 android:id="@id/messageFragment" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+                    <rSTe01.cXkVN9.bA1To6 android:id="@id/featureMonthFragment" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </rSTe01.cXkVN9.usKwO3>
+            </androidx.core.widget.NestedScrollView>
+        </rSTe01.cXkVN9.usKwO3>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</rSTe01.cXkVN9.usKwO3>

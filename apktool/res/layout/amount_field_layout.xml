@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.ezPNI4.vmhwz6 android:textSize="16.0dp" android:id="@id/etAmountField" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:drawablePadding="@dimen/_8sdp" android:inputType="numberDecimal" android:imeOptions="actionDone" android:drawableStart="@drawable/ic_peso_sign_new" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/GCashRevampEditText" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0103" android:id="@id/tvAmountError" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="2.0dp" android:textFontWeight="600" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0102" android:id="@id/tvAmountHelper" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="2.0dp" android:textFontWeight="600" />
+</rSTe01.cXkVN9.usKwO3>

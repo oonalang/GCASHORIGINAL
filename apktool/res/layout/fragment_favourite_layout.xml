@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/fragment_favorite_rv" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:listSelector="@drawable/bg_transparent_hover_10" />
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/wrapper_no_favlist" android:padding="@dimen/padding_regular" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="#292b30" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="30.0dp" android:text="@string/load_favourite_emptylist_text" android:fontFamily="@font/hiraya_sans_medium" />
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_buyload" android:layout_width="wrap_content" android:layout_height="250.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/img_favorites_empty" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.f7WII2>

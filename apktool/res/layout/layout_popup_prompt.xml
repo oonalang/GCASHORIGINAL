@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.gcash.iap.cdp.UnlimitedFrameLayout android:orientation="vertical" android:id="@id/layout_container" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="center_horizontal" android:id="@id/card_promo" android:tag="no_limit" android:clipChildren="false" android:layout_width="0.0px" android:layout_height="0.0px" app:cardCornerRadius="12.0dp" app:cardElevation="5.0dp" />
+    <rSTe01.cXkVN9.wLlXh5 android:textColor="#fff" android:layout_gravity="center|top" android:id="@id/btn_remind_me_later" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Remind me later" style="@style/GCashFont.Content.Base.Bold" />
+</com.gcash.iap.cdp.UnlimitedFrameLayout>

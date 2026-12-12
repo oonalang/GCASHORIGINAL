@@ -1,0 +1,97 @@
+.class Lorg/apache/commons/collections/StaticBucketMap$c;
+.super Lorg/apache/commons/collections/StaticBucketMap$a;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/apache/commons/collections/StaticBucketMap;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x2
+    name = "c"
+.end annotation
+
+
+# instance fields
+.field private final synthetic i:Lorg/apache/commons/collections/StaticBucketMap;
+
+
+# direct methods
+.method private constructor <init>(Lorg/apache/commons/collections/StaticBucketMap;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    const/4 v0, 0x0
+
+    .line 1
+    invoke-direct {p0, p1, v0}, Lorg/apache/commons/collections/StaticBucketMap$a;-><init>(Lorg/apache/commons/collections/StaticBucketMap;Lorg/apache/commons/collections/j0;)V
+
+    iput-object p1, p0, Lorg/apache/commons/collections/StaticBucketMap$c;->i:Lorg/apache/commons/collections/StaticBucketMap;
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Lorg/apache/commons/collections/StaticBucketMap;Lorg/apache/commons/collections/j0;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :goto_0
+    invoke-direct {p0, p1}, Lorg/apache/commons/collections/StaticBucketMap$c;-><init>(Lorg/apache/commons/collections/StaticBucketMap;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public next()Ljava/lang/Object;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-virtual {p0}, Lorg/apache/commons/collections/StaticBucketMap$a;->a()Ljava/util/Map$Entry;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+.end method

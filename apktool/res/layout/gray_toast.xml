@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_message" android:background="#3a3a3a" android:padding="8.5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Hint" android:maxLines="2" />
+</rSTe01.cXkVN9.f7WII2>

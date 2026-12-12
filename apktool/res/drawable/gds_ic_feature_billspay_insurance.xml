@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_insurance__0" android:pathData="M24.051,6H10.138C8.957,6 8,6.941 8,8.103v20.132c0,0.885 0.239,2.225 0.69,2.99 4.129,6.986 10.881,9.679 13.841,10.561a5.18,5.18 0,0 0,2.953 -0.002c2.966,-0.883 9.699,-3.571 13.826,-10.56 0.451,-0.764 0.69,-1.633 0.69,-2.517V8.103C40,6.942 39.042,6 37.862,6H24.051z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_insurance__1" android:pathData="M24,23m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_insurance__2" android:pathData="M24,18a1,1 0,0 1,1 1v3h3a1,1 0,1 1,0 2h-3v3a1,1 0,1 1,-2 0v-3h-3a1,1 0,1 1,0 -2h3v-3a1,1 0,0 1,1 -1z" />
+</vector>

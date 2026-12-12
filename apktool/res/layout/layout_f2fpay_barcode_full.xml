@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <gcash.module.payqr.refactored.presentation.widget.f2fpay.F2FPayBarcodeView android:id="@id/f2f_pay_barcode" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <rSTe01.cXkVN9.wLlXh5 android:textColor="#00bded" android:gravity="center_horizontal" android:layout_gravity="center" android:id="@id/f2f_pay_barcode_text" android:padding="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Show more" android:fontFamily="@font/hiraya_sans_regular" />
+</rSTe01.cXkVN9.usKwO3>

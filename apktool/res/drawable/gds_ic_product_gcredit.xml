@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_product_gcredit__0" android:pathData="M6,21.236C6,18.896 7.87,17 10.176,17h27.648C40.13,17 42,18.897 42,21.236v12.205H6V21.236Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gcredit__1" android:pathData="M6,37.764C6,40.104 7.87,42 10.176,42h27.648C40.13,42 42,40.103 42,37.764V33.44H6v4.323Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gcredit__2" android:pathData="M26.5,10.5m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+    <path android:fillColor="@drawable/$gds_ic_product_gcredit__3" android:pathData="M17.5,19.539m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+    <path android:fillColor="#88e3ff" android:pathData="M21.241,17a4.5,4.5 0,1 1,-7.482 0h7.482Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+    <path android:fillColor="@drawable/$gds_ic_product_gcredit__4" android:pathData="M29.501,23.501m-4.501,0a4.501,4.501 0,1 1,9.002 0a4.501,4.501 0,1 1,-9.002 0" />
+    <path android:fillColor="@drawable/$gds_ic_product_gcredit__5" android:pathData="M6,31h36v3H6z" />
+    <path android:fillColor="#d1faff" android:pathData="M29.736,36L36.346,36A1.158,1.158 0,0 1,37.504 37.158L37.504,37.158A1.158,1.158 0,0 1,36.346 38.315L29.736,38.315A1.158,1.158 0,0 1,28.578 37.158L28.578,37.158A1.158,1.158 0,0 1,29.736 36z" />
+</vector>

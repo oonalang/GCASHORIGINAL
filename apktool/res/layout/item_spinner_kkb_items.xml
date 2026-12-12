@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="56.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0dp" android:textColor="@color/fade_black" android:gravity="center_vertical" android:id="@id/tvItemName" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="10.0dp" android:text="Item" android:fontFamily="@font/hiraya_sans_regular" style="@style/Header" />
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/vItemName" android:background="@color/bg_0105" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_alignParentBottom="true" style="@style/Header" />
+</rSTe01.cXkVN9.f7WII2>

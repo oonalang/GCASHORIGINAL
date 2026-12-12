@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 style="@style/BelvedereDialogListRow"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/belvedere_dialog_row_image" style="@style/BelvedereListRowIcon" />
+    <rSTe01.cXkVN9.wLlXh5 android:id="@id/belvedere_dialog_row_text" android:layout_toRightOf="@id/belvedere_dialog_row_image" style="@style/BelvedereListRowText" />
+</rSTe01.cXkVN9.f7WII2>

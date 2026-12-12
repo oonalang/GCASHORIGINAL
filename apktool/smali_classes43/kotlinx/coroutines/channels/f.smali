@@ -1,0 +1,80 @@
+.class public final synthetic Lkotlinx/coroutines/channels/f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function3;
+
+
+# instance fields
+.field public final synthetic e:Ljava/lang/Object;
+
+.field public final synthetic f:Lkotlinx/coroutines/channels/BufferedChannel;
+
+.field public final synthetic g:Lkotlinx/coroutines/selects/SelectInstance;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/Object;Lkotlinx/coroutines/channels/BufferedChannel;Lkotlinx/coroutines/selects/SelectInstance;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lkotlinx/coroutines/channels/f;->e:Ljava/lang/Object;
+
+    iput-object p2, p0, Lkotlinx/coroutines/channels/f;->f:Lkotlinx/coroutines/channels/BufferedChannel;
+
+    iput-object p3, p0, Lkotlinx/coroutines/channels/f;->g:Lkotlinx/coroutines/selects/SelectInstance;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lkotlinx/coroutines/channels/f;->e:Ljava/lang/Object;
+
+    iget-object v1, p0, Lkotlinx/coroutines/channels/f;->f:Lkotlinx/coroutines/channels/BufferedChannel;
+
+    iget-object v2, p0, Lkotlinx/coroutines/channels/f;->g:Lkotlinx/coroutines/selects/SelectInstance;
+
+    move-object v3, p1
+
+    check-cast v3, Ljava/lang/Throwable;
+
+    move-object v5, p3
+
+    check-cast v5, Lkotlin/coroutines/CoroutineContext;
+
+    move-object v4, p2
+
+    invoke-static/range {v0 .. v5}, Lkotlinx/coroutines/channels/BufferedChannel;->a(Ljava/lang/Object;Lkotlinx/coroutines/channels/BufferedChannel;Lkotlinx/coroutines/selects/SelectInstance;Ljava/lang/Throwable;Ljava/lang/Object;Lkotlin/coroutines/CoroutineContext;)Lkotlin/Unit;
+
+    move-result-object p1
+
+    return-object p1
+.end method

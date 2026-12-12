@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="18.0dp" android:textColor="#ffffff" android:id="@id/remote_debug_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="15.0dp" android:textColor="@color/remote_debug_state_exit_button_color" android:id="@id/remote_debug_exit" android:background="@drawable/remote_debug_exit_btn_bg" android:paddingLeft="8.0dp" android:paddingTop="3.0dp" android:paddingRight="8.0dp" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/remote_debug_exit" />
+</rSTe01.cXkVN9.usKwO3>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:id="@id/wrapper_footer" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:id="@id/lbl_by_registering" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/customer_referral_footer_agreement_message" android:fontFamily="@font/hiraya_sans_regular" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0023" android:id="@id/lbl_terms_of_service" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Terms and Conditions" android:layout_toRightOf="@id/lbl_by_registering" android:fontFamily="@font/hiraya_sans_regular" />
+</rSTe01.cXkVN9.f7WII2>

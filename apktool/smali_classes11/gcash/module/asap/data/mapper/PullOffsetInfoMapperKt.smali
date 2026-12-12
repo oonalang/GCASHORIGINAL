@@ -1,0 +1,151 @@
+.class public final Lgcash/module/asap/data/mapper/PullOffsetInfoMapperKt;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u001a\n\u0010\u0000\u001a\u00020\u0001*\u00020\u0002\u001a\n\u0010\u0003\u001a\u00020\u0002*\u00020\u0001\u00a8\u0006\u0004"
+    }
+    d2 = {
+        "toDomain",
+        "Lgcash/module/asap/domain/model/PullOffsetInfo;",
+        "Lcom/alipay/plus/android/asap/base/businiess/model/PullOffsetInfo;",
+        "toDto",
+        "module-asap_prodRelease"
+    }
+    k = 0x2
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public static final toDomain(Lcom/alipay/plus/android/asap/base/businiess/model/PullOffsetInfo;)Lgcash/module/asap/domain/model/PullOffsetInfo;
+    .locals 2
+    .param p0    # Lcom/alipay/plus/android/asap/base/businiess/model/PullOffsetInfo;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    const-string v0, "<this>"
+
+    .line 2
+    .line 3
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Lgcash/module/asap/domain/model/PullOffsetInfo;
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Lcom/alipay/plus/android/asap/base/businiess/model/PullOffsetInfo;->getOverallOffset()Ljava/lang/Integer;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    invoke-virtual {p0}, Lcom/alipay/plus/android/asap/base/businiess/model/PullOffsetInfo;->getPullSize()Ljava/lang/Integer;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p0
+
+    .line 16
+    invoke-direct {v0, v1, p0}, Lgcash/module/asap/domain/model/PullOffsetInfo;-><init>(Ljava/lang/Integer;Ljava/lang/Integer;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-object v0
+.end method
+
+.method public static final toDto(Lgcash/module/asap/domain/model/PullOffsetInfo;)Lcom/alipay/plus/android/asap/base/businiess/model/PullOffsetInfo;
+    .locals 2
+    .param p0    # Lgcash/module/asap/domain/model/PullOffsetInfo;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    const-string v0, "<this>"
+
+    .line 2
+    .line 3
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Lcom/alipay/plus/android/asap/base/businiess/model/PullOffsetInfo;
+
+    .line 7
+    .line 8
+    invoke-direct {v0}, Lcom/alipay/plus/android/asap/base/businiess/model/PullOffsetInfo;-><init>()V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {p0}, Lgcash/module/asap/domain/model/PullOffsetInfo;->getOverallOffset()Ljava/lang/Integer;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v1
+
+    .line 15
+    invoke-virtual {v0, v1}, Lcom/alipay/plus/android/asap/base/businiess/model/PullOffsetInfo;->setOverallOffset(Ljava/lang/Integer;)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {p0}, Lgcash/module/asap/domain/model/PullOffsetInfo;->getPullSize()Ljava/lang/Integer;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p0
+
+    .line 22
+    invoke-virtual {v0, p0}, Lcom/alipay/plus/android/asap/base/businiess/model/PullOffsetInfo;->setPullSize(Ljava/lang/Integer;)V
+
+    .line 23
+    .line 24
+    .line 25
+    return-object v0
+.end method

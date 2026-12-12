@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/apx_loading_td" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.aV9mm2 android:id="@id/apx_progress_circular" android:visibility="visible" android:layout_width="60.0dp" android:layout_height="60.0dp" />
+            <rSTe01.cXkVN9.wLlXh5 android:textColor="#000000" android:id="@id/apx_progress_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Loading" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.wavB62 android:id="@id/apx_td_web_view" android:background="@null" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.tfL8l2>

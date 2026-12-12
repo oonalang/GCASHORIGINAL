@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar_old" />
+        <rSTe01.cXkVN9.f7WII2 android:background="@color/font_0002" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.tfL8l2 android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:layout_above="@id/btn_next">
+                <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <rSTe01.cXkVN9.f7WII2 android:id="@id/wrapper_a" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivHolder" android:background="@drawable/bg_0016_lightgrey" android:padding="5.0dp" android:layout_width="90.0dp" android:layout_height="90.0dp" android:layout_marginTop="20.0dp" android:layout_centerHorizontal="true" />
+                    </rSTe01.cXkVN9.f7WII2>
+                    <include layout="@layout/inc_type_amount_0001" />
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:paddingLeft="@dimen/padding_regular" android:paddingRight="@dimen/padding_regular" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/btn_01_padding_right">
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GSave Account Balance" android:layout_weight="1.0" android:fontFamily="@font/hiraya_sans_regular" />
+                        <rSTe01.cXkVN9.usKwO3 android:gravity="end" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true">
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:gravity="end" android:id="@id/tvGSaveValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/body_bold" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0036" android:gravity="end" android:id="@id/tvAsof" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_regular" />
+                        </rSTe01.cXkVN9.usKwO3>
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.tfL8l2>
+            <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:layout_gravity="center" android:id="@id/btn_next" android:paddingLeft="@dimen/btn_01_padding_left" android:paddingTop="@dimen/btn_01_padding_top" android:paddingRight="@dimen/btn_01_padding_right" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="20.0dp" android:text="NEXT" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:onClick="onClick" style="@style/GCashBlueButton2" />
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

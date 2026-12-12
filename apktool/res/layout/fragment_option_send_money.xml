@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/padding_regular" android:layout_marginTop="20.0dp" android:layout_marginBottom="10.0dp" android:text="SEND MONEY VIA" android:fontFamily="@font/hiraya_sans_regular" />
+    <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr" />
+    <rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include layout="@layout/inc_option_send_money_gcash" />
+            <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.tfL8l2>
+</rSTe01.cXkVN9.usKwO3>

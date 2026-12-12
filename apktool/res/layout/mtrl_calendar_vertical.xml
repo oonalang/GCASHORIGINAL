@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/mtrl_calendar_days_of_week" />
+    <rSTe01.cXkVN9.q69WT0 android:background="?colorOnSurface" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <include layout="@layout/mtrl_calendar_months" />
+</rSTe01.cXkVN9.usKwO3>

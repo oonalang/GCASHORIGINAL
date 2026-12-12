@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_gravity="center_horizontal" android:id="@id/cv_sbp_container" android:background="@color/bg_0109" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:backgroundTint="@color/bg_0109" app:cardCornerRadius="10.0dp" app:cardElevation="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="2.0dp">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/cl_frequency" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="@null" android:layout_marginEnd="@null">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textStyle="bold" android:textColor="#1f3b59" android:id="@id/tv_tool_tip_frequency_title" android:padding="@null" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/tool_tip_frequency_title" android:layout_weight="0.9" android:fontFamily="@font/hiraya_sans_semibold" />
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_close" android:padding="6.0dp" android:layout_width="25.0dp" android:layout_height="25.0dp" android:layout_margin="@null" android:src="@drawable/close_img" android:layout_weight="0.1" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="#292b30" android:id="@id/tv_tool_tip_frequency" android:paddingBottom="@null" android:layout_width="300.0dp" android:layout_height="wrap_content" android:text="@string/tool_tip_frequency_desc" android:paddingStart="@null" android:paddingEnd="@null" />
+    </rSTe01.cXkVN9.usKwO3>
+</androidx.cardview.widget.CardView>

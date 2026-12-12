@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.f7WII2 android:background="@color/bg_0009" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.tfL8l2 android:id="@id/sv_recipient" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:layout_above="@id/footer">
+            <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/ll_editText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="10.0dp">
+                    <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:id="@id/tv_blf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Shop for:" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="15.0dp" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:ellipsize="end" android:id="@id/txt_name" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="100.0dp" android:text="June Jovi" android:lines="1" android:layout_below="@id/tv_blf" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="15.0dp" />
+                        <gcash.common_presentation.custom.ContactEditText android:textSize="@null" android:textColor="@color/font_0035" android:ellipsize="end" android:id="@id/txt_number" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Phone (0917XXXXXXX)" android:maxLines="1" android:completionThreshold="1" android:dropDownSelector="@android:color/white" android:layout_below="@id/tv_blf" android:layout_centerVertical="true" android:inputType="number" android:imeOptions="actionDone" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="10.0dp" android:layout_toEndOf="@id/txt_name" />
+                    </rSTe01.cXkVN9.f7WII2>
+                    <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_vertical" android:id="@id/btn_select_contact" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:onClick="onClick" android:layout_marginEnd="15.0dp" app:tint="@color/variant_blue" style="@style/GCashImageButton" />
+                </rSTe01.cXkVN9.usKwO3>
+                <include android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginBottom="30.0dp" android:layout_below="@id/ll_editText" layout="@layout/inc_hr" />
+            </rSTe01.cXkVN9.f7WII2>
+        </rSTe01.cXkVN9.tfL8l2>
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/footer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <rSTe01.cXkVN9.wLlXh5 android:id="@id/btn_next" android:layout_width="match_parent" android:layout_height="wrap_content" android:onClick="onClick" style="@style/Cta.Button" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.bA1To6>

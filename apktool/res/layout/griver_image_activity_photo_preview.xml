@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:background="#000000" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.alibaba.griver.image.photo.widget.PhotoBrowseView android:id="@id/photo_browse_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.alibaba.griver.ui.ant.AUTitleBar android:id="@id/cashier_top_bar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+</rSTe01.cXkVN9.f7WII2>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapper_a" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_below="@id/lbl_description" android:layout_centerHorizontal="true">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:id="@id/txt_currency" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/php_payment" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.ezPNI4.vmhwz6 android:textSize="@null" android:textColor="@color/font_0024" android:gravity="right|center" android:id="@id/txt_amount" android:background="@null" android:layout_width="match_parent" android:layout_height="40.0dp" android:hint="0.00" android:maxLength="9" android:inputType="numberDecimal" android:windowSoftInputMode="stateAlwaysHidden" android:imeOptions="actionDone" android:fontFamily="@font/hiraya_sans_regular" />
+        </rSTe01.cXkVN9.usKwO3>
+        <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+        <rSTe01.cXkVN9.usKwO3 android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:id="@id/tvEnterAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/enter_amount_pay" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="bottom" android:id="@id/txtAmountInfo" android:visibility="gone" android:clickable="true" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_help_blue" android:layout_below="@id/txt_amount" android:onClick="onClick" android:layout_marginStart="10.0dp" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</merge>

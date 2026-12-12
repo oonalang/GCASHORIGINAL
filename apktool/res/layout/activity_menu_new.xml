@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:background="#f5f5f9" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/rl_title" android:background="@color/theme_title_color" android:layout_width="match_parent" android:layout_height="45.0dp">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_back" android:paddingLeft="10.0dp" android:paddingRight="16.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginBottom="1.0dp">
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_back" android:background="@null" android:layout_width="22.0dp" android:layout_height="22.0dp" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+            <rSTe01.cXkVN9.wLlXh5 android:textColor="@android:color/white" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/theme_title_back" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="18.0dp" android:textColor="#ffffff" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </rSTe01.cXkVN9.f7WII2>
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="13.0sp" android:textColor="#979797" android:gravity="center" android:id="@id/tv_center_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="8.0dp" android:text="Choose method to verify" android:layout_below="@id/rl_title" />
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/line_top" android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_below="@id/tv_center_title" />
+    <ListView android:id="@id/listView" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@null" android:layout_below="@id/line_top" />
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/line_bottom" android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_below="@id/listView" />
+</rSTe01.cXkVN9.f7WII2>

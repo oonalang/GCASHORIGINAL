@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:orientation="vertical" android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.f7WII2 android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.q69WT0 android:background="@color/bg_s0127" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_below="@id/toolbar" />
+        <rSTe01.cXkVN9.tfL8l2 android:background="#ffffff" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true" android:layout_below="@id/toolbar">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.wLlXh5 android:textStyle="bold" android:textColor="@color/bg_0103" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:text="@string/pay_with_physical_virtual_gcash_card" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+                <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_0103" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="@string/pay_with_physical_virtual_gcash_card_description" android:lineSpacingExtra="4.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/bg_0103" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="20.0dp" android:text="@string/how_can_i_pay_with_gcash_card" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+                <rSTe01.cXkVN9.usKwO3 android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+                    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_0041" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_0103" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hwcipwgc_desc1" android:lineSpacingExtra="4.0dp" android:layout_marginStart="16.0dp" />
+                </rSTe01.cXkVN9.usKwO3>
+                <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp">
+                    <androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_marginBottom="1.0dp" android:layout_marginEnd="16.0dp" app:cardBackgroundColor="@android:color/white" app:cardCornerRadius="@dimen/cardview_default_radius" app:cardElevation="@dimen/cardview_default_elevation">
+                        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/mastercard" android:background="?selectableItemBackground" android:padding="6.0dp" android:layout_width="120.0dp" android:layout_height="wrap_content">
+                            <rSTe01.cXkVN9.yVD4b0 android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="@color/bg_0103" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/mastercard" />
+                        </rSTe01.cXkVN9.usKwO3>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16.0dp" app:cardBackgroundColor="@android:color/white" app:cardCornerRadius="@dimen/cardview_default_radius" app:cardElevation="@dimen/cardview_default_elevation">
+                        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/amex" android:background="?selectableItemBackground" android:padding="6.0dp" android:layout_width="120.0dp" android:layout_height="wrap_content">
+                            <rSTe01.cXkVN9.yVD4b0 android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="@color/bg_0103" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/amex" />
+                        </rSTe01.cXkVN9.usKwO3>
+                    </androidx.cardview.widget.CardView>
+                </rSTe01.cXkVN9.usKwO3>
+                <rSTe01.cXkVN9.usKwO3 android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+                    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_0041" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_0103" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hwcipwgc_desc2" android:lineSpacingExtra="4.0dp" android:layout_marginStart="16.0dp" />
+                </rSTe01.cXkVN9.usKwO3>
+                <rSTe01.cXkVN9.usKwO3 android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+                    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_0041" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_0103" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hwcipwgc_desc3" android:lineSpacingExtra="4.0dp" android:layout_marginStart="16.0dp" />
+                </rSTe01.cXkVN9.usKwO3>
+                <rSTe01.cXkVN9.usKwO3 android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+                    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_0041" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_0103" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hwcipwgc_desc4" android:lineSpacingExtra="4.0dp" android:layout_marginStart="16.0dp" />
+                </rSTe01.cXkVN9.usKwO3>
+                <rSTe01.cXkVN9.usKwO3 android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp">
+                    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_0041" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_0103" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/hwcipwgc_desc5" android:lineSpacingExtra="4.0dp" android:layout_marginStart="16.0dp" />
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.tfL8l2>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.bA1To6>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/gshare_bg_off_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <gcash.common_presentation.custom.CustomToolbar android:id="@id/custom_toolbar" android:tag="@string/lbl_gshare" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.core.widget.NestedScrollView android:id="@id/requiredNestedScrollView" android:visibility="gone" android:scrollbars="vertical" android:layout_width="0.0dp" android:layout_height="0.0dp" android:fillViewport="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/custom_toolbar">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/white" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp" android:paddingEnd="24.0dp">
+                <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Headlines.Section" android:textColor="@color/font_0A2757" android:gravity="center_vertical" android:id="@id/required_heading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/let_s_get_started" />
+                <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Secondary.Bold.Base" android:textColor="@color/font_6780A9" android:gravity="center_vertical" android:id="@id/required_description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/required_description" android:lineSpacingExtra="4.0dp" />
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:paddingTop="16.0dp" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp">
+                <ExpandableListView android:id="@id/expandableListView" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content" android:groupIndicator="@null" android:childIndicator="@null" android:divider="@color/transparent" android:nestedScrollingEnabled="false" />
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.slM7U0 android:textAppearance="@style/Primary.Label.Large" android:textColor="@color/white" android:id="@id/button_continue_required" android:background="@drawable/bg_button_blue_new" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginLeft="@dimen/_24sdp" android:layout_marginTop="@dimen/_24sdp" android:layout_marginRight="@dimen/_24sdp" android:layout_marginBottom="@dimen/_48sdp" android:text="@string/btn_continue" android:textAllCaps="false" />
+        </rSTe01.cXkVN9.usKwO3>
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

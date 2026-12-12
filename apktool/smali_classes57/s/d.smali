@@ -1,0 +1,62 @@
+.class public final synthetic Ls/d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# instance fields
+.field public final synthetic e:Landroidx/compose/runtime/saveable/Saver;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroidx/compose/runtime/saveable/Saver;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ls/d;->e:Landroidx/compose/runtime/saveable/Saver;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Ls/d;->e:Landroidx/compose/runtime/saveable/Saver;
+
+    check-cast p1, Landroidx/compose/runtime/saveable/SaverScope;
+
+    check-cast p2, Landroidx/compose/runtime/MutableState;
+
+    invoke-static {v0, p1, p2}, Landroidx/compose/runtime/saveable/RememberSaveableKt;->c(Landroidx/compose/runtime/saveable/Saver;Landroidx/compose/runtime/saveable/SaverScope;Landroidx/compose/runtime/MutableState;)Landroidx/compose/runtime/MutableState;
+
+    move-result-object p1
+
+    return-object p1
+.end method

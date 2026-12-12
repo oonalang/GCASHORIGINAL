@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="15.0sp" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="You are about to pay" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="20.0sp" android:gravity="center" android:id="@id/txtAmount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:fontFamily="@font/hiraya_sans_medium" android:textAlignment="center" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="15.0sp" android:gravity="center" android:id="@id/txtPaymentMethod" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="using your GCash" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+</rSTe01.cXkVN9.usKwO3>

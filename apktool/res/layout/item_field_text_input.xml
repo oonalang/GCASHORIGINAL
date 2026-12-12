@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Base.Light" android:textColor="@color/font_0a2757" android:gravity="start" android:id="@id/tv_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:alpha="0.8" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <gcash.common_presentation.custom.revamp_edittext.RevampEditText android:id="@id/et_value" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space" app:hideError="true" app:layout_constraintTop_toBottomOf="@id/tv_label" />
+</androidx.constraintlayout.widget.ConstraintLayout>

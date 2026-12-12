@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:orientation="vertical" android:id="@id/main_layout_confirm" android:background="@color/bg_F6F9FD" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/root_layout_confirm" android:background="@color/primary_dark_blue" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.Toolbar android:gravity="center" android:layout_gravity="top" android:id="@id/toolbar" android:background="@color/primary_dark_blue" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:titleTextAppearance="@style/GcToolbarPayBills"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.tfL8l2 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <rSTe01.cXkVN9.f7WII2 android:id="@id/billerName" android:background="#0062ff" android:paddingBottom="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@android:color/white" android:gravity="center" android:id="@id/imgBiller" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="@dimen/_5dp" android:layout_marginEnd="@dimen/_5dp" />
+                        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="horizontal" android:id="@id/ll_sla" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_below="@id/imgBiller">
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0sp" android:textColor="@android:color/white" android:id="@id/tvPostingLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Posting Period:" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_regular" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/tv_ConfirmPostingValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3 days" android:fontFamily="@font/hiraya_sans_semibold" android:layout_marginStart="4.0dp" />
+                        </rSTe01.cXkVN9.usKwO3>
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/bg_0009" android:gravity="center" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Confirmation" android:layout_below="@id/ll_sla" android:fontFamily="@font/hiraya_sans_regular" />
+                    </rSTe01.cXkVN9.f7WII2>
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:background="#d3d3d3" android:layout_width="match_parent" android:layout_height="1.0dp" />
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/amountWrapper" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <rSTe01.cXkVN9.q69WT0 style="@style/Divider" />
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/fieldWrapper" android:paddingLeft="14.0dp" android:paddingRight="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <rSTe01.cXkVN9.q69WT0 style="@style/Divider" />
+                    <rSTe01.cXkVN9.f7WII2 android:orientation="horizontal" android:id="@id/wrapperRemainingBalance" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+                        <rSTe01.cXkVN9.wLlXh5 android:layout_width="220.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:text="Remaining credit limit after this transaction" android:fontFamily="@font/hiraya_sans_regular" />
+                        <rSTe01.cXkVN9.wLlXh5 android:id="@id/txtRemaningBalance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:text="php 4,900.00" android:fontFamily="@font/hiraya_sans_regular" android:layout_alignParentEnd="true" />
+                    </rSTe01.cXkVN9.f7WII2>
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/_11sdp" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="22.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="20.0dp" android:text="Please note that several billers charge a service fee." android:fontFamily="@font/hiraya_sans_regular" />
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@drawable/bg_shape_curve" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_25sdp" android:layout_marginTop="@dimen/_15sdp" android:layout_marginRight="@dimen/_15sdp" android:layout_marginBottom="@dimen/padding_regular">
+                        <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_86480E" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="5.0dp" android:layout_marginBottom="@dimen/_15sdp" android:text="@string/speiel_text" android:fontFamily="@font/hiraya_sans_regular" />
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.tfL8l2>
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/padding_regular">
+                <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:layout_gravity="center" android:id="@id/btnConfirm" android:paddingTop="@dimen/btn_01_padding_top" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="15.0dp" android:text="CONFIRM" android:onClick="onClick" style="@style/GCashBlueButton2" />
+                <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/poweredByWrapper" android:background="@color/bg_0009" android:visibility="visible" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="@dimen/pay_bill_layout_margin">
+                    <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivPoweredBy" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

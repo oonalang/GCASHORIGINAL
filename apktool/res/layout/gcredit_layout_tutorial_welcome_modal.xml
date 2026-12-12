@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/gcredit_dim_overlay" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_20sdp" android:layout_marginRight="@dimen/_20sdp" android:layout_marginHorizontal="@dimen/_20sdp" app:cardCornerRadius="@dimen/_12sdp" app:cardElevation="@dimen/_4sdp">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:padding="@dimen/_24sdp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:id="@id/tvWelcomeHeadline" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gcredit_tutorial_welcome_headline" style="@style/GCredit.Tutorial.WelcomeHeadline" />
+            <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:id="@id/tvWelcomeSubtext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_16sdp" android:text="@string/gcredit_tutorial_welcome_subtext" style="@style/GCredit.Tutorial.WelcomeSubtext" />
+            <rSTe01.cXkVN9.slM7U0 android:textAppearance="@style/Primary.Label.Large" android:id="@id/btnOkay" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_24sdp" android:text="@string/gcredit_tutorial_welcome_okay" style="@style/GCredit.FilledButton" />
+        </rSTe01.cXkVN9.usKwO3>
+    </androidx.cardview.widget.CardView>
+</rSTe01.cXkVN9.bA1To6>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:background="@drawable/bg_transparent_hover_10" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapper" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/padding_regular" android:layout_marginTop="10.0dp" android:layout_marginRight="@dimen/padding_regular" android:layout_marginBottom="10.0dp" style="@style/GCashImageButton">
+        <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0024" android:ellipsize="end" android:id="@id/tv_description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginEnd="20.0dp" android:layout_toStartOf="@id/tv_amount" android:layout_alignParentStart="true" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:id="@id/tv_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="100.0dp" android:maxLines="1" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="5.0dp" android:layout_alignParentEnd="true" />
+        </rSTe01.cXkVN9.f7WII2>
+        <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0024" android:ellipsize="end" android:id="@id/tv_datetime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginEnd="40.0dp" android:layout_toStartOf="@id/detail" android:layout_alignParentStart="true" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0023" android:ellipsize="end" android:id="@id/tv_detail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="100.0dp" android:text="Details" android:maxLines="1" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="5.0dp" android:layout_alignParentEnd="true" />
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.f7WII2>

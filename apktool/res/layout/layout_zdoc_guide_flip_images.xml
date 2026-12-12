@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="300.0dp" android:layout_centerHorizontal="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/guideBack" android:background="@drawable/zdoc_guide_back" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/guideFront" android:background="@drawable/zdoc_guide_front" android:layout_width="match_parent" android:layout_height="match_parent" />
+</merge>

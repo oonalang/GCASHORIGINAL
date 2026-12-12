@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginTop="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp" app:cardCornerRadius="8.0dp" style="@style/GCredit.CardViewCorner"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="horizontal" android:padding="@dimen/_12sdp" android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <rSTe01.cXkVN9.yVD4b0 android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/gds_ic_product_qr_scan" android:contentDescription="@string/gcredit_service_qr" />
+            <rSTe01.cXkVN9.wLlXh5 android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/gcredit_service_qr" style="@style/GCredit.Category.ItemNameText" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <rSTe01.cXkVN9.yVD4b0 android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/gds_ic_product_bills" android:contentDescription="@string/gcredit_service_bills" />
+            <rSTe01.cXkVN9.wLlXh5 android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/gcredit_service_bills" style="@style/GCredit.Category.ItemNameText" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <rSTe01.cXkVN9.yVD4b0 android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/gds_ic_feature_lending_online_shopping" android:contentDescription="@string/gcredit_service_online" />
+            <rSTe01.cXkVN9.wLlXh5 android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/gcredit_service_online" style="@style/GCredit.Category.ItemNameText" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <rSTe01.cXkVN9.yVD4b0 android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/gds_ic_product_glife" android:contentDescription="@string/gcredit_service_glife" />
+            <rSTe01.cXkVN9.wLlXh5 android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/gcredit_service_glife" style="@style/GCredit.Category.ItemNameText" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <rSTe01.cXkVN9.yVD4b0 android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/gds_ic_product_ginsure" android:contentDescription="@string/gcredit_service_ginsure" />
+            <rSTe01.cXkVN9.wLlXh5 android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/gcredit_service_ginsure" style="@style/GCredit.Category.ItemNameText" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</androidx.cardview.widget.CardView>

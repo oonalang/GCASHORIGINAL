@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_product_cards_bts__0" android:pathData="M8.123,10L30.877,10A2.123,2.123 0,0 1,33 12.123L33,27.877A2.123,2.123 0,0 1,30.877 30L8.123,30A2.123,2.123 0,0 1,6 27.877L6,12.123A2.123,2.123 0,0 1,8.123 10z" />
+    <path android:fillColor="@drawable/$gds_ic_product_cards_bts__1" android:pathData="M8.123,10L30.877,10A2.123,2.123 0,0 1,33 12.123L33,27.877A2.123,2.123 0,0 1,30.877 30L8.123,30A2.123,2.123 0,0 1,6 27.877L6,12.123A2.123,2.123 0,0 1,8.123 10z" android:strokeAlpha="0.44" android:fillAlpha="0.44" />
+    <path android:fillColor="@drawable/$gds_ic_product_cards_bts__2" android:pathData="M18.12,18L39.88,18A2.12,2.12 0,0 1,42 20.12L42,35.88A2.12,2.12 0,0 1,39.88 38L18.12,38A2.12,2.12 0,0 1,16 35.88L16,20.12A2.12,2.12 0,0 1,18.12 18z" />
+    <path android:fillColor="@drawable/$gds_ic_product_cards_bts__3" android:pathData="M18.12,18L39.88,18A2.12,2.12 0,0 1,42 20.12L42,35.88A2.12,2.12 0,0 1,39.88 38L18.12,38A2.12,2.12 0,0 1,16 35.88L16,20.12A2.12,2.12 0,0 1,18.12 18z" android:strokeAlpha="0.44" android:fillAlpha="0.44" />
+    <path android:fillColor="#4700f9" android:pathData="M33.001,27.88c0,1.17 -0.95,2.12 -2.12,2.12H16v-9.88c0,-1.17 0.95,-2.12 2.12,-2.12h14.881v9.88Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_cards_bts__4" android:pathData="M6,12h27v4H6z" />
+    <path android:fillColor="@drawable/$gds_ic_product_cards_bts__5" android:pathData="M24.531,19.994c0.733,0 1.423,0.197 2.017,0.541a0.831,0.831 0,0 1,-0.834 1.438,2.372 2.372,0 0,0 -3.552,2.057 2.373,2.373 0,0 0,2.37 2.373c1.014,0 1.878,-0.642 2.215,-1.543h-1.759a0.832,0.832 0,0 1,0 -1.662h2.742c0.46,0 0.831,0.372 0.831,0.831a4.034,4.034 0,0 1,-4.03 4.036A4.035,4.035 0,0 1,20.5 24.03a4.034,4.034 0,0 1,4.031 -4.035Z" />
+</vector>

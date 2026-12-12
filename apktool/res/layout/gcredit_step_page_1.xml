@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivStepIcon" android:layout_width="match_parent" android:layout_height="0.0dp" android:src="@null" android:scaleType="centerCrop" android:contentDescription="@string/gcredit_introduction_corgi_desc" app:layout_constraintDimensionRatio="360:600" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/viewBlocker" android:background="@android:color/transparent" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

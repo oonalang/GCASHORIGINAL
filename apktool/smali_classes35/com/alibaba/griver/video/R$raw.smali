@@ -1,0 +1,45 @@
+.class public final Lcom/alibaba/griver/video/R$raw;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/alibaba/griver/video/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "raw"
+.end annotation
+
+
+# static fields
+.field public static final dom_size:I = 0x7f14000d
+
+.field public static final dom_structure:I = 0x7f14000e
+
+.field public static final images:I = 0x7f14001f
+
+.field public static final keep_amcs_sdk:I = 0x7f140022
+
+.field public static final single_image:I = 0x7f140036
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

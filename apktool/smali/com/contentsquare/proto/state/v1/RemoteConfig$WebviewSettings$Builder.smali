@@ -1,0 +1,413 @@
+.class public final Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings$Builder;
+.super Lcom/google/protobuf/GeneratedMessageLite$Builder;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettingsOrBuilder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Builder"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/protobuf/GeneratedMessageLite$Builder<",
+        "Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;",
+        "Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings$Builder;",
+        ">;",
+        "Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettingsOrBuilder;"
+    }
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :goto_0
+    invoke-static {}, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;->f()Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lcom/google/protobuf/GeneratedMessageLite$Builder;-><init>(Lcom/google/protobuf/GeneratedMessageLite;)V
+
+    return-void
+.end method
+
+.method synthetic constructor <init>(Lcom/contentsquare/proto/state/v1/b;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings$Builder;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public clearProjectId()Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings$Builder;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;->a(Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public clearTagId()Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings$Builder;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;
+
+    .line 7
+    .line 8
+    invoke-static {v0}, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;->b(Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public getProjectId()J
+    .locals 2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;->getProjectId()J
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-wide v0
+
+    .line 9
+    return-wide v0
+.end method
+
+.method public getTagId()Ljava/lang/String;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;->getTagId()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+.end method
+
+.method public getTagIdBytes()Lcom/google/protobuf/ByteString;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;->getTagIdBytes()Lcom/google/protobuf/ByteString;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+.end method
+
+.method public hasProjectId()Z
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;->hasProjectId()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method public hasTagId()Z
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;->hasTagId()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method public setProjectId(J)Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings$Builder;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1, p2}, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;->c(Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;J)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setTagId(Ljava/lang/String;)Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings$Builder;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;->d(Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method
+
+.method public setTagIdBytes(Lcom/google/protobuf/ByteString;)Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings$Builder;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-virtual {p0}, Lcom/google/protobuf/GeneratedMessageLite$Builder;->copyOnWrite()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lcom/google/protobuf/GeneratedMessageLite$Builder;->instance:Lcom/google/protobuf/GeneratedMessageLite;
+
+    .line 5
+    .line 6
+    check-cast v0, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;
+
+    .line 7
+    .line 8
+    invoke-static {v0, p1}, Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;->e(Lcom/contentsquare/proto/state/v1/RemoteConfig$WebviewSettings;Lcom/google/protobuf/ByteString;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-object p0
+.end method

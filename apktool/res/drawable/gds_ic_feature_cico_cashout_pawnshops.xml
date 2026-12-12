@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_pawnshops__0" android:pathData="M6,24a17.5,18 0,1 0,35 0a17.5,18 0,1 0,-35 0z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_pawnshops__1" android:pathData="M31.353,20.55a1.047,1.047 0,1 1,0 2.094H16.448a1.047,1.047 0,1 1,0 -2.095h14.905z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_pawnshops__2" android:pathData="M27.86,21.597a2.884,2.884 0,0 0,-2.883 -2.884h-5.572a1.257,1.257 0,0 1,0 -2.514h5.572a5.398,5.398 0,0 1,0 10.795h-4.975a1.257,1.257 0,0 1,0 -2.514h4.975a2.884,2.884 0,0 0,2.883 -2.883z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_pawnshops__3" android:pathData="M17.91,30.606V17.718a1.44,1.44 0,1 1,2.881 0v12.888a1.44,1.44 0,0 1,-2.88 0z" />
+</vector>

@@ -1,0 +1,183 @@
+syntax = "proto3";
+package state_proto.v1;
+option java_package = "com.contentsquare.proto.state.v1";
+
+import "google/protobuf/struct.proto";
+import "google/protobuf/timestamp.proto";
+
+message CsInAppConfig {
+    bool enabled = 1;
+    string activation_key = 2;
+}
+
+message SessionReplayConfig {
+    string endpoint = 1;
+    double recording_rate = 2;
+    bool record_via_cellular_network = 3;
+    repeated string blocked_app_versions = 4;
+    string recording_quality_wifi = 5;
+    string recording_quality_cellular = 6;
+    bool srm_enabled = 7;
+    string srm_endpoint = 8;
+    bool user_identifier = 9;
+    reserved 10; // Removed quota_endpoint
+    bool etr_enabled = 11;
+    MaskingRules masking_rules = 12;
+}
+
+message ApiErrors {
+    bool collect_standard_headers = 1;
+    repeated CollectionRule collection_rules = 2;
+}
+
+message CollectionRule {
+    optional string url = 1;
+    optional int32 status_code = 2;
+    optional string body_content = 3;
+    bool collect_query_params = 4;
+    bool collect_request_body = 5;
+    bool collect_response_body = 6;
+    repeated BodyAttributePath body_attribute_paths = 7;
+    repeated CustomHeader custom_headers = 8;
+}
+
+message BodyAttributePath {
+    string path = 1;
+    bool encrypted = 2;
+    bool primary = 3;
+    string type = 4;
+}
+
+message CustomHeader {
+    string header_name = 1;
+    bool encrypted = 2;
+    string type = 3;
+}
+
+message WebviewSettings {
+  optional string tag_id = 1;
+  optional int64 project_id = 2;
+}
+
+message RemoteConfiguration {
+
+    message ProjectConfigurations { ProjectConfig project_config = 1; }
+    int64 cs_project_id = 1;
+    ProjectConfigurations project_configurations = 2;
+    optional string environment_id = 3;
+}
+
+message ClientMode {
+    bool snapshot = 1;
+    string snapshot_endpoint = 2;
+}
+
+message FeatureFlag {
+    string name = 1;
+    optional string min_version = 2;
+    bool enabled = 3;
+    VersionConstraints blocked_versions = 4;
+}
+
+message VersionConstraints {
+    repeated string native_sdk_legacy = 1;
+    repeated string native_sdk_csq = 2;
+    repeated string xpf_sdk = 3;
+    repeated string native_os = 4;
+    repeated string xpf_framework = 5;
+}
+
+message ProjectConfig {
+    bool enabled = 1;
+    string endpoint = 2;
+    double sample = 3;
+    uint32 bucket = 4;
+    bool crash_handler = 5;
+    uint32 session_timeout = 6;
+    bool opt_out_by_default = 7;
+    ClientMode client_mode = 8;
+    CsInAppConfig in_app_config = 9;
+    SessionReplayConfig session_replay = 10;
+    repeated FeatureFlag feature_flags = 11;
+    map<string, google.protobuf.ListValue> crop_screenshot_for_snapshot = 12; // only iOS
+    optional int32 encryption_public_key_id = 13;
+    optional string encryption_public_key = 14;
+    reserved 15; // removed ApiErrorsLegacy
+    optional ApiErrors api_errors = 16 [json_name = "api_errors_troubleshooting_v2"];
+    WebviewSettings webview = 17;
+    StaticResourceManager static_resource_manager = 18;
+    optional VoiceOfCustomer voc = 19;
+}
+
+message StaticResourceManager {
+  bool enabled = 1;
+  string endpoint = 2;
+}
+
+message VoiceOfCustomer {
+  repeated Survey surveys = 1;
+}
+
+message SurveyTargeting {
+  string component = 1;
+  string pattern = 2;
+  string match_operation = 3;
+}
+
+message Survey {
+  int32 id = 1;
+  string uuid = 2;
+  string display_type = 3;
+  string url = 4;
+  int64 created_epoch_time = 5;
+  string persist_condition = 6;
+  float targeting_rate = 7;
+  repeated SurveyTargeting targeting = 8;
+}
+message MaskingRules {
+  optional MaskingRulesFullMasking full_masking = 1;
+  repeated MaskingRulesTextMasking text_masking = 2;
+  repeated MaskingRulesImageMasking image_masking = 3;
+  repeated MaskingRulesScreenMasking screen_masking = 4;
+}
+
+message MaskingRulesFullMasking {
+  repeated string app = 1;
+  repeated string sdk = 2;
+  repeated string flutter_plugin = 3;
+}
+
+message MaskingRulesTextMasking {
+  optional bool is_enabled = 1;
+  repeated string app = 2;
+  optional bool mask_all_text = 3;
+  optional MaskingRulesTextMaskingMaskOnly mask_only = 4;
+}
+
+message MaskingRulesImageMasking {
+  repeated string app = 1;
+  optional bool mask_all_images = 2;
+}
+
+message MaskingRulesScreenMasking {
+  repeated string app = 1;
+  repeated string masked_titles = 2;
+  repeated string unmasked_titles = 3;
+}
+
+message MaskingRulesTextMaskingMaskOnly {
+  optional bool mask_input_fields = 1;
+  repeated MaskingRulesTextMaskedPatterns masked_patterns = 2;
+}
+
+message MaskingRulesTextMaskedPatterns {
+  optional string label = 1;
+  string regex = 2;
+  optional string fast_lookup_regex = 3;
+}
+
+message ConfigMetadata {
+    string etag = 2;
+    google.protobuf.Timestamp timestamp = 3;
+    google.protobuf.Timestamp expiration_timestamp = 4;
+}

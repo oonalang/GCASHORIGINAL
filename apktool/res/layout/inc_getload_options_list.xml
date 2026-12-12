@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wrapper_buy_load" android:background="@drawable/bg_transparent_hover_10" android:paddingLeft="@dimen/padding_regular" android:paddingTop="10.0dp" android:paddingRight="@dimen/padding_regular" android:paddingBottom="10.0dp" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_buy_load" android:layout_width="30.0dp" android:layout_height="30.0dp" android:scaleType="fitStart" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0024" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="Buy Load" android:fontFamily="@font/hiraya_sans_regular" />
+            </rSTe01.cXkVN9.usKwO3>
+            <include android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="55.0dp" layout="@layout/inc_hr_0001" />
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wrapper_borrow_load" android:background="@drawable/bg_transparent_hover_10" android:paddingLeft="@dimen/padding_regular" android:paddingTop="10.0dp" android:paddingRight="@dimen/padding_regular" android:paddingBottom="10.0dp" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_borrow_load" android:layout_width="30.0dp" android:layout_height="30.0dp" android:scaleType="fitStart" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0024" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="Borrow Load" android:layout_toRightOf="@id/img_borrow_load" android:fontFamily="@font/hiraya_sans_regular" />
+            </rSTe01.cXkVN9.usKwO3>
+            <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.tfL8l2>
+</merge>

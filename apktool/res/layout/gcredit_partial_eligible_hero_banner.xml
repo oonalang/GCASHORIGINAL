@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/clHeroBanner" android:layout_width="match_parent" android:layout_height="wrap_content" android:translationZ="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivBannerImage" android:layout_width="0.0dp" android:layout_height="0.0dp" android:src="@null" android:importantForAccessibility="no" app:layout_constraintDimensionRatio="360:280" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/llGcreditLabelTitle" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_24sdp" android:layout_marginRight="@dimen/_24sdp" android:layout_marginHorizontal="@dimen/_24sdp" app:layout_constraintBottom_toTopOf="@id/incCreditLimit" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/ivBannerImage">
+        <rSTe01.cXkVN9.wLlXh5 android:id="@id/tvGcreditLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gcredit_gcredit_label" style="@style/GCredit.Eligible.GCreditLabel" />
+        <rSTe01.cXkVN9.wLlXh5 android:id="@id/tvHeroTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gcredit_eligible_landing_title" style="@style/GCredit.Eligible.HeaderLabel" />
+    </rSTe01.cXkVN9.usKwO3>
+    <include android:id="@id/incCreditLimit" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_18sdp" android:layout_marginRight="@dimen/_18sdp" android:layout_marginHorizontal="@dimen/_18sdp" app:layout_constraintBottom_toBottomOf="@id/ivBannerImage" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" layout="@layout/gcredit_partial_eligible_credit_limit" />
+</androidx.constraintlayout.widget.ConstraintLayout>

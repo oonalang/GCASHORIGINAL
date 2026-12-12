@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ginsure="http://gcash.config.com/fonts">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_search" android:background="@color/bg_fdfdfd" android:paddingTop="18.0dp" android:paddingBottom="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:foreground="?android:selectableItemBackground" android:paddingVertical="18.0dp">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_search_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_search_frost" android:contentDescription="@string/content_description_search_icon" android:layout_marginStart="25.0dp" android:layout_marginEnd="11.5dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_4D525C" android:gravity="start|center" android:id="@id/et_search" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="@string/market_place_search_hint" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.5" android:layout_marginEnd="20.0dp" ginsure:fontConfig="secondaryDefaultBaseBold" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.q69WT0 android:background="@color/bg_f5f5f5" android:visibility="visible" android:layout_width="match_parent" android:layout_height="2.0dp" />
+</rSTe01.cXkVN9.usKwO3>

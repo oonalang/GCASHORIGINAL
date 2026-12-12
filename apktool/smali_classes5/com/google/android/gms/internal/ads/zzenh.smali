@@ -1,0 +1,90 @@
+.class final synthetic Lcom/google/android/gms/internal/ads/zzenh;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzcxy;
+
+
+# instance fields
+.field private final synthetic zza:Lcom/google/android/gms/internal/ads/zzemd;
+
+
+# direct methods
+.method synthetic constructor <init>(Lcom/google/android/gms/internal/ads/zzemd;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzenh;->zza:Lcom/google/android/gms/internal/ads/zzemd;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic zza()Lcom/google/android/gms/ads/internal/client/zzea;
+    .locals 2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzenh;->zza:Lcom/google/android/gms/internal/ads/zzemd;
+
+    .line 2
+    .line 3
+    :try_start_0
+    iget-object v0, v0, Lcom/google/android/gms/internal/ads/zzemd;->zzb:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast v0, Lcom/google/android/gms/internal/ads/zzbxi;
+
+    .line 6
+    .line 7
+    invoke-interface {v0}, Lcom/google/android/gms/internal/ads/zzbxi;->zzh()Lcom/google/android/gms/ads/internal/client/zzea;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+    :try_end_0
+    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 11
+    return-object v0
+
+    .line 12
+    :catch_0
+    move-exception v0
+
+    .line 13
+    new-instance v1, Lcom/google/android/gms/internal/ads/zzfln;
+
+    .line 14
+    .line 15
+    invoke-direct {v1, v0}, Lcom/google/android/gms/internal/ads/zzfln;-><init>(Ljava/lang/Throwable;)V
+
+    .line 16
+    .line 17
+    .line 18
+    throw v1
+.end method

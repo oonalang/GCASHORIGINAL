@@ -1,0 +1,97 @@
+.class public final Lgcash/common_domain/R$raw;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lgcash/common_domain/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "raw"
+.end annotation
+
+
+# static fields
+.field public static final applovin_consent_flow_unified_cmp:I = 0x7f140004
+
+.field public static final banner_loading:I = 0x7f140006
+
+.field public static final bridge_single:I = 0x7f140007
+
+.field public static final default_ad_skeleton_loading_animation:I = 0x7f14000b
+
+.field public static final dom_size:I = 0x7f14000d
+
+.field public static final dom_structure:I = 0x7f14000e
+
+.field public static final firebase_common_keep:I = 0x7f140010
+
+.field public static final firebase_crashlytics_keep:I = 0x7f140011
+
+.field public static final h5_bizlog_pre:I = 0x7f140016
+
+.field public static final h5_bridge:I = 0x7f140017
+
+.field public static final h5_dev_vorlon:I = 0x7f140018
+
+.field public static final h5_page_error:I = 0x7f140019
+
+.field public static final h5_performance:I = 0x7f14001a
+
+.field public static final h5_scan:I = 0x7f14001b
+
+.field public static final h5_startparam:I = 0x7f14001c
+
+.field public static final h5_trans_page_error:I = 0x7f14001d
+
+.field public static final h5location_min:I = 0x7f14001e
+
+.field public static final images:I = 0x7f14001f
+
+.field public static final keep_amcs_sdk:I = 0x7f140022
+
+.field public static final keep_cronet_api:I = 0x7f140023
+
+.field public static final new_faqs:I = 0x7f140028
+
+.field public static final places_keep:I = 0x7f14002c
+
+.field public static final pt_silent_sound:I = 0x7f14002f
+
+.field public static final redirect_link:I = 0x7f140030
+
+.field public static final security_link:I = 0x7f140033
+
+.field public static final selfcert:I = 0x7f140034
+
+.field public static final share_new_min:I = 0x7f140035
+
+.field public static final single_image:I = 0x7f140036
+
+.field public static final white_link:I = 0x7f140038
+
+.field public static final wysiwyg:I = 0x7f140039
+
+.field public static final zxing_beep:I = 0x7f14003a
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

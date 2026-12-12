@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_send_to_many_item_recipient" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.ei68c7 android:orientation="vertical" android:id="@id/tl_send_to_many_contact" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="0,1" android:paddingVertical="5.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <rSTe01.cXkVN9.cv9HF5>
+            <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/GCashFont.Label.Small.Multiline" android:textColor="@color/font_0099" android:id="@id/tv_stm_masked_name" android:layout_height="wrap_content" android:layout_column="0" android:layout_span="2" android:maxLines="1" />
+            <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/GCashFont.Label.Small.Multiline" android:textColor="@color/font_0099" android:gravity="end" android:id="@id/tv_stm_amount" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:layout_column="2" android:alpha="0.8" />
+        </rSTe01.cXkVN9.cv9HF5>
+    </rSTe01.cXkVN9.ei68c7>
+</androidx.constraintlayout.widget.ConstraintLayout>

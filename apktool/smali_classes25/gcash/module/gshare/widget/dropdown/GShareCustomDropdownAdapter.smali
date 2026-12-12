@@ -1,0 +1,820 @@
+.class public final Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;
+.super Landroidx/recyclerview/widget/RecyclerView$Adapter;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$AdapterListener;,
+        Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Landroidx/recyclerview/widget/RecyclerView$Adapter<",
+        "Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000H\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0010\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0008\n\u0002\u0008\t\n\u0002\u0010\t\n\u0002\u0008\u0004\n\u0002\u0010\u000e\n\u0002\u0008\r\u0018\u00002\u000c\u0012\u0008\u0012\u00060\u0002R\u00020\u00000\u0001:\u0002*+B\'\u0012\u0016\u0010\u0006\u001a\u0012\u0012\u0004\u0012\u00020\u00040\u0003j\u0008\u0012\u0004\u0012\u00020\u0004`\u0005\u0012\u0006\u0010\u0008\u001a\u00020\u0007\u00a2\u0006\u0004\u0008\t\u0010\nJ\u000f\u0010\u000c\u001a\u00020\u000bH\u0002\u00a2\u0006\u0004\u0008\u000c\u0010\rJ#\u0010\u0012\u001a\u00060\u0002R\u00020\u00002\u0006\u0010\u000f\u001a\u00020\u000e2\u0006\u0010\u0011\u001a\u00020\u0010H\u0016\u00a2\u0006\u0004\u0008\u0012\u0010\u0013J#\u0010\u0016\u001a\u00020\u000b2\n\u0010\u0014\u001a\u00060\u0002R\u00020\u00002\u0006\u0010\u0015\u001a\u00020\u0010H\u0016\u00a2\u0006\u0004\u0008\u0016\u0010\u0017J\u000f\u0010\u0018\u001a\u00020\u0010H\u0016\u00a2\u0006\u0004\u0008\u0018\u0010\u0019J\u0017\u0010\u001b\u001a\u00020\u001a2\u0006\u0010\u0015\u001a\u00020\u0010H\u0016\u00a2\u0006\u0004\u0008\u001b\u0010\u001cJ\r\u0010\u001d\u001a\u00020\u0004\u00a2\u0006\u0004\u0008\u001d\u0010\u001eJ\u0015\u0010!\u001a\u00020\u000b2\u0006\u0010 \u001a\u00020\u001f\u00a2\u0006\u0004\u0008!\u0010\"R&\u0010\u0006\u001a\u0012\u0012\u0004\u0012\u00020\u00040\u0003j\u0008\u0012\u0004\u0012\u00020\u0004`\u00058\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008#\u0010$R\u0014\u0010\u0008\u001a\u00020\u00078\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008%\u0010&R\u0016\u0010)\u001a\u00020\u00048\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008\'\u0010(\u00a8\u0006,"
+    }
+    d2 = {
+        "Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;",
+        "Landroidx/recyclerview/widget/RecyclerView$Adapter;",
+        "Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;",
+        "Ljava/util/ArrayList;",
+        "Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;",
+        "Lkotlin/collections/ArrayList;",
+        "dropdownList",
+        "Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$AdapterListener;",
+        "mListener",
+        "<init>",
+        "(Ljava/util/ArrayList;Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$AdapterListener;)V",
+        "",
+        "a",
+        "()V",
+        "Landroid/view/ViewGroup;",
+        "parent",
+        "",
+        "viewType",
+        "onCreateViewHolder",
+        "(Landroid/view/ViewGroup;I)Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;",
+        "holder",
+        "position",
+        "onBindViewHolder",
+        "(Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;I)V",
+        "getItemCount",
+        "()I",
+        "",
+        "getItemId",
+        "(I)J",
+        "getSelected",
+        "()Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;",
+        "",
+        "item",
+        "setSelectedItem",
+        "(Ljava/lang/String;)V",
+        "i",
+        "Ljava/util/ArrayList;",
+        "j",
+        "Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$AdapterListener;",
+        "k",
+        "Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;",
+        "dropdownModel",
+        "ViewHolder",
+        "AdapterListener",
+        "module-gshare_prodRelease"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/SourceDebugExtension;
+    value = {
+        "SMAP\nGShareCustomDropdownAdapter.kt\nKotlin\n*S Kotlin\n*F\n+ 1 GShareCustomDropdownAdapter.kt\ngcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,115:1\n1563#2:116\n1634#2,3:117\n1563#2:120\n1634#2,3:121\n*S KotlinDebug\n*F\n+ 1 GShareCustomDropdownAdapter.kt\ngcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter\n*L\n97#1:116\n97#1:117,3\n106#1:120\n106#1:121,3\n*E\n"
+    }
+.end annotation
+
+
+# instance fields
+.field private i:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private final j:Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$AdapterListener;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private k:Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/ArrayList;Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$AdapterListener;)V
+    .locals 7
+    .param p1    # Ljava/util/ArrayList;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$AdapterListener;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/ArrayList<",
+            "Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;",
+            ">;",
+            "Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$AdapterListener;",
+            ")V"
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    const-string v0, "dropdownList"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const-string v0, "mListener"
+
+    .line 7
+    .line 8
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;-><init>()V
+
+    .line 12
+    .line 13
+    .line 14
+    iput-object p1, p0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->i:Ljava/util/ArrayList;
+
+    .line 15
+    .line 16
+    iput-object p2, p0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->j:Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$AdapterListener;
+
+    .line 17
+    .line 18
+    new-instance v1, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;
+
+    .line 19
+    .line 20
+    const/4 v5, 0x7
+
+    .line 21
+    const/4 v6, 0x0
+
+    .line 22
+    const/4 v2, 0x0
+
+    .line 23
+    const/4 v3, 0x0
+
+    .line 24
+    const/4 v4, 0x0
+
+    .line 25
+    invoke-direct/range {v1 .. v6}, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;-><init>(Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    .line 26
+    .line 27
+    .line 28
+    iput-object v1, p0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->k:Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;
+
+    .line 29
+    .line 30
+    return-void
+.end method
+
+.method private final a()V
+    .locals 4
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->i:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    new-instance v1, Ljava/util/ArrayList;
+
+    .line 4
+    .line 5
+    const/16 v2, 0xa
+
+    .line 6
+    .line 7
+    invoke-static {v0, v2}, Lkotlin/collections/CollectionsKt;->collectionSizeOrDefault(Ljava/lang/Iterable;I)I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v2
+
+    .line 11
+    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v0
+
+    .line 18
+    :goto_1
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v2
+
+    .line 22
+    if-eqz v2, :cond_1
+
+    .line 23
+    .line 24
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v2
+
+    .line 28
+    check-cast v2, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;
+
+    .line 29
+    .line 30
+    sget-object v3, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 31
+    .line 32
+    invoke-virtual {v2, v3}, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;->setSelected(Ljava/lang/Boolean;)V
+
+    .line 33
+    .line 34
+    .line 35
+    sget-object v2, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 36
+    .line 37
+    invoke-interface {v1, v2}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+
+    .line 38
+    .line 39
+    .line 40
+    goto :goto_1
+
+    .line 41
+    :cond_1
+    return-void
+.end method
+
+.method public static final synthetic access$getDropdownList$p(Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;)Ljava/util/ArrayList;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object p0, p0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->i:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static final synthetic access$getMListener$p(Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;)Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$AdapterListener;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object p0, p0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->j:Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$AdapterListener;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static final synthetic access$resetSelectedColor(Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->a()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static final synthetic access$setDropdownModel$p(Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput-object p1, p0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->k:Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+
+# virtual methods
+.method public getItemCount()I
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->i:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public getItemId(I)J
+    .locals 2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    int-to-long v0, p1
+
+    return-wide v0
+.end method
+
+.method public final getSelected()Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;
+    .locals 1
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->k:Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public bridge synthetic onBindViewHolder(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    check-cast p1, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;
+
+    invoke-virtual {p0, p1, p2}, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->onBindViewHolder(Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;I)V
+
+    return-void
+.end method
+
+.method public onBindViewHolder(Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;I)V
+    .locals 2
+    .param p1    # Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    const-string v0, "holder"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    iget-object v0, p0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->i:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    const-string v1, "get(...)"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast v0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;
+
+    invoke-virtual {p1, v0, p2}, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;->bind(Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;I)V
+
+    return-void
+.end method
+
+.method public bridge synthetic onCreateViewHolder(Landroid/view/ViewGroup;I)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-virtual {p0, p1, p2}, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->onCreateViewHolder(Landroid/view/ViewGroup;I)Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public onCreateViewHolder(Landroid/view/ViewGroup;I)Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;
+    .locals 1
+    .param p1    # Landroid/view/ViewGroup;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    const-string p2, "parent"
+
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object p2
+
+    invoke-static {p2}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    move-result-object p2
+
+    .line 3
+    new-instance v0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;
+
+    invoke-static {p2}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    invoke-direct {v0, p0, p2, p1}, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter$ViewHolder;-><init>(Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)V
+
+    return-object v0
+.end method
+
+.method public final setSelectedItem(Ljava/lang/String;)V
+    .locals 6
+    .param p1    # Ljava/lang/String;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    const-string v0, "item"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {p0}, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->a()V
+
+    .line 7
+    .line 8
+    .line 9
+    iget-object v0, p0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->i:Ljava/util/ArrayList;
+
+    .line 10
+    .line 11
+    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    :cond_1
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v1
+
+    .line 19
+    const/4 v2, 0x0
+
+    .line 20
+    if-eqz v1, :cond_2
+
+    .line 21
+    .line 22
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v1
+
+    .line 26
+    move-object v3, v1
+
+    .line 27
+    check-cast v3, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;
+
+    .line 28
+    .line 29
+    invoke-virtual {v3}, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;->getDropdownItem()Ljava/lang/String;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v3
+
+    .line 33
+    invoke-static {v3, p1}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v3
+
+    .line 37
+    if-eqz v3, :cond_1
+
+    .line 38
+    .line 39
+    goto :goto_1
+
+    .line 40
+    :cond_2
+    move-object v1, v2
+
+    .line 41
+    :goto_1
+    check-cast v1, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;
+
+    .line 42
+    .line 43
+    iget-object p1, p0, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdownAdapter;->i:Ljava/util/ArrayList;
+
+    .line 44
+    .line 45
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 46
+    .line 47
+    const/16 v3, 0xa
+
+    .line 48
+    .line 49
+    invoke-static {p1, v3}, Lkotlin/collections/CollectionsKt;->collectionSizeOrDefault(Ljava/lang/Iterable;I)I
+
+    .line 50
+    .line 51
+    .line 52
+    move-result v3
+
+    .line 53
+    invoke-direct {v0, v3}, Ljava/util/ArrayList;-><init>(I)V
+
+    .line 54
+    .line 55
+    .line 56
+    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object p1
+
+    .line 60
+    :goto_2
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 61
+    .line 62
+    .line 63
+    move-result v3
+
+    .line 64
+    if-eqz v3, :cond_5
+
+    .line 65
+    .line 66
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 67
+    .line 68
+    .line 69
+    move-result-object v3
+
+    .line 70
+    check-cast v3, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;
+
+    .line 71
+    .line 72
+    invoke-virtual {v3}, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;->getDropdownItem()Ljava/lang/String;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object v4
+
+    .line 76
+    if-eqz v1, :cond_3
+
+    .line 77
+    .line 78
+    invoke-virtual {v1}, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;->getDropdownItem()Ljava/lang/String;
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object v5
+
+    .line 82
+    goto :goto_3
+
+    .line 83
+    :cond_3
+    move-object v5, v2
+
+    .line 84
+    :goto_3
+    invoke-static {v4, v5}, Lkotlin/jvm/internal/Intrinsics;->areEqual(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 85
+    .line 86
+    .line 87
+    move-result v4
+
+    .line 88
+    if-eqz v4, :cond_4
+
+    .line 89
+    .line 90
+    sget-object v4, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 91
+    .line 92
+    invoke-virtual {v3, v4}, Lgcash/module/gshare/widget/dropdown/GShareCustomDropdown$CustomDropdownModel;->setSelected(Ljava/lang/Boolean;)V
+
+    .line 93
+    .line 94
+    .line 95
+    :cond_4
+    sget-object v3, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    .line 96
+    .line 97
+    invoke-interface {v0, v3}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+
+    .line 98
+    .line 99
+    .line 100
+    goto :goto_2
+
+    .line 101
+    :cond_5
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    .line 102
+    .line 103
+    .line 104
+    return-void
+.end method

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_send_to_many_item_contact" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.ei68c7 android:orientation="vertical" android:id="@id/tl_send_to_many_contact" android:paddingLeft="5.0dp" android:paddingTop="10.0dp" android:paddingRight="5.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="0,1,2" android:paddingHorizontal="5.0dp" android:paddingVertical="10.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <rSTe01.cXkVN9.cv9HF5>
+            <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/GCashFont.Label.Base.Light" android:textColor="@color/font_0099" android:ellipsize="end" android:id="@id/tv_stm_contact_name" android:layout_height="wrap_content" android:layout_column="0" android:layout_span="2" android:maxLines="1" />
+            <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/GCashFont.Label.Base.Light" android:textColor="@color/font_0097" android:gravity="end" android:id="@id/tv_stm_contact_number" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:layout_column="2" android:text="1,522.50" android:alpha="0.8" />
+            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="end|center" android:id="@id/iv_transaction_amount_value" android:background="@drawable/ic_close_white" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginRight="5.0dp" android:tint="@color/font_0099" android:layout_column="2" android:alpha="0.4" app:tint="@color/font_0099" />
+        </rSTe01.cXkVN9.cv9HF5>
+    </rSTe01.cXkVN9.ei68c7>
+    <rSTe01.cXkVN9.q69WT0 android:background="#eaeff6" android:layout_width="match_parent" android:layout_height="1.0dp" app:layout_constraintTop_toBottomOf="@id/tl_send_to_many_contact" />
+</androidx.constraintlayout.widget.ConstraintLayout>

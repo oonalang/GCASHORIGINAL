@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/flStickyActivateButton" android:background="?colorSurfaceContainer" android:paddingTop="@dimen/_24sdp" android:paddingBottom="@dimen/_48sdp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/_24sdp" android:paddingEnd="@dimen/_24sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.slM7U0 android:textAppearance="@style/Primary.Label.Large" android:id="@id/btnActivateNow" android:padding="@dimen/_12sdp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/gcredit_activate_now" style="@style/GCredit.FilledButton" />
+</rSTe01.cXkVN9.bA1To6>

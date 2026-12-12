@@ -1,0 +1,733 @@
+.class public final Lcom/apxor/androidsdk/plugins/survey/R$style;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/apxor/androidsdk/plugins/survey/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "style"
+.end annotation
+
+
+# static fields
+.field public static final AlertDialog_AppCompat:I = 0x7f160022
+
+.field public static final AlertDialog_AppCompat_Light:I = 0x7f160023
+
+.field public static final Animation_AppCompat_Dialog:I = 0x7f160024
+
+.field public static final Animation_AppCompat_DropDownUp:I = 0x7f160025
+
+.field public static final Animation_AppCompat_Tooltip:I = 0x7f160026
+
+.field public static final ApxEmojiSelected:I = 0x7f160073
+
+.field public static final ApxEmojiUnselected:I = 0x7f160074
+
+.field public static final ApxorTheme:I = 0x7f160077
+
+.field public static final ApxorTheme_Light:I = 0x7f16007a
+
+.field public static final Base_AlertDialog_AppCompat:I = 0x7f160080
+
+.field public static final Base_AlertDialog_AppCompat_Light:I = 0x7f160081
+
+.field public static final Base_Animation_AppCompat_Dialog:I = 0x7f160082
+
+.field public static final Base_Animation_AppCompat_DropDownUp:I = 0x7f160083
+
+.field public static final Base_Animation_AppCompat_Tooltip:I = 0x7f160084
+
+.field public static final Base_DialogWindowTitleBackground_AppCompat:I = 0x7f160087
+
+.field public static final Base_DialogWindowTitle_AppCompat:I = 0x7f160086
+
+.field public static final Base_TextAppearance_AppCompat:I = 0x7f16008b
+
+.field public static final Base_TextAppearance_AppCompat_Body1:I = 0x7f16008c
+
+.field public static final Base_TextAppearance_AppCompat_Body2:I = 0x7f16008d
+
+.field public static final Base_TextAppearance_AppCompat_Button:I = 0x7f16008e
+
+.field public static final Base_TextAppearance_AppCompat_Caption:I = 0x7f16008f
+
+.field public static final Base_TextAppearance_AppCompat_Display1:I = 0x7f160090
+
+.field public static final Base_TextAppearance_AppCompat_Display2:I = 0x7f160091
+
+.field public static final Base_TextAppearance_AppCompat_Display3:I = 0x7f160092
+
+.field public static final Base_TextAppearance_AppCompat_Display4:I = 0x7f160093
+
+.field public static final Base_TextAppearance_AppCompat_Headline:I = 0x7f160094
+
+.field public static final Base_TextAppearance_AppCompat_Inverse:I = 0x7f160095
+
+.field public static final Base_TextAppearance_AppCompat_Large:I = 0x7f160096
+
+.field public static final Base_TextAppearance_AppCompat_Large_Inverse:I = 0x7f160097
+
+.field public static final Base_TextAppearance_AppCompat_Light_Widget_PopupMenu_Large:I = 0x7f160098
+
+.field public static final Base_TextAppearance_AppCompat_Light_Widget_PopupMenu_Small:I = 0x7f160099
+
+.field public static final Base_TextAppearance_AppCompat_Medium:I = 0x7f16009a
+
+.field public static final Base_TextAppearance_AppCompat_Medium_Inverse:I = 0x7f16009b
+
+.field public static final Base_TextAppearance_AppCompat_Menu:I = 0x7f16009c
+
+.field public static final Base_TextAppearance_AppCompat_SearchResult:I = 0x7f16009d
+
+.field public static final Base_TextAppearance_AppCompat_SearchResult_Subtitle:I = 0x7f16009e
+
+.field public static final Base_TextAppearance_AppCompat_SearchResult_Title:I = 0x7f16009f
+
+.field public static final Base_TextAppearance_AppCompat_Small:I = 0x7f1600a0
+
+.field public static final Base_TextAppearance_AppCompat_Small_Inverse:I = 0x7f1600a1
+
+.field public static final Base_TextAppearance_AppCompat_Subhead:I = 0x7f1600a2
+
+.field public static final Base_TextAppearance_AppCompat_Subhead_Inverse:I = 0x7f1600a3
+
+.field public static final Base_TextAppearance_AppCompat_Title:I = 0x7f1600a4
+
+.field public static final Base_TextAppearance_AppCompat_Title_Inverse:I = 0x7f1600a5
+
+.field public static final Base_TextAppearance_AppCompat_Tooltip:I = 0x7f1600a6
+
+.field public static final Base_TextAppearance_AppCompat_Widget_ActionBar_Menu:I = 0x7f1600a7
+
+.field public static final Base_TextAppearance_AppCompat_Widget_ActionBar_Subtitle:I = 0x7f1600a8
+
+.field public static final Base_TextAppearance_AppCompat_Widget_ActionBar_Subtitle_Inverse:I = 0x7f1600a9
+
+.field public static final Base_TextAppearance_AppCompat_Widget_ActionBar_Title:I = 0x7f1600aa
+
+.field public static final Base_TextAppearance_AppCompat_Widget_ActionBar_Title_Inverse:I = 0x7f1600ab
+
+.field public static final Base_TextAppearance_AppCompat_Widget_ActionMode_Subtitle:I = 0x7f1600ac
+
+.field public static final Base_TextAppearance_AppCompat_Widget_ActionMode_Title:I = 0x7f1600ad
+
+.field public static final Base_TextAppearance_AppCompat_Widget_Button:I = 0x7f1600ae
+
+.field public static final Base_TextAppearance_AppCompat_Widget_Button_Borderless_Colored:I = 0x7f1600af
+
+.field public static final Base_TextAppearance_AppCompat_Widget_Button_Colored:I = 0x7f1600b0
+
+.field public static final Base_TextAppearance_AppCompat_Widget_Button_Inverse:I = 0x7f1600b1
+
+.field public static final Base_TextAppearance_AppCompat_Widget_DropDownItem:I = 0x7f1600b2
+
+.field public static final Base_TextAppearance_AppCompat_Widget_PopupMenu_Header:I = 0x7f1600b3
+
+.field public static final Base_TextAppearance_AppCompat_Widget_PopupMenu_Large:I = 0x7f1600b4
+
+.field public static final Base_TextAppearance_AppCompat_Widget_PopupMenu_Small:I = 0x7f1600b5
+
+.field public static final Base_TextAppearance_AppCompat_Widget_Switch:I = 0x7f1600b6
+
+.field public static final Base_TextAppearance_AppCompat_Widget_TextView_SpinnerItem:I = 0x7f1600b7
+
+.field public static final Base_TextAppearance_Widget_AppCompat_ExpandedMenu_Item:I = 0x7f1600bc
+
+.field public static final Base_TextAppearance_Widget_AppCompat_Toolbar_Subtitle:I = 0x7f1600bd
+
+.field public static final Base_TextAppearance_Widget_AppCompat_Toolbar_Title:I = 0x7f1600be
+
+.field public static final Base_ThemeOverlay_AppCompat:I = 0x7f1600f4
+
+.field public static final Base_ThemeOverlay_AppCompat_ActionBar:I = 0x7f1600f5
+
+.field public static final Base_ThemeOverlay_AppCompat_Dark:I = 0x7f1600f6
+
+.field public static final Base_ThemeOverlay_AppCompat_Dark_ActionBar:I = 0x7f1600f7
+
+.field public static final Base_ThemeOverlay_AppCompat_Dialog:I = 0x7f1600f8
+
+.field public static final Base_ThemeOverlay_AppCompat_Dialog_Alert:I = 0x7f1600f9
+
+.field public static final Base_ThemeOverlay_AppCompat_Light:I = 0x7f1600fa
+
+.field public static final Base_Theme_AppCompat:I = 0x7f1600bf
+
+.field public static final Base_Theme_AppCompat_CompactMenu:I = 0x7f1600c0
+
+.field public static final Base_Theme_AppCompat_Dialog:I = 0x7f1600c1
+
+.field public static final Base_Theme_AppCompat_DialogWhenLarge:I = 0x7f1600c5
+
+.field public static final Base_Theme_AppCompat_Dialog_Alert:I = 0x7f1600c2
+
+.field public static final Base_Theme_AppCompat_Dialog_FixedSize:I = 0x7f1600c3
+
+.field public static final Base_Theme_AppCompat_Dialog_MinWidth:I = 0x7f1600c4
+
+.field public static final Base_Theme_AppCompat_Light:I = 0x7f1600c6
+
+.field public static final Base_Theme_AppCompat_Light_DarkActionBar:I = 0x7f1600c7
+
+.field public static final Base_Theme_AppCompat_Light_Dialog:I = 0x7f1600c8
+
+.field public static final Base_Theme_AppCompat_Light_DialogWhenLarge:I = 0x7f1600cc
+
+.field public static final Base_Theme_AppCompat_Light_Dialog_Alert:I = 0x7f1600c9
+
+.field public static final Base_Theme_AppCompat_Light_Dialog_FixedSize:I = 0x7f1600ca
+
+.field public static final Base_Theme_AppCompat_Light_Dialog_MinWidth:I = 0x7f1600cb
+
+.field public static final Base_V21_ThemeOverlay_AppCompat_Dialog:I = 0x7f160125
+
+.field public static final Base_V21_Theme_AppCompat:I = 0x7f16011d
+
+.field public static final Base_V21_Theme_AppCompat_Dialog:I = 0x7f16011e
+
+.field public static final Base_V21_Theme_AppCompat_Light:I = 0x7f16011f
+
+.field public static final Base_V21_Theme_AppCompat_Light_Dialog:I = 0x7f160120
+
+.field public static final Base_V22_Theme_AppCompat:I = 0x7f160128
+
+.field public static final Base_V22_Theme_AppCompat_Light:I = 0x7f160129
+
+.field public static final Base_V23_Theme_AppCompat:I = 0x7f16012a
+
+.field public static final Base_V23_Theme_AppCompat_Light:I = 0x7f16012b
+
+.field public static final Base_V26_Theme_AppCompat:I = 0x7f160130
+
+.field public static final Base_V26_Theme_AppCompat_Light:I = 0x7f160131
+
+.field public static final Base_V26_Widget_AppCompat_Toolbar:I = 0x7f160132
+
+.field public static final Base_V7_ThemeOverlay_AppCompat_Dialog:I = 0x7f160139
+
+.field public static final Base_V7_Theme_AppCompat:I = 0x7f160135
+
+.field public static final Base_V7_Theme_AppCompat_Dialog:I = 0x7f160136
+
+.field public static final Base_V7_Theme_AppCompat_Light:I = 0x7f160137
+
+.field public static final Base_V7_Theme_AppCompat_Light_Dialog:I = 0x7f160138
+
+.field public static final Base_V7_Widget_AppCompat_AutoCompleteTextView:I = 0x7f16013a
+
+.field public static final Base_V7_Widget_AppCompat_EditText:I = 0x7f16013b
+
+.field public static final Base_V7_Widget_AppCompat_Toolbar:I = 0x7f16013c
+
+.field public static final Base_Widget_AppCompat_ActionBar:I = 0x7f16013d
+
+.field public static final Base_Widget_AppCompat_ActionBar_Solid:I = 0x7f16013e
+
+.field public static final Base_Widget_AppCompat_ActionBar_TabBar:I = 0x7f16013f
+
+.field public static final Base_Widget_AppCompat_ActionBar_TabText:I = 0x7f160140
+
+.field public static final Base_Widget_AppCompat_ActionBar_TabView:I = 0x7f160141
+
+.field public static final Base_Widget_AppCompat_ActionButton:I = 0x7f160142
+
+.field public static final Base_Widget_AppCompat_ActionButton_CloseMode:I = 0x7f160143
+
+.field public static final Base_Widget_AppCompat_ActionButton_Overflow:I = 0x7f160144
+
+.field public static final Base_Widget_AppCompat_ActionMode:I = 0x7f160145
+
+.field public static final Base_Widget_AppCompat_ActivityChooserView:I = 0x7f160146
+
+.field public static final Base_Widget_AppCompat_AutoCompleteTextView:I = 0x7f160147
+
+.field public static final Base_Widget_AppCompat_Button:I = 0x7f160148
+
+.field public static final Base_Widget_AppCompat_ButtonBar:I = 0x7f16014e
+
+.field public static final Base_Widget_AppCompat_ButtonBar_AlertDialog:I = 0x7f16014f
+
+.field public static final Base_Widget_AppCompat_Button_Borderless:I = 0x7f160149
+
+.field public static final Base_Widget_AppCompat_Button_Borderless_Colored:I = 0x7f16014a
+
+.field public static final Base_Widget_AppCompat_Button_ButtonBar_AlertDialog:I = 0x7f16014b
+
+.field public static final Base_Widget_AppCompat_Button_Colored:I = 0x7f16014c
+
+.field public static final Base_Widget_AppCompat_Button_Small:I = 0x7f16014d
+
+.field public static final Base_Widget_AppCompat_CompoundButton_CheckBox:I = 0x7f160150
+
+.field public static final Base_Widget_AppCompat_CompoundButton_RadioButton:I = 0x7f160151
+
+.field public static final Base_Widget_AppCompat_CompoundButton_Switch:I = 0x7f160152
+
+.field public static final Base_Widget_AppCompat_DrawerArrowToggle:I = 0x7f160153
+
+.field public static final Base_Widget_AppCompat_DrawerArrowToggle_Common:I = 0x7f160154
+
+.field public static final Base_Widget_AppCompat_DropDownItem_Spinner:I = 0x7f160155
+
+.field public static final Base_Widget_AppCompat_EditText:I = 0x7f160156
+
+.field public static final Base_Widget_AppCompat_ImageButton:I = 0x7f160157
+
+.field public static final Base_Widget_AppCompat_Light_ActionBar:I = 0x7f160158
+
+.field public static final Base_Widget_AppCompat_Light_ActionBar_Solid:I = 0x7f160159
+
+.field public static final Base_Widget_AppCompat_Light_ActionBar_TabBar:I = 0x7f16015a
+
+.field public static final Base_Widget_AppCompat_Light_ActionBar_TabText:I = 0x7f16015b
+
+.field public static final Base_Widget_AppCompat_Light_ActionBar_TabText_Inverse:I = 0x7f16015c
+
+.field public static final Base_Widget_AppCompat_Light_ActionBar_TabView:I = 0x7f16015d
+
+.field public static final Base_Widget_AppCompat_Light_PopupMenu:I = 0x7f16015e
+
+.field public static final Base_Widget_AppCompat_Light_PopupMenu_Overflow:I = 0x7f16015f
+
+.field public static final Base_Widget_AppCompat_ListMenuView:I = 0x7f160160
+
+.field public static final Base_Widget_AppCompat_ListPopupWindow:I = 0x7f160161
+
+.field public static final Base_Widget_AppCompat_ListView:I = 0x7f160162
+
+.field public static final Base_Widget_AppCompat_ListView_DropDown:I = 0x7f160163
+
+.field public static final Base_Widget_AppCompat_ListView_Menu:I = 0x7f160164
+
+.field public static final Base_Widget_AppCompat_PopupMenu:I = 0x7f160165
+
+.field public static final Base_Widget_AppCompat_PopupMenu_Overflow:I = 0x7f160166
+
+.field public static final Base_Widget_AppCompat_PopupWindow:I = 0x7f160167
+
+.field public static final Base_Widget_AppCompat_ProgressBar:I = 0x7f160168
+
+.field public static final Base_Widget_AppCompat_ProgressBar_Horizontal:I = 0x7f160169
+
+.field public static final Base_Widget_AppCompat_RatingBar:I = 0x7f16016a
+
+.field public static final Base_Widget_AppCompat_RatingBar_Indicator:I = 0x7f16016b
+
+.field public static final Base_Widget_AppCompat_RatingBar_Small:I = 0x7f16016c
+
+.field public static final Base_Widget_AppCompat_SearchView:I = 0x7f16016d
+
+.field public static final Base_Widget_AppCompat_SearchView_ActionBar:I = 0x7f16016e
+
+.field public static final Base_Widget_AppCompat_SeekBar:I = 0x7f16016f
+
+.field public static final Base_Widget_AppCompat_SeekBar_Discrete:I = 0x7f160170
+
+.field public static final Base_Widget_AppCompat_Spinner:I = 0x7f160171
+
+.field public static final Base_Widget_AppCompat_Spinner_Underlined:I = 0x7f160172
+
+.field public static final Base_Widget_AppCompat_TextView_SpinnerItem:I = 0x7f160174
+
+.field public static final Base_Widget_AppCompat_Toolbar:I = 0x7f160175
+
+.field public static final Base_Widget_AppCompat_Toolbar_Button_Navigation:I = 0x7f160176
+
+.field public static final Platform_AppCompat:I = 0x7f1603d0
+
+.field public static final Platform_AppCompat_Light:I = 0x7f1603d1
+
+.field public static final Platform_ThemeOverlay_AppCompat:I = 0x7f1603d6
+
+.field public static final Platform_ThemeOverlay_AppCompat_Dark:I = 0x7f1603d7
+
+.field public static final Platform_ThemeOverlay_AppCompat_Light:I = 0x7f1603d8
+
+.field public static final Platform_V21_AppCompat:I = 0x7f1603d9
+
+.field public static final Platform_V21_AppCompat_Light:I = 0x7f1603da
+
+.field public static final Platform_V25_AppCompat:I = 0x7f1603db
+
+.field public static final Platform_V25_AppCompat_Light:I = 0x7f1603dc
+
+.field public static final Platform_Widget_AppCompat_Spinner:I = 0x7f1603dd
+
+.field public static final RtlOverlay_DialogWindowTitle_AppCompat:I = 0x7f160449
+
+.field public static final RtlOverlay_Widget_AppCompat_ActionBar_TitleItem:I = 0x7f16044a
+
+.field public static final RtlOverlay_Widget_AppCompat_DialogTitle_Icon:I = 0x7f16044b
+
+.field public static final RtlOverlay_Widget_AppCompat_PopupMenuItem:I = 0x7f16044c
+
+.field public static final RtlOverlay_Widget_AppCompat_PopupMenuItem_InternalGroup:I = 0x7f16044d
+
+.field public static final RtlOverlay_Widget_AppCompat_PopupMenuItem_Text:I = 0x7f160450
+
+.field public static final RtlOverlay_Widget_AppCompat_SearchView_MagIcon:I = 0x7f160457
+
+.field public static final RtlOverlay_Widget_AppCompat_Search_DropDown:I = 0x7f160452
+
+.field public static final RtlOverlay_Widget_AppCompat_Search_DropDown_Icon1:I = 0x7f160453
+
+.field public static final RtlOverlay_Widget_AppCompat_Search_DropDown_Icon2:I = 0x7f160454
+
+.field public static final RtlOverlay_Widget_AppCompat_Search_DropDown_Query:I = 0x7f160455
+
+.field public static final RtlOverlay_Widget_AppCompat_Search_DropDown_Text:I = 0x7f160456
+
+.field public static final RtlUnderlay_Widget_AppCompat_ActionButton:I = 0x7f160458
+
+.field public static final RtlUnderlay_Widget_AppCompat_ActionButton_Overflow:I = 0x7f160459
+
+.field public static final TextAppearance_AppCompat:I = 0x7f160516
+
+.field public static final TextAppearance_AppCompat_Body1:I = 0x7f160517
+
+.field public static final TextAppearance_AppCompat_Body2:I = 0x7f160518
+
+.field public static final TextAppearance_AppCompat_Button:I = 0x7f160519
+
+.field public static final TextAppearance_AppCompat_Caption:I = 0x7f16051a
+
+.field public static final TextAppearance_AppCompat_Display1:I = 0x7f16051b
+
+.field public static final TextAppearance_AppCompat_Display2:I = 0x7f16051c
+
+.field public static final TextAppearance_AppCompat_Display3:I = 0x7f16051d
+
+.field public static final TextAppearance_AppCompat_Display4:I = 0x7f16051e
+
+.field public static final TextAppearance_AppCompat_Headline:I = 0x7f16051f
+
+.field public static final TextAppearance_AppCompat_Inverse:I = 0x7f160520
+
+.field public static final TextAppearance_AppCompat_Large:I = 0x7f160521
+
+.field public static final TextAppearance_AppCompat_Large_Inverse:I = 0x7f160522
+
+.field public static final TextAppearance_AppCompat_Light_SearchResult_Subtitle:I = 0x7f160523
+
+.field public static final TextAppearance_AppCompat_Light_SearchResult_Title:I = 0x7f160524
+
+.field public static final TextAppearance_AppCompat_Light_Widget_PopupMenu_Large:I = 0x7f160525
+
+.field public static final TextAppearance_AppCompat_Light_Widget_PopupMenu_Small:I = 0x7f160526
+
+.field public static final TextAppearance_AppCompat_Medium:I = 0x7f160527
+
+.field public static final TextAppearance_AppCompat_Medium_Inverse:I = 0x7f160528
+
+.field public static final TextAppearance_AppCompat_Menu:I = 0x7f160529
+
+.field public static final TextAppearance_AppCompat_SearchResult_Subtitle:I = 0x7f16052a
+
+.field public static final TextAppearance_AppCompat_SearchResult_Title:I = 0x7f16052b
+
+.field public static final TextAppearance_AppCompat_Small:I = 0x7f16052c
+
+.field public static final TextAppearance_AppCompat_Small_Inverse:I = 0x7f16052d
+
+.field public static final TextAppearance_AppCompat_Subhead:I = 0x7f16052e
+
+.field public static final TextAppearance_AppCompat_Subhead_Inverse:I = 0x7f16052f
+
+.field public static final TextAppearance_AppCompat_Title:I = 0x7f160530
+
+.field public static final TextAppearance_AppCompat_Title_Inverse:I = 0x7f160531
+
+.field public static final TextAppearance_AppCompat_Tooltip:I = 0x7f160532
+
+.field public static final TextAppearance_AppCompat_Widget_ActionBar_Menu:I = 0x7f160533
+
+.field public static final TextAppearance_AppCompat_Widget_ActionBar_Subtitle:I = 0x7f160534
+
+.field public static final TextAppearance_AppCompat_Widget_ActionBar_Subtitle_Inverse:I = 0x7f160535
+
+.field public static final TextAppearance_AppCompat_Widget_ActionBar_Title:I = 0x7f160536
+
+.field public static final TextAppearance_AppCompat_Widget_ActionBar_Title_Inverse:I = 0x7f160537
+
+.field public static final TextAppearance_AppCompat_Widget_ActionMode_Subtitle:I = 0x7f160538
+
+.field public static final TextAppearance_AppCompat_Widget_ActionMode_Subtitle_Inverse:I = 0x7f160539
+
+.field public static final TextAppearance_AppCompat_Widget_ActionMode_Title:I = 0x7f16053a
+
+.field public static final TextAppearance_AppCompat_Widget_ActionMode_Title_Inverse:I = 0x7f16053b
+
+.field public static final TextAppearance_AppCompat_Widget_Button:I = 0x7f16053c
+
+.field public static final TextAppearance_AppCompat_Widget_Button_Borderless_Colored:I = 0x7f16053d
+
+.field public static final TextAppearance_AppCompat_Widget_Button_Colored:I = 0x7f16053e
+
+.field public static final TextAppearance_AppCompat_Widget_Button_Inverse:I = 0x7f16053f
+
+.field public static final TextAppearance_AppCompat_Widget_DropDownItem:I = 0x7f160540
+
+.field public static final TextAppearance_AppCompat_Widget_PopupMenu_Header:I = 0x7f160541
+
+.field public static final TextAppearance_AppCompat_Widget_PopupMenu_Large:I = 0x7f160542
+
+.field public static final TextAppearance_AppCompat_Widget_PopupMenu_Small:I = 0x7f160543
+
+.field public static final TextAppearance_AppCompat_Widget_Switch:I = 0x7f160544
+
+.field public static final TextAppearance_AppCompat_Widget_TextView_SpinnerItem:I = 0x7f160545
+
+.field public static final TextAppearance_Compat_Notification:I = 0x7f160546
+
+.field public static final TextAppearance_Compat_Notification_Info:I = 0x7f160547
+
+.field public static final TextAppearance_Compat_Notification_Info_Media:I = 0x7f160548
+
+.field public static final TextAppearance_Compat_Notification_Line2:I = 0x7f160549
+
+.field public static final TextAppearance_Compat_Notification_Line2_Media:I = 0x7f16054a
+
+.field public static final TextAppearance_Compat_Notification_Media:I = 0x7f16054b
+
+.field public static final TextAppearance_Compat_Notification_Time:I = 0x7f16054c
+
+.field public static final TextAppearance_Compat_Notification_Time_Media:I = 0x7f16054d
+
+.field public static final TextAppearance_Compat_Notification_Title:I = 0x7f16054e
+
+.field public static final TextAppearance_Compat_Notification_Title_Media:I = 0x7f16054f
+
+.field public static final TextAppearance_Widget_AppCompat_ExpandedMenu_Item:I = 0x7f1605ae
+
+.field public static final TextAppearance_Widget_AppCompat_Toolbar_Subtitle:I = 0x7f1605af
+
+.field public static final TextAppearance_Widget_AppCompat_Toolbar_Title:I = 0x7f1605b0
+
+.field public static final ThemeOverlay_AppCompat:I = 0x7f160692
+
+.field public static final ThemeOverlay_AppCompat_ActionBar:I = 0x7f160693
+
+.field public static final ThemeOverlay_AppCompat_Dark:I = 0x7f160694
+
+.field public static final ThemeOverlay_AppCompat_Dark_ActionBar:I = 0x7f160695
+
+.field public static final ThemeOverlay_AppCompat_Dialog:I = 0x7f160698
+
+.field public static final ThemeOverlay_AppCompat_Dialog_Alert:I = 0x7f160699
+
+.field public static final ThemeOverlay_AppCompat_Light:I = 0x7f16069a
+
+.field public static final Theme_AppCompat:I = 0x7f1605c3
+
+.field public static final Theme_AppCompat_CompactMenu:I = 0x7f1605c4
+
+.field public static final Theme_AppCompat_DayNight:I = 0x7f1605c5
+
+.field public static final Theme_AppCompat_DayNight_DarkActionBar:I = 0x7f1605c6
+
+.field public static final Theme_AppCompat_DayNight_Dialog:I = 0x7f1605c7
+
+.field public static final Theme_AppCompat_DayNight_DialogWhenLarge:I = 0x7f1605ca
+
+.field public static final Theme_AppCompat_DayNight_Dialog_Alert:I = 0x7f1605c8
+
+.field public static final Theme_AppCompat_DayNight_Dialog_MinWidth:I = 0x7f1605c9
+
+.field public static final Theme_AppCompat_DayNight_NoActionBar:I = 0x7f1605cb
+
+.field public static final Theme_AppCompat_Dialog:I = 0x7f1605cc
+
+.field public static final Theme_AppCompat_DialogWhenLarge:I = 0x7f1605cf
+
+.field public static final Theme_AppCompat_Dialog_Alert:I = 0x7f1605cd
+
+.field public static final Theme_AppCompat_Dialog_MinWidth:I = 0x7f1605ce
+
+.field public static final Theme_AppCompat_Light:I = 0x7f1605d1
+
+.field public static final Theme_AppCompat_Light_DarkActionBar:I = 0x7f1605d2
+
+.field public static final Theme_AppCompat_Light_Dialog:I = 0x7f1605d3
+
+.field public static final Theme_AppCompat_Light_DialogWhenLarge:I = 0x7f1605d6
+
+.field public static final Theme_AppCompat_Light_Dialog_Alert:I = 0x7f1605d4
+
+.field public static final Theme_AppCompat_Light_Dialog_MinWidth:I = 0x7f1605d5
+
+.field public static final Theme_AppCompat_Light_NoActionBar:I = 0x7f1605d7
+
+.field public static final Theme_AppCompat_NoActionBar:I = 0x7f1605d8
+
+.field public static final Widget_AppCompat_ActionBar:I = 0x7f16074c
+
+.field public static final Widget_AppCompat_ActionBar_Solid:I = 0x7f16074d
+
+.field public static final Widget_AppCompat_ActionBar_TabBar:I = 0x7f16074e
+
+.field public static final Widget_AppCompat_ActionBar_TabText:I = 0x7f16074f
+
+.field public static final Widget_AppCompat_ActionBar_TabView:I = 0x7f160750
+
+.field public static final Widget_AppCompat_ActionButton:I = 0x7f160751
+
+.field public static final Widget_AppCompat_ActionButton_CloseMode:I = 0x7f160752
+
+.field public static final Widget_AppCompat_ActionButton_Overflow:I = 0x7f160753
+
+.field public static final Widget_AppCompat_ActionMode:I = 0x7f160754
+
+.field public static final Widget_AppCompat_ActivityChooserView:I = 0x7f160755
+
+.field public static final Widget_AppCompat_AutoCompleteTextView:I = 0x7f160756
+
+.field public static final Widget_AppCompat_Button:I = 0x7f160757
+
+.field public static final Widget_AppCompat_ButtonBar:I = 0x7f16075d
+
+.field public static final Widget_AppCompat_ButtonBar_AlertDialog:I = 0x7f16075e
+
+.field public static final Widget_AppCompat_Button_Borderless:I = 0x7f160758
+
+.field public static final Widget_AppCompat_Button_Borderless_Colored:I = 0x7f160759
+
+.field public static final Widget_AppCompat_Button_ButtonBar_AlertDialog:I = 0x7f16075a
+
+.field public static final Widget_AppCompat_Button_Colored:I = 0x7f16075b
+
+.field public static final Widget_AppCompat_Button_Small:I = 0x7f16075c
+
+.field public static final Widget_AppCompat_CompoundButton_CheckBox:I = 0x7f16075f
+
+.field public static final Widget_AppCompat_CompoundButton_RadioButton:I = 0x7f160760
+
+.field public static final Widget_AppCompat_CompoundButton_Switch:I = 0x7f160761
+
+.field public static final Widget_AppCompat_DrawerArrowToggle:I = 0x7f160762
+
+.field public static final Widget_AppCompat_DropDownItem_Spinner:I = 0x7f160763
+
+.field public static final Widget_AppCompat_EditText:I = 0x7f160764
+
+.field public static final Widget_AppCompat_ImageButton:I = 0x7f160765
+
+.field public static final Widget_AppCompat_Light_ActionBar:I = 0x7f160766
+
+.field public static final Widget_AppCompat_Light_ActionBar_Solid:I = 0x7f160767
+
+.field public static final Widget_AppCompat_Light_ActionBar_Solid_Inverse:I = 0x7f160768
+
+.field public static final Widget_AppCompat_Light_ActionBar_TabBar:I = 0x7f160769
+
+.field public static final Widget_AppCompat_Light_ActionBar_TabBar_Inverse:I = 0x7f16076a
+
+.field public static final Widget_AppCompat_Light_ActionBar_TabText:I = 0x7f16076b
+
+.field public static final Widget_AppCompat_Light_ActionBar_TabText_Inverse:I = 0x7f16076c
+
+.field public static final Widget_AppCompat_Light_ActionBar_TabView:I = 0x7f16076d
+
+.field public static final Widget_AppCompat_Light_ActionBar_TabView_Inverse:I = 0x7f16076e
+
+.field public static final Widget_AppCompat_Light_ActionButton:I = 0x7f16076f
+
+.field public static final Widget_AppCompat_Light_ActionButton_CloseMode:I = 0x7f160770
+
+.field public static final Widget_AppCompat_Light_ActionButton_Overflow:I = 0x7f160771
+
+.field public static final Widget_AppCompat_Light_ActionMode_Inverse:I = 0x7f160772
+
+.field public static final Widget_AppCompat_Light_ActivityChooserView:I = 0x7f160773
+
+.field public static final Widget_AppCompat_Light_AutoCompleteTextView:I = 0x7f160774
+
+.field public static final Widget_AppCompat_Light_DropDownItem_Spinner:I = 0x7f160775
+
+.field public static final Widget_AppCompat_Light_ListPopupWindow:I = 0x7f160776
+
+.field public static final Widget_AppCompat_Light_ListView_DropDown:I = 0x7f160777
+
+.field public static final Widget_AppCompat_Light_PopupMenu:I = 0x7f160778
+
+.field public static final Widget_AppCompat_Light_PopupMenu_Overflow:I = 0x7f160779
+
+.field public static final Widget_AppCompat_Light_SearchView:I = 0x7f16077a
+
+.field public static final Widget_AppCompat_Light_Spinner_DropDown_ActionBar:I = 0x7f16077b
+
+.field public static final Widget_AppCompat_ListMenuView:I = 0x7f16077c
+
+.field public static final Widget_AppCompat_ListPopupWindow:I = 0x7f16077d
+
+.field public static final Widget_AppCompat_ListView:I = 0x7f16077e
+
+.field public static final Widget_AppCompat_ListView_DropDown:I = 0x7f16077f
+
+.field public static final Widget_AppCompat_ListView_Menu:I = 0x7f160780
+
+.field public static final Widget_AppCompat_PopupMenu:I = 0x7f160781
+
+.field public static final Widget_AppCompat_PopupMenu_Overflow:I = 0x7f160782
+
+.field public static final Widget_AppCompat_PopupWindow:I = 0x7f160783
+
+.field public static final Widget_AppCompat_ProgressBar:I = 0x7f160784
+
+.field public static final Widget_AppCompat_ProgressBar_Horizontal:I = 0x7f160785
+
+.field public static final Widget_AppCompat_RatingBar:I = 0x7f160786
+
+.field public static final Widget_AppCompat_RatingBar_Indicator:I = 0x7f160787
+
+.field public static final Widget_AppCompat_RatingBar_Small:I = 0x7f160788
+
+.field public static final Widget_AppCompat_SearchView:I = 0x7f160789
+
+.field public static final Widget_AppCompat_SearchView_ActionBar:I = 0x7f16078a
+
+.field public static final Widget_AppCompat_SeekBar:I = 0x7f16078b
+
+.field public static final Widget_AppCompat_SeekBar_Discrete:I = 0x7f16078c
+
+.field public static final Widget_AppCompat_Spinner:I = 0x7f16078d
+
+.field public static final Widget_AppCompat_Spinner_DropDown:I = 0x7f16078e
+
+.field public static final Widget_AppCompat_Spinner_DropDown_ActionBar:I = 0x7f16078f
+
+.field public static final Widget_AppCompat_Spinner_Underlined:I = 0x7f160790
+
+.field public static final Widget_AppCompat_TextView_SpinnerItem:I = 0x7f160792
+
+.field public static final Widget_AppCompat_Toolbar:I = 0x7f160793
+
+.field public static final Widget_AppCompat_Toolbar_Button_Navigation:I = 0x7f160794
+
+.field public static final Widget_Compat_NotificationActionContainer:I = 0x7f160795
+
+.field public static final Widget_Compat_NotificationActionText:I = 0x7f160796
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:ellipsize="end" android:gravity="center" android:id="@id/recipient_name_txt" android:layout_width="150.0dp" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/referral_recipient_name_place_holder" android:maxLines="1" android:lines="1" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_regular" />
+</rSTe01.cXkVN9.f7WII2>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:orientation="vertical" android:background="@color/bg_0051" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.wavB62 android:id="@id/wv_onboarding" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/btn_wrapper" />
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:id="@id/btn_wrapper" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:id="@id/btn_getstarted" android:background="@drawable/bg_0007" android:paddingLeft="@dimen/btn_01_padding_left" android:paddingTop="@dimen/btn_01_padding_top" android:paddingRight="@dimen/btn_01_padding_right" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/padding_regular" android:layout_marginBottom="@dimen/padding_regular" android:text="Get Started" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_medium" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.bA1To6>

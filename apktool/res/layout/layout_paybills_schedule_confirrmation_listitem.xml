@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0041" android:id="@id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Amount" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@null" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0099" android:id="@id/tvValue" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:text="Mobile Number" android:fontFamily="@font/hiraya_sans_semibold" android:layout_marginStart="@null" />
+    <rSTe01.cXkVN9.q69WT0 android:background="#f6f9fd" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="5.0dp" android:layout_marginStart="@null" android:layout_marginEnd="@null" />
+</rSTe01.cXkVN9.usKwO3>

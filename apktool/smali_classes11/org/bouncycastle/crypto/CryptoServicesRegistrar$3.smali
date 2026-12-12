@@ -1,0 +1,62 @@
+.class final Lorg/bouncycastle/crypto/CryptoServicesRegistrar$3;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lorg/bouncycastle/crypto/SecureRandomProvider;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lorg/bouncycastle/crypto/CryptoServicesRegistrar;->setSecureRandom(Ljava/security/SecureRandom;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x8
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic val$secureRandom:Ljava/security/SecureRandom;
+
+
+# direct methods
+.method constructor <init>(Ljava/security/SecureRandom;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    iput-object p1, p0, Lorg/bouncycastle/crypto/CryptoServicesRegistrar$3;->val$secureRandom:Ljava/security/SecureRandom;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public get()Ljava/security/SecureRandom;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    iget-object v0, p0, Lorg/bouncycastle/crypto/CryptoServicesRegistrar$3;->val$secureRandom:Ljava/security/SecureRandom;
+
+    return-object v0
+.end method

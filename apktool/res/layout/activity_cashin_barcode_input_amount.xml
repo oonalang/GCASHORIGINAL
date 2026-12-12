@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/wrapper_cashin_barcode_input_amount" android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.f7WII2 android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent" android:foregroundGravity="center_vertical">
+            <rSTe01.cXkVN9.f7WII2 android:id="@id/wrapper_merchant_icon" android:paddingBottom="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                <rSTe01.cXkVN9.yVD4b0 android:gravity="center" android:id="@id/img_merchant_icon" android:background="@drawable/bg_circle_gray" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_marginTop="20.0dp" android:layout_centerHorizontal="true" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textStyle="bold" android:textColor="@color/font_0020" android:id="@id/txt_merchant_name" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_below="@id/img_merchant_icon" android:layout_centerHorizontal="true" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+            </rSTe01.cXkVN9.f7WII2>
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/wrapper_amount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/wrapper_merchant_icon">
+                <include layout="@layout/inc_type_amount_0001" />
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapper_cash_in_barcode_footer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="30.0dp" android:layout_alignParentBottom="true">
+                <include layout="@layout/inc_cashin_generate_barcode" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="24.0dp" android:paddingTop="24.0dp" android:paddingRight="24.0dp" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="24.0dp" android:paddingVertical="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/GCashFont.Headline.Block" android:textSize="16.0sp" android:textColor="#005ce5" android:gravity="center" android:id="@id/hc_revamp_v3_how_can_i_help_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/help_article_show_more" android:drawablePadding="8.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintLeft_toRightOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_parent_eligibility" android:padding="@dimen/_19sdp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0a2757" android:id="@id/tv_header_eligibility" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Who can buy this product?" app:layout_constraintTop_toTopOf="parent" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:id="@id/tv_sub_header_eligibility" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:text="@string/gcredit_coverage_availment_conditions" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" app:layout_constraintTop_toBottomOf="@id/tv_header_eligibility" />
+    <rSTe01.cXkVN9.ei68c7 android:id="@id/tl_bullets_eligibility" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_5sdp" android:layout_marginStart="@dimen/_8sdp" app:layout_constraintTop_toBottomOf="@id/tv_sub_header_eligibility">
+        <rSTe01.cXkVN9.cv9HF5>
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_coverage_age_range_with_account_active" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+        <rSTe01.cXkVN9.cv9HF5>
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_coverage_citizen_residing" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+        <rSTe01.cXkVN9.cv9HF5>
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_coverage_healthy" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+        <rSTe01.cXkVN9.cv9HF5>
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_coverage_medical_history_no_diseases" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+        <rSTe01.cXkVN9.cv9HF5>
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_coverage_medical_history_no_hospitalization" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+        <rSTe01.cXkVN9.cv9HF5>
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_coverage_medical_history_no_illness_treatment" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+        <rSTe01.cXkVN9.cv9HF5>
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_column="1" android:text="•" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_10346F" android:layout_width="wrap_content" android:layout_column="2" android:text="@string/gcredit_coverage_compliance_aml_ctf_sanctions" android:layout_weight="1.0" android:lineSpacingExtra="3.0sp" android:alpha="0.8" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/_10sdp" />
+        </rSTe01.cXkVN9.cv9HF5>
+    </rSTe01.cXkVN9.ei68c7>
+</androidx.constraintlayout.widget.ConstraintLayout>

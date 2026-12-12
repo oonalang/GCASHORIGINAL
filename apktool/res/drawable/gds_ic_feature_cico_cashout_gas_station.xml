@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_gas_station__0" android:pathData="M41.865,6a1.135,1.135 0,0 1,0 2.27h-1.332c-0.636,0 -1.152,0.516 -1.152,1.152v1.497h2.083c0.848,0 1.536,0.688 1.536,1.536v5.63c0,0.849 -0.688,1.537 -1.536,1.537h-2.083v11.306A3.072,3.072 0,0 1,36.309 34h-0.332a3.072,3.072 0,0 1,-3.072 -3.072v-13.56c0,-0.636 -0.516,-1.152 -1.152,-1.152H31v-2.27h1.118a3.072,3.072 0,0 1,3.072 3.072v13.76a0.952,0.952 0,0 0,1.905 0V9.071A3.072,3.072 0,0 1,40.167 6h1.698z" android:fillType="evenOdd" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_gas_station__1" android:pathData="M19.06,24.38a0.384,0.384 0,0 1,0.664 0l2.442,4.211c1.24,2.138 -0.302,4.817 -2.774,4.817s-4.015,-2.679 -2.774,-4.817l2.442,-4.21z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_gas_station__2" android:pathData="M33.232,38H5.768a0.768,0.768 0,0 0,-0.768 0.768v2.464c0,0.424 0.344,0.768 0.768,0.768h27.464a0.768,0.768 0,0 0,0.768 -0.768v-2.464a0.768,0.768 0,0 0,-0.768 -0.768z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_gas_station__3" android:pathData="M28.696,6H10.304A2.304,2.304 0,0 0,8 8.304v32.928c0,0.424 0.344,0.768 0.768,0.768h21.464a0.768,0.768 0,0 0,0.768 -0.768V8.304A2.304,2.304 0,0 0,28.696 6z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_gas_station__4" android:pathData="M31,38v4H8v-4h23z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_gas_station__5" android:pathData="M15.773,10L23.227,10A1.273,1.273 0,0 1,24.5 11.273L24.5,18.727A1.273,1.273 0,0 1,23.227 20L15.773,20A1.273,1.273 0,0 1,14.5 18.727L14.5,11.273A1.273,1.273 0,0 1,15.773 10z" />
+</vector>

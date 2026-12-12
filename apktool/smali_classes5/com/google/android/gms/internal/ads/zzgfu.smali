@@ -1,0 +1,45 @@
+.class final Lcom/google/android/gms/internal/ads/zzgfu;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field final zza:I
+
+.field final zzb:J
+
+.field final zzc:Ljava/lang/Throwable;
+
+.field final zzd:Ljava/lang/String;
+
+.field final zze:J
+
+
+# direct methods
+.method constructor <init>(IJLjava/lang/Throwable;Ljava/lang/String;J)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lcom/google/android/gms/internal/ads/zzgfu;->zza:I
+
+    iput-wide p2, p0, Lcom/google/android/gms/internal/ads/zzgfu;->zzb:J
+
+    iput-object p4, p0, Lcom/google/android/gms/internal/ads/zzgfu;->zzc:Ljava/lang/Throwable;
+
+    iput-object p5, p0, Lcom/google/android/gms/internal/ads/zzgfu;->zzd:Ljava/lang/String;
+
+    iput-wide p6, p0, Lcom/google/android/gms/internal/ads/zzgfu;->zze:J
+
+    return-void
+.end method

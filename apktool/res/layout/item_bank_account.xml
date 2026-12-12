@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:gravity="center" android:layout_width="match_parent" android:layout_height="?android:listPreferredItemHeightSmall"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:id="@id/tvAccountType" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="3.0" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="@dimen/padding_regular" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:ellipsize="end" android:id="@id/tvAccountNumber" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:maxLength="16" android:layout_weight="3.0" android:textAllCaps="false" android:fontFamily="@font/hiraya_sans_regular" />
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/tvAccountSelect" android:layout_width="0.0dp" android:layout_height="15.0dp" android:layout_weight="1.0" android:layout_marginEnd="@dimen/padding_regular" app:tint="@color/colorPrimary" />
+</rSTe01.cXkVN9.usKwO3>

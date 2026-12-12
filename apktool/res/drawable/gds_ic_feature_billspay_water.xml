@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_water__0" android:pathData="M12.179,24.062L21.324,7.05c0.932,-1.735 3.42,-1.735 4.352,0l9.145,17.013C39.423,32.625 33.221,43 23.5,43S7.577,32.625 12.179,24.062z" />
+    <path android:fillColor="#bff7ff" android:pathData="M22.858,37.29a1.163,1.163 0,0 1,0.046 2.326,8.685 8.685,0 0,1 -2.002,-0.194c-3.04,-0.655 -5.724,-2.946 -6.444,-6.413a8.23,8.23 0,0 1,-0.1 -2.822,1.163 1.163,0 0,1 2.305,0.322 5.903,5.903 0,0 0,0.072 2.026c0.514,2.472 2.418,4.13 4.657,4.613 0.48,0.104 0.972,0.152 1.466,0.142z" />
+</vector>

@@ -1,0 +1,35 @@
+.class public abstract Lorg/bouncycastle/pqc/crypto/lms/LMSKeyParameters;
+.super Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;
+
+# interfaces
+.implements Lorg/bouncycastle/util/Encodable;
+
+
+# direct methods
+.method protected constructor <init>(Z)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0, p1}, Lorg/bouncycastle/crypto/params/AsymmetricKeyParameter;-><init>(Z)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract getEncoded()[B
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+.end method

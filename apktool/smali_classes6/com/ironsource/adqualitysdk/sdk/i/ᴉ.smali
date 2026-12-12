@@ -1,0 +1,92 @@
+.class public final Lcom/ironsource/adqualitysdk/sdk/i/ᴉ;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/ironsource/adqualitysdk/sdk/i/ﺘ;
+
+
+# instance fields
+.field public final synthetic ﾒ:Lcom/ironsource/adqualitysdk/sdk/i/ᘦ;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ironsource/adqualitysdk/sdk/i/ᘦ;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput-object p1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴉ;->ﾒ:Lcom/ironsource/adqualitysdk/sdk/i/ᘦ;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ﾒ()V
+    .locals 2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/ironsource/adqualitysdk/sdk/i/ᴉ;->ﾒ:Lcom/ironsource/adqualitysdk/sdk/i/ᘦ;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    const/4 v1, 0x1
+
+    .line 5
+    :try_start_0
+    iput-boolean v1, v0, Lcom/ironsource/adqualitysdk/sdk/i/ᘦ;->ﾇ:Z
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, v1}, Lcom/ironsource/adqualitysdk/sdk/i/ᘦ;->ﾒ(Z)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 8
+    .line 9
+    .line 10
+    monitor-exit v0
+
+    .line 11
+    return-void
+
+    .line 12
+    :catchall_0
+    move-exception v1
+
+    .line 13
+    monitor-exit v0
+
+    .line 14
+    throw v1
+.end method

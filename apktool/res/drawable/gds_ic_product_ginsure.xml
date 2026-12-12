@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_product_ginsure__0" android:pathData="M24.021,10.025H11.874a1.866,1.866 0,0 0,-1.866 1.867v18.284c0,0.785 0.208,1.556 0.603,2.235 3.604,6.2 9.499,8.59 12.083,9.373 0.84,0.255 1.737,0.252 2.577,-0.002 2.59,-0.783 8.468,-3.17 12.071,-9.37a4.45,4.45 0,0 0,0.603 -2.236V11.891a1.867,1.867 0,0 0,-1.867 -1.867H24.021Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+    <path android:fillColor="@drawable/$gds_ic_product_ginsure__1" android:pathData="M24,27.966c-4,-0.001 -8,2.588 -8,7.772v2.664a22.325,22.325 0,0 0,6.692 3.375,4.41 4.41,0 0,0 1.247,0.189h0.08a4.467,4.467 0,0 0,1.25 -0.191A22.229,22.229 0,0 0,32 38.369v-2.631c0,-5.179 -4,-7.77 -8,-7.772Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_ginsure__2" android:pathData="M24,25.935a4.985,4.985 0,1 0,0 -9.97,4.985 4.985,0 0,0 0,9.97Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_ginsure__3" android:pathData="M40.067,10.01h-2.104V7.904a1.941,1.941 0,1 0,-3.883 0v2.104h-2.103a1.941,1.941 0,1 0,0 3.883h2.104v2.104a1.941,1.941 0,1 0,3.882 0v-2.104h2.104a1.941,1.941 0,1 0,0 -3.883Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+    <path android:fillColor="@drawable/$gds_ic_product_ginsure__4" android:pathData="M36.077,10.024h-4.331a1.94,1.94 0,0 0,0.23 3.869h2.105v2.104a1.941,1.941 0,0 0,3.863 0.272v-4.377a1.867,1.867 0,0 0,-1.867 -1.867Z" android:strokeAlpha="0.75" android:fillAlpha="0.75" />
+</vector>

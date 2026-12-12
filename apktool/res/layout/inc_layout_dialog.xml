@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:id="@id/tv_header" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="We're sorry for the inconvenience." android:fontFamily="@font/hiraya_sans_medium" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0041" android:id="@id/tv_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="It seems that we could not process your request at the moment. \n\nPlease try again or go to Help > Help Center for further assistance." android:fontFamily="@font/hiraya_sans_regular" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.usKwO3 android:layout_gravity="end" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0041" android:id="@id/btn_cancel" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CANCEL" android:onClick="onClick" android:fontFamily="@font/hiraya_sans_medium" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0039" android:id="@id/btn_ok" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TRY AGAIN" android:onClick="onClick" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="10.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.usKwO3>

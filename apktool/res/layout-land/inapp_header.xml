@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/header_frame_layout" android:layout_width="match_parent" android:layout_height="170.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/header_relative_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/header_linear_layout_1" android:focusable="true" android:layout_width="match_parent" android:layout_height="118.0dp">
+            <rSTe01.cXkVN9.bA1To6 android:id="@id/header_media_container" android:layout_width="78.0dp" android:layout_height="78.0dp" android:layout_marginTop="20.0dp" android:layout_marginStart="20.0dp">
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/header_icon" android:focusable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:contentDescription="@string/ct_inapp_img" />
+                <com.clevertap.android.sdk.gif.GifImageView android:id="@id/gifImage" android:focusable="true" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:contentDescription="@string/ct_inapp_gif" />
+            </rSTe01.cXkVN9.bA1To6>
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/header_linear_layout_2" android:layout_width="match_parent" android:layout_height="118.0dp">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0sp" android:textStyle="bold" android:id="@id/header_title" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginStart="20.0dp" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0sp" android:id="@id/header_message" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="3" android:layout_marginStart="20.0dp" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/header_linear_layout_3" android:layout_width="match_parent" android:layout_height="52.0dp" android:weightSum="2.0" android:layout_below="@id/header_linear_layout_1">
+            <rSTe01.cXkVN9.slM7U0 android:textSize="14.0sp" android:id="@id/header_button_1" android:padding="2.0dp" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <rSTe01.cXkVN9.slM7U0 android:textSize="14.0sp" android:id="@id/header_button_2" android:padding="2.0dp" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.bA1To6>

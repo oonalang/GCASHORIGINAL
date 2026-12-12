@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/apx_onboarding_icon" android:layout_width="64.0dp" android:layout_height="64.0dp" />
+    <include android:layout_gravity="center" android:id="@id/apx_msg_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/apx_helper_layout" />
+</rSTe01.cXkVN9.usKwO3>

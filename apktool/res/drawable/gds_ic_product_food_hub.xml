@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="40.0dp" android:width="40.0dp" android:viewportWidth="40.0" android:viewportHeight="40.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_product_food_hub__0" android:pathData="m27.304,8.009 l-2.615,-2.71a1,1 0,0 0,-1.427 0l-2.614,2.708a0.91,0.91 0,0 1,-1.297 0L16.737,5.3a1,1 0,0 0,-1.428 0l-2.614,2.709a0.909,0.909 0,0 1,-1.296 0L8.63,5.152C8.405,4.918 8,5.07 8,5.39v26.813C8,33.748 9.299,35 10.902,35h18.197C30.7,35 32,33.748 32,32.204V5.391c0,-0.32 -0.405,-0.473 -0.63,-0.24L28.6,8.01a0.909,0.909 0,0 1,-1.296 -0.001h-0.001Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_food_hub__1" android:pathData="M26.215,21h-12.43C12.8,21 12,21.672 12,22.5s0.8,1.5 1.786,1.5h12.429C27.2,24 28,23.328 28,22.5s-0.8,-1.5 -1.785,-1.5Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_food_hub__2" android:pathData="M14.169,20.241c-0.609,0 -1.067,-0.496 -0.966,-1.04C13.75,16.25 16.584,14 20,14s6.25,2.25 6.797,5.202c0.1,0.543 -0.358,1.039 -0.966,1.039H14.17Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_food_hub__3" android:pathData="M26.499,24.964c0.276,0 0.501,0.2 0.501,0.445v1.13c0,0.806 -0.738,1.461 -1.646,1.461H14.646C13.737,28 13,27.345 13,26.538v-1.13c0,-0.245 0.225,-0.444 0.501,-0.444H26.5Z" />
+</vector>

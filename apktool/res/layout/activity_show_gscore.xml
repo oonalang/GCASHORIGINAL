@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@drawable/gscore_gradient_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <gcash.common_presentation.custom.CustomToolbar android:id="@id/custom_toolbar" android:tag="@string/lbl_gscore" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <rSTe01.cXkVN9.bA1To6 android:id="@id/fragment_frame" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</rSTe01.cXkVN9.usKwO3>

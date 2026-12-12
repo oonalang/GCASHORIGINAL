@@ -1,0 +1,77 @@
+.class public final Lcom/alibaba/ariver/jsapi/R$drawable;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/alibaba/ariver/jsapi/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "drawable"
+.end annotation
+
+
+# static fields
+.field public static final ariver_tabbar_badge:I
+
+.field public static final ariver_tabbar_default_img:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    sget v0, Lcom/alibaba/griver/ariverbuild/R$drawable;->ariver_tabbar_badge:I
+
+    .line 2
+    .line 3
+    sput v0, Lcom/alibaba/ariver/jsapi/R$drawable;->ariver_tabbar_badge:I
+
+    .line 4
+    .line 5
+    sget v0, Lcom/alibaba/griver/ariverbuild/R$drawable;->ariver_tabbar_default_img:I
+
+    .line 6
+    .line 7
+    sput v0, Lcom/alibaba/ariver/jsapi/R$drawable;->ariver_tabbar_default_img:I
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method

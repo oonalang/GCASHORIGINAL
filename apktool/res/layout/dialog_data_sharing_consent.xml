@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/layout" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:id="@id/webview_wrapper" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/btn_wrapper">
+            <rSTe01.cXkVN9.wavB62 android:id="@id/webView_tac" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <rSTe01.cXkVN9.aV9mm2 android:id="@id/progressBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" style="?android:progressBarStyle" />
+        </rSTe01.cXkVN9.f7WII2>
+        <rSTe01.cXkVN9.f7WII2 android:id="@id/btn_wrapper" android:layout_width="match_parent" android:layout_height="?android:actionBarSize" android:layout_alignParentBottom="true">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0023" android:gravity="center" android:id="@id/btn_back" android:background="@android:color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="BACK" android:fontFamily="@font/hiraya_sans_medium" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0023" android:gravity="center" android:id="@id/btn_accept" android:background="@android:color/white" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:text="ACCEPT AND CONTINUE" android:fontFamily="@font/hiraya_sans_medium" />
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.bA1To6>

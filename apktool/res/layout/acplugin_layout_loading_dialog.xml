@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@drawable/acplugin_popup_bg" android:layout_width="140.0dp" android:layout_height="140.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <com.iap.ac.android.acs.plugin.ui.view.ACPluginLoadingView android:id="@id/loading_view" android:layout_width="wrap_content" android:layout_height="22.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0dp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/desc_text" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

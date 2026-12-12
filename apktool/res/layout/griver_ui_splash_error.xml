@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_error_icon" android:layout_width="64.0dp" android:layout_height="64.0dp" android:layout_marginTop="@dimen/griver_loading_error_splash_margin_top" android:src="@drawable/griver_ui_splash_error_caution" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0sp" android:textColor="@color/griver_black" android:gravity="center" android:id="@id/tv_error_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" android:text="@string/griver_prepare_app_failed" android:layout_marginStart="60.0dp" android:layout_marginEnd="60.0dp" />
+    <rSTe01.cXkVN9.slM7U0 android:textSize="17.0sp" android:textColor="@color/griver_white" android:id="@id/btn_reload" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="38.0dp" android:text="@string/griver_ui_loading_reload" android:textAllCaps="false" android:paddingStart="54.0dp" android:paddingEnd="54.0dp" android:backgroundTint="#0a5cff" />
+    <rSTe01.cXkVN9.q69WT0 android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="@color/griver_web_loading_bottom_tip_text" android:id="@id/tv_error" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" android:layout_marginBottom="64.0dp" android:maxLines="1" />
+</rSTe01.cXkVN9.usKwO3>

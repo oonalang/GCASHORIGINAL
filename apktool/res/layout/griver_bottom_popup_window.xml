@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.bA1To6 android:id="@id/layout_pop_up_content" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    <rSTe01.cXkVN9.wLlXh5 android:id="@id/tv_empty_text" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/layout_pop_up_content" android:importantForAccessibility="no" />
+</rSTe01.cXkVN9.f7WII2>

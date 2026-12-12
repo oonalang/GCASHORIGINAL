@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_buyload_broadband__0" android:pathData="M13.43,10.894c5.838,-6.525 15.302,-6.525 21.14,0 0.574,0.642 0.574,1.683 0,2.325 -0.575,0.641 -1.506,0.641 -2.08,0 -4.689,-5.242 -12.291,-5.242 -16.98,0 -0.574,0.642 -1.505,0.642 -2.08,0 -0.573,-0.642 -0.573,-1.683 0,-2.325z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_buyload_broadband__1" android:pathData="M17.825,15.391c3.41,-3.72 8.938,-3.72 12.347,0 0.569,0.62 0.569,1.626 0,2.246 -0.568,0.62 -1.49,0.62 -2.058,0 -2.273,-2.48 -5.958,-2.48 -8.231,0 -0.569,0.62 -1.49,0.62 -2.058,0a1.692,1.692 0,0 1,0 -2.246z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_buyload_broadband__2" android:pathData="M39,28H9a3,3 0,0 0,-3 3v8a3,3 0,0 0,3 3h30a3,3 0,0 0,3 -3v-8a3,3 0,0 0,-3 -3z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_buyload_broadband__3" android:pathData="M20.5,35m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+    <path android:fillColor="@drawable/$gds_ic_feature_buyload_broadband__4" android:pathData="M24,21.703m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+    <path android:fillColor="@drawable/$gds_ic_feature_buyload_broadband__5" android:pathData="M28,35m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+    <path android:fillColor="@drawable/$gds_ic_feature_buyload_broadband__6" android:pathData="M35.5,35m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+</vector>

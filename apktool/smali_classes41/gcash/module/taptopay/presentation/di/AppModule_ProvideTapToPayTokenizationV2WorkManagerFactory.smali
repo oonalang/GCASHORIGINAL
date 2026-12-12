@@ -1,0 +1,203 @@
+.class public final Lgcash/module/taptopay/presentation/di/AppModule_ProvideTapToPayTokenizationV2WorkManagerFactory;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ldagger/internal/Factory;
+
+
+# annotations
+.annotation build Ldagger/internal/DaggerGenerated;
+.end annotation
+
+.annotation build Ldagger/internal/QualifierMetadata;
+.end annotation
+
+.annotation build Ldagger/internal/ScopeMetadata;
+    value = "javax.inject.Singleton"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ldagger/internal/Factory<",
+        "Lgcash/module/taptopay/worker/TapToPayTokenizationV2WorkManager;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field private final a:Ldagger/internal/Provider;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ldagger/internal/Provider<",
+            "Landroidx/work/WorkManager;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method private constructor <init>(Ldagger/internal/Provider;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ldagger/internal/Provider<",
+            "Landroidx/work/WorkManager;",
+            ">;)V"
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lgcash/module/taptopay/presentation/di/AppModule_ProvideTapToPayTokenizationV2WorkManagerFactory;->a:Ldagger/internal/Provider;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static create(Ldagger/internal/Provider;)Lgcash/module/taptopay/presentation/di/AppModule_ProvideTapToPayTokenizationV2WorkManagerFactory;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ldagger/internal/Provider<",
+            "Landroidx/work/WorkManager;",
+            ">;)",
+            "Lgcash/module/taptopay/presentation/di/AppModule_ProvideTapToPayTokenizationV2WorkManagerFactory;"
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    new-instance v0, Lgcash/module/taptopay/presentation/di/AppModule_ProvideTapToPayTokenizationV2WorkManagerFactory;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Lgcash/module/taptopay/presentation/di/AppModule_ProvideTapToPayTokenizationV2WorkManagerFactory;-><init>(Ldagger/internal/Provider;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public static provideTapToPayTokenizationV2WorkManager(Landroidx/work/WorkManager;)Lgcash/module/taptopay/worker/TapToPayTokenizationV2WorkManager;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    sget-object v0, Lgcash/module/taptopay/presentation/di/AppModule;->INSTANCE:Lgcash/module/taptopay/presentation/di/AppModule;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p0}, Lgcash/module/taptopay/presentation/di/AppModule;->provideTapToPayTokenizationV2WorkManager(Landroidx/work/WorkManager;)Lgcash/module/taptopay/worker/TapToPayTokenizationV2WorkManager;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-static {p0}, Ldagger/internal/Preconditions;->checkNotNullFromProvides(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
+
+    .line 11
+    check-cast p0, Lgcash/module/taptopay/worker/TapToPayTokenizationV2WorkManager;
+
+    .line 12
+    .line 13
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public get()Lgcash/module/taptopay/worker/TapToPayTokenizationV2WorkManager;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :goto_0
+    iget-object v0, p0, Lgcash/module/taptopay/presentation/di/AppModule_ProvideTapToPayTokenizationV2WorkManagerFactory;->a:Ldagger/internal/Provider;
+
+    invoke-interface {v0}, Ljavax/inject/Provider;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroidx/work/WorkManager;
+
+    invoke-static {v0}, Lgcash/module/taptopay/presentation/di/AppModule_ProvideTapToPayTokenizationV2WorkManagerFactory;->provideTapToPayTokenizationV2WorkManager(Landroidx/work/WorkManager;)Lgcash/module/taptopay/worker/TapToPayTokenizationV2WorkManager;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic get()Ljava/lang/Object;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-virtual {p0}, Lgcash/module/taptopay/presentation/di/AppModule_ProvideTapToPayTokenizationV2WorkManagerFactory;->get()Lgcash/module/taptopay/worker/TapToPayTokenizationV2WorkManager;
+
+    move-result-object v0
+
+    return-object v0
+.end method

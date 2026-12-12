@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/ll_willing_verification" android:visibility="invisible" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="22.0dp" android:layout_marginTop="18.0dp" android:layout_marginRight="22.0dp">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="15.0dp" android:textColor="@color/zoloz_text_secondary_color" android:gravity="center|top" android:id="@id/tv_willing_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:lines="2" android:minLines="1" android:layout_centerHorizontal="true" android:lineSpacingExtra="4.5999756dp" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_speech" android:background="@drawable/bg_zvideoverify_speech" android:padding="18.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:layout_marginBottom="18.0dp" android:layout_below="@id/tv_willing_hint">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="13.0dp" android:textColor="@color/zoloz_text_disabled_color" android:gravity="left|top" android:id="@id/tv_willing_speech" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="2.0dp" />
+            <rSTe01.cXkVN9.q69WT0 android:background="#10001040" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="18.0dp" android:layout_marginBottom="18.0dp" />
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.yVD4b0 android:enabled="false" android:id="@id/iv_speaker" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_zvideoverify_speaker" android:layout_marginEnd="4.0dp" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="18.0dp" android:textColor="#4500041a" android:layout_gravity="center" android:id="@id/tv_waiting_answer" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.bA1To6>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:id="@id/rl_setting" android:background="@color/griver_page_background_color" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.alibaba.griver.ui.ant.AUTitleBar android:id="@id/griver_tool_bar" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/layout_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/griver_tool_bar">
+        <rSTe01.cXkVN9.usKwO3 android:layout_width="match_parent" android:layout_height="50.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="13.0sp" android:textColor="@color/griver_default_text_color" android:layout_gravity="center_vertical" android:id="@id/tv_griver_open_settings" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/griver_open_setting_intro" android:layout_marginStart="20.0dp" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.f7WII2 android:id="@id/layout_user" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="60.0dp">
+            <rSTe01.cXkVN9.f7WII2 android:id="@id/rl_user_info" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="48.0dp">
+                <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/griver_text_color" android:id="@id/tv_user_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/griver_userinfo" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" />
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_user_info" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@null" android:layout_centerVertical="true" android:layout_marginEnd="20.0dp" android:layout_alignParentEnd="true" />
+            </rSTe01.cXkVN9.f7WII2>
+            <rSTe01.cXkVN9.q69WT0 android:id="@id/view_divider" android:background="@color/griver_page_background_color" android:layout_width="match_parent" android:layout_height="12.0dp" android:layout_alignParentBottom="true" />
+        </rSTe01.cXkVN9.f7WII2>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_griver_open_setting" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/layout_empty" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="150.0dp">
+        <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/griver_default_text_color" android:id="@id/tv_empty_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/griver_no_permission_used" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.f7WII2>

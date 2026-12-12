@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="due_in_days">
+        <item quantity="one">Due in %d day</item>
+        <item quantity="other">Due in %d days</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Fast forward %d second</item>
+        <item quantity="other">Fast forward %d seconds</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Rewind %d second</item>
+        <item quantity="other">Rewind %d seconds</item>
+    </plurals>
+    <plurals name="format_loan_tenor_months">
+        <item quantity="one">%d month</item>
+        <item quantity="other">%d months</item>
+    </plurals>
+    <plurals name="gloan_delinquency_dialog_title">
+        <item quantity="one">Your %1$s payment is overdue by %2$d day.</item>
+        <item quantity="other">Your %1$s payment is overdue by %2$d days.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="requiredDigits">
+        <item quantity="one">The passcode requires at least %1$d digit</item>
+        <item quantity="other">The passcode requires at least %1$d digits</item>
+    </plurals>
+    <plurals name="requiredLowerCaseChars">
+        <item quantity="one">The passcode requires at least %1$d lower-case character</item>
+        <item quantity="other">The passcode requires at least %1$d lower-case characters</item>
+    </plurals>
+    <plurals name="requiredSymbols">
+        <item quantity="one">The passcode requires at least %1$d symbol (!, @, -)</item>
+        <item quantity="other">The passcode requires at least %1$d symbols (!, @, -)</item>
+    </plurals>
+    <plurals name="requiredUpperCaseChars">
+        <item quantity="one">The passcode requires at least %1$d upper-case character</item>
+        <item quantity="other">The passcode requires at least %1$d upper-case characters</item>
+    </plurals>
+</resources>

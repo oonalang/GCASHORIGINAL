@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/wrapper_send_money_denomination" android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:id="@id/btn_confirm_wrapper" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:id="@id/btn_confirm" android:background="@drawable/bg_0004" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="@dimen/padding_regular" android:text="CONFIRM" android:onClick="onClick" android:fontFamily="@font/hiraya_sans_medium" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/btn_confirm_wrapper" android:layout_below="@id/toolbar">
+            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:id="@id/img_a" android:layout_width="wrap_content" android:layout_height="80.0dp" android:layout_marginTop="15.0dp" android:layout_marginBottom="10.0dp" android:scaleType="centerInside" />
+            <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+            <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:padding="@dimen/padding_regular" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Email To " android:fontFamily="@font/hiraya_sans_regular" />
+                <rSTe01.ezPNI4.vmhwz6 android:enabled="false" android:textSize="@null" android:textColor="@color/font_0024" android:gravity="right|center" android:id="@id/txt_email" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Enter your email address" android:maxLines="1" android:inputType="textEmailAddress" android:imeOptions="actionDone" android:fontFamily="@font/hiraya_sans_regular" />
+            </rSTe01.cXkVN9.usKwO3>
+            <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+            <rSTe01.cXkVN9.f7WII2 android:id="@id/wrapper_days" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:id="@id/lbl_days" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/padding_regular" android:text="No. of Days" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:layout_gravity="right" android:id="@id/lbl_duration" android:background="@drawable/bg_circle_blue" android:paddingLeft="12.0dp" android:paddingTop="5.0dp" android:paddingRight="12.0dp" android:paddingBottom="5.0dp" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/padding_regular" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:onClick="onClick" android:fontFamily="@font/hiraya_sans_regular" />
+            </rSTe01.cXkVN9.f7WII2>
+            <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+            <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:padding="@dimen/padding_regular" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="From " android:fontFamily="@font/hiraya_sans_regular" />
+                <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="match_parent">
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:gravity="right" android:id="@id/img_from_calendar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Select Start Date" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0024" android:gravity="right|center" android:id="@id/txt_date_from" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+                </rSTe01.cXkVN9.f7WII2>
+            </rSTe01.cXkVN9.usKwO3>
+            <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+            <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:padding="@dimen/padding_regular" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="To " android:fontFamily="@font/hiraya_sans_regular" />
+                <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="match_parent">
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:gravity="right" android:id="@id/img_to_calendar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Select End Date" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0024" android:gravity="right|center" android:id="@id/txt_date_to" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+                </rSTe01.cXkVN9.f7WII2>
+            </rSTe01.cXkVN9.usKwO3>
+            <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.bA1To6>

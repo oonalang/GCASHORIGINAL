@@ -1,0 +1,157 @@
+.class final synthetic Lgcash/module/bank_transfer/presentation/saved_bank_list/AccountListActivity$1;
+.super Lkotlin/jvm/internal/FunctionReferenceImpl;
+.source "SourceFile"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lgcash/module/bank_transfer/presentation/saved_bank_list/AccountListActivity;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1018
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/FunctionReferenceImpl;",
+        "Lkotlin/jvm/functions/Function1<",
+        "Landroid/view/LayoutInflater;",
+        "Lgcash/module/bank_transfer/databinding/ActivityInstapayAccountListBinding;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    k = 0x3
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lgcash/module/bank_transfer/presentation/saved_bank_list/AccountListActivity$1;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    new-instance v0, Lgcash/module/bank_transfer/presentation/saved_bank_list/AccountListActivity$1;
+
+    invoke-direct {v0}, Lgcash/module/bank_transfer/presentation/saved_bank_list/AccountListActivity$1;-><init>()V
+
+    sput-object v0, Lgcash/module/bank_transfer/presentation/saved_bank_list/AccountListActivity$1;->INSTANCE:Lgcash/module/bank_transfer/presentation/saved_bank_list/AccountListActivity$1;
+
+    return-void
+.end method
+
+.method constructor <init>()V
+    .locals 6
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    const-string v4, "G4qs"
+
+    invoke-static/range {v4 .. v4}, LrSTe01/ksaHD7/y4Jc67;->jHlBg4(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    const/4 v5, 0x0
+
+    const/4 v1, 0x1
+
+    const-class v2, Lgcash/module/bank_transfer/databinding/ActivityInstapayAccountListBinding;
+
+    const-string v3, "G4qG"
+
+    invoke-static/range {v3 .. v3}, LrSTe01/ksaHD7/y4Jc67;->jHlBg4(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    move-object v0, p0
+
+    invoke-direct/range {v0 .. v5}, Lkotlin/jvm/internal/FunctionReferenceImpl;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Landroid/view/LayoutInflater;)Lgcash/module/bank_transfer/databinding/ActivityInstapayAccountListBinding;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    const-string v0, "G4qQ"
+
+    invoke-static/range {v0 .. v0}, LrSTe01/ksaHD7/y4Jc67;->jHlBg4(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 1
+    invoke-static {p1}, Lgcash/module/bank_transfer/databinding/ActivityInstapayAccountListBinding;->inflate(Landroid/view/LayoutInflater;)Lgcash/module/bank_transfer/databinding/ActivityInstapayAccountListBinding;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :goto_0
+    check-cast p1, Landroid/view/LayoutInflater;
+
+    invoke-virtual {p0, p1}, Lgcash/module/bank_transfer/presentation/saved_bank_list/AccountListActivity$1;->invoke(Landroid/view/LayoutInflater;)Lgcash/module/bank_transfer/databinding/ActivityInstapayAccountListBinding;
+
+    move-result-object p1
+
+    return-object p1
+.end method

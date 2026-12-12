@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <rSTe01.cXkVN9.f7WII2 android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/lbl_gcash" android:layout_width="wrap_content" android:layout_height="27.0dp" android:layout_marginTop="80.0dp" android:src="@drawable/gcash_logo" android:layout_below="@id/img_a" android:layout_centerHorizontal="true" app:tint="@color/font_0022" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:id="@id/lbl_create_pin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="Create your 4-digit MPIN" android:layout_below="@id/lbl_gcash" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_regular" />
+        <com.dotx.dpasswordtext.DPasswordText android:textSize="@null" android:layout_gravity="center_horizontal" android:id="@id/txt_pin" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/lbl_create_pin" android:inputType="number" android:fontFamily="@font/hiraya_sans_regular" app:text_hint="dash" app:text_hint_color="@color/bg_0001" app:text_mask="circle" app:text_mask_color="@color/bg_0001" app:text_max_length="4" style="@style/Theme.AppCompat.Light.DarkActionBar" />
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.bA1To6>

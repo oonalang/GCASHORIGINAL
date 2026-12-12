@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_product_nearby_deals__0" android:pathData="M6,37a18,5 0,1 0,36 0a18,5 0,1 0,-36 0z" />
+    <path android:fillColor="@drawable/$gds_ic_product_nearby_deals__1" android:pathData="M24,6c10.366,0 16.548,11.471 10.798,20.035l-7.546,11.237c-1.547,2.304 -4.957,2.304 -6.504,0l-7.546,-11.237C7.452,17.47 13.634,6 24,6Z" />
+    <path android:fillColor="#0018d0" android:pathData="M23.999,32c2.315,0 4.528,0.123 6.56,0.344l-3.308,4.928c-1.547,2.304 -4.957,2.304 -6.504,0l-3.31,-4.928A61.05,61.05 0,0 1,24 32Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_nearby_deals__2" android:pathData="M31.5,17.741c-0.027,-0.584 -0.478,-1.078 -1.088,-1.078h-0.775C29.13,14.561 27.167,13 24.827,13h-4.246c-0.406,0 -0.765,0.197 -0.977,0.498 -0.171,0.204 -0.275,0.466 -0.275,0.75v2.415h-0.741c-0.569,0 -1.113,0.495 -1.087,1.078 0.026,0.584 0.477,1.078 1.087,1.078h0.741v6.876c0,0.73 0.606,1.349 1.339,1.303 0.653,-0.042 1.17,-0.563 1.17,-1.2v-3.33h2.989c2.34,0 4.294,-1.56 4.806,-3.648h0.78c0.568,0 1.112,-0.496 1.086,-1.079ZM24.827,15.265c1.022,0 1.904,0.57 2.32,1.399h-5.31v-1.399h2.99ZM24.827,20.205h-2.989v-1.386h5.302a2.585,2.585 0,0 1,-2.313 1.385Z" />
+</vector>

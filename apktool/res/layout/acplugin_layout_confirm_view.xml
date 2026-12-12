@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:padding="30.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="24.0dp" android:textColor="#333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tips" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0dp" android:textColor="#333" android:id="@id/tv_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:layout_marginBottom="25.0dp" android:lineSpacingMultiplier="1.4" />
+    <rSTe01.cXkVN9.f7WII2 android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="18.0dp" android:textColor="#3d8fe2" android:id="@id/btn_confirm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="18.0dp" android:textColor="#999" android:id="@id/btn_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="35.0dp" android:layout_toLeftOf="@id/btn_confirm" />
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.usKwO3>

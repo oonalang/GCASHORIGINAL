@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@drawable/popup_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:paddingLeft="25.0dp" android:paddingTop="25.0dp" android:paddingRight="25.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="20.0sp" android:textColor="@color/font_0022" android:id="@id/tvHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:maxLines="2" android:fontFamily="@font/hiraya_sans_medium" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0sp" android:gravity="start" android:id="@id/tvSubHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:fontFamily="@font/hiraya_sans_regular" />
+        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:id="@id/ivImgUrl" android:layout_width="200.0dp" android:layout_height="230.0dp" android:scaleType="fitCenter" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:layout_gravity="center" android:id="@id/btnGotIt" android:background="@drawable/bg_0004" android:paddingLeft="@dimen/btn_01_padding_left" android:paddingTop="@dimen/btn_01_padding_top" android:paddingRight="@dimen/btn_01_padding_right" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="@dimen/padding_regular" android:text="GOT IT!" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_medium" />
+</rSTe01.cXkVN9.usKwO3>

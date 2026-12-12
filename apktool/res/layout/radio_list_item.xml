@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_main" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:layout_marginBottom="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/ll_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="2.0" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0a2757" android:id="@id/tv_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="0.5" android:lineSpacingExtra="4.0dp" android:alpha="0.9" android:layout_marginStart="2.0dp" android:letterSpacing="-0.06" app:layout_constraintEnd_toStartOf="@id/iv_help" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="@color/font_0057e4" android:id="@id/iv_help" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="What is this?" android:layout_weight="1.5" android:fontFamily="@font/hiraya_sans_medium" android:paddingStart="2.0dp" android:layout_marginStart="2.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/tv_label" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.cHwAt1 android:orientation="vertical" android:id="@id/radio_group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp" app:layout_constraintTop_toBottomOf="@id/ll_container">
+        <rSTe01.cXkVN9.cxqSY9 android:theme="@style/GCreditRadioButton" android:textColor="@color/font_0a2757" android:id="@id/rb_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.8" />
+        <rSTe01.cXkVN9.cxqSY9 android:theme="@style/GCreditRadioButton" android:textColor="@color/font_0a2757" android:id="@id/rb_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.8" />
+    </rSTe01.cXkVN9.cHwAt1>
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/divider" android:background="@color/bg_0096" android:layout_width="match_parent" android:layout_height="10.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="15.0dp" app:layout_constraintTop_toBottomOf="@id/radio_group" />
+</androidx.constraintlayout.widget.ConstraintLayout>

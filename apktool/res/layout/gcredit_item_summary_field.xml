@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_parent_field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="24.0dp" android:layout_marginHorizontal="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0a2757" android:id="@id/tv_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="4.0sp" android:alpha="0.8" app:layout_constraintTop_toTopOf="parent" />
+    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0a2757" android:id="@id/tv_field_value" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:lineSpacingExtra="6.0sp" app:layout_constraintTop_toBottomOf="@id/tv_label" />
+</androidx.constraintlayout.widget.ConstraintLayout>

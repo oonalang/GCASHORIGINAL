@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.alibaba.griver.image.photo.widget.PhotoPreview android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.bA1To6 android:id="@id/photoZone" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.alibaba.griver.image.photo.widget.PhotoView android:layout_gravity="center" android:id="@id/iv_content" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <rSTe01.cXkVN9.aV9mm2 android:layout_gravity="center" android:id="@id/pb_loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminateDrawable="@drawable/griver_image_pb_default" />
+        <com.alibaba.griver.image.photo.widget.CircleProgressBar android:layout_gravity="center" android:id="@id/pb_exactly_progress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </rSTe01.cXkVN9.bA1To6>
+</com.alibaba.griver.image.photo.widget.PhotoPreview>

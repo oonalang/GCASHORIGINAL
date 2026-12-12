@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:background="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="20.0dp" app:cardCornerRadius="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <gcash.module.payqr.refactored.presentation.widget.f2fpay.F2FPayCompositePaymentCodeView android:id="@id/standard_payment_code_view" android:layout_width="match_parent" android:layout_height="300.0dp" />
+        <rSTe01.cXkVN9.q69WT0 android:background="#d8d8d8" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.usKwO3 android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:paddingLeft="20.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Payment Method" android:layout_weight="1.0" android:fontFamily="@font/hiraya_sans_regular" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GCash" android:fontFamily="@font/hiraya_sans_regular" />
+                </rSTe01.cXkVN9.usKwO3>
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="#959595" android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Set as default payment method" android:fontFamily="@font/hiraya_sans_regular" />
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_vertical" android:padding="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/f2fpay_ic_indicator" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@android:color/white" android:gravity="center_vertical" android:background="#111244" android:paddingLeft="20.0dp" android:layout_width="match_parent" android:layout_height="46.0dp" android:text="Your voucher will be redeemed automatically" android:fontFamily="@font/hiraya_sans_regular" />
+    </rSTe01.cXkVN9.usKwO3>
+</androidx.cardview.widget.CardView>

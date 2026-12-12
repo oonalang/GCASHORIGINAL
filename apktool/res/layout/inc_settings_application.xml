@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:paddingLeft="@dimen/padding_regular" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="APPLICATION" android:fontFamily="@font/hiraya_sans_regular" />
+        <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+        <rSTe01.cXkVN9.f7WII2 android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wrapperSetReminder" android:background="@drawable/bg_transparent_hover_10" android:paddingLeft="@dimen/padding_regular" android:paddingTop="10.0dp" android:paddingRight="15.0dp" android:paddingBottom="10.0dp" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_invest" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/ic_invest_money_grey" android:layout_centerVertical="true" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:id="@id/txt_set_reminder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/padding_regular" android:text="Set Reminder for GInvest" android:layout_toRightOf="@id/img_invest" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.yVD4b0 android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/ic_chevron_iris_blue" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        </rSTe01.cXkVN9.f7WII2>
+        <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+    </rSTe01.cXkVN9.usKwO3>
+</merge>

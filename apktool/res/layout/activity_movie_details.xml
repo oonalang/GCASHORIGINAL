@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.f7WII2 android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapperMovieDetails" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+                <rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="5.0dp" android:layout_weight="1.0">
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+                        <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivMovieHeaderImg" android:background="@color/bg_0002" android:layout_width="match_parent" android:layout_height="200.0dp" android:scaleType="fitXY" />
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:id="@id/tvMovieTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:hint="Title" android:textAllCaps="true" android:fontFamily="@font/hiraya_sans_medium" />
+                                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:id="@id/tvRated" android:background="@drawable/bg_rectangle_rounded" android:paddingLeft="15.0dp" android:paddingTop="5.0dp" android:paddingRight="15.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:hint="PG" android:fontFamily="@font/hiraya_sans_regular" />
+                            </rSTe01.cXkVN9.usKwO3>
+                            <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                                <rSTe01.cXkVN9.wLlXh5 android:id="@id/tvGenre" android:layout_width="wrap_content" android:layout_height="wrap_content" android:hint="Genre" android:fontFamily="@font/hiraya_sans_regular" />
+                                <rSTe01.cXkVN9.wLlXh5 android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:text="|" android:fontFamily="@font/hiraya_sans_regular" />
+                                <rSTe01.cXkVN9.wLlXh5 android:id="@id/tvDuration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:hint="Duration" android:fontFamily="@font/hiraya_sans_regular" />
+                            </rSTe01.cXkVN9.usKwO3>
+                            <rSTe01.cXkVN9.wLlXh5 android:id="@id/tvMovieDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Details" android:fontFamily="@font/hiraya_sans_regular" />
+                        </rSTe01.cXkVN9.usKwO3>
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:background="@color/bg_0002" android:paddingTop="1.5dp" android:paddingBottom="1.5dp" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:weightSum="2.0">
+                            <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:background="#fff" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="0.8000001dp" android:layout_weight="1.0">
+                                <rSTe01.cXkVN9.wLlXh5 android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Critics Rating" />
+                                <rSTe01.cXkVN9.txAVA6 android:theme="@style/GMoviesRatingBar" android:id="@id/rbCritics" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:numStars="5" android:stepSize="0.5" style="?android:ratingBarStyleSmall" />
+                            </rSTe01.cXkVN9.usKwO3>
+                            <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:background="#fff" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="0.8000001dp" android:layout_weight="1.0">
+                                <rSTe01.cXkVN9.wLlXh5 android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Audience Rating" />
+                                <rSTe01.cXkVN9.txAVA6 android:theme="@style/GMoviesRatingBar" android:id="@id/rbAudience" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:numStars="5" android:stepSize="0.5" style="?android:ratingBarStyleSmall" />
+                            </rSTe01.cXkVN9.usKwO3>
+                        </rSTe01.cXkVN9.usKwO3>
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/btn_next" android:background="@drawable/bg_0004" android:paddingLeft="@dimen/btn_01_padding_left" android:paddingTop="@dimen/btn_01_padding_top" android:paddingRight="@dimen/btn_01_padding_right" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="15.0dp" android:text="BOOK MOVIE" android:fontFamily="@font/hiraya_sans_medium" />
+                        </rSTe01.cXkVN9.usKwO3>
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.tfL8l2>
+                <include android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_alignParentBottom="true" layout="@layout/inc_gmovies_poweredby" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

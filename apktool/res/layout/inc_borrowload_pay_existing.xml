@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="20.0dp">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:gravity="center" android:id="@id/txt_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_marginBottom="8.0dp" android:text="php 20.00" android:fontFamily="@font/hiraya_sans_regular" />
+        <include android:layout_width="170.0dp" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="8.0dp" android:text="Total Amount Due" android:fontFamily="@font/hiraya_sans_regular" />
+    </rSTe01.cXkVN9.usKwO3>
+</merge>

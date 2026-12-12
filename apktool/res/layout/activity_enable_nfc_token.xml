@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/containerScanQr" android:background="@color/bg_f6f9fd" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/view_bg" android:background="@color/pay_qr_landing_page_background" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <include android:id="@id/toolbar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/content_new_toolbar" />
+    <rSTe01.cXkVN9.bA1To6 android:id="@id/frame_layout_nfc_settings_token" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/toolbar_layout" />
+</androidx.constraintlayout.widget.ConstraintLayout>

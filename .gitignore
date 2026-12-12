@@ -1,0 +1,12 @@
+*.apk
+*.so
+*.aab
+*.zip
+*.jar
+*.keystore
+*.jks
+*.pem
+*.key
+.env
+**/original/
+**/build/

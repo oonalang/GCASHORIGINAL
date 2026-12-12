@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:id="@id/rlItemBankCategoryParent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/rlBankIcon_ibc" android:background="@drawable/category_background" android:layout_width="70.0dp" android:layout_height="70.0dp" android:layout_centerInParent="true">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivBankIcon_ibc" android:layout_width="55.0dp" android:layout_height="55.0dp" android:layout_centerInParent="true" android:importantForAccessibility="no" />
+    </rSTe01.cXkVN9.f7WII2>
+    <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:id="@id/rlViewAllBanks_ibc" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="70.0dp" android:layout_marginTop="10.0dp" android:layout_centerInParent="true">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivViewAllBanks_ibc" android:background="@null" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_centerHorizontal="true" android:importantForAccessibility="no" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:id="@id/grid_item_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_view_all" android:maxLines="2" android:layout_below="@id/ivViewAllBanks_ibc" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_regular" />
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.f7WII2>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/llBreakdownMock" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/toolbarLayoutBreakdown" layout="@layout/gcredit_partial_toolbar_standard" />
+    <rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+            <include android:id="@id/incBreakdownLoanIdInterest" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" layout="@layout/gcredit_loan_details_section_loan_id_interest" />
+            <androidx.cardview.widget.CardView android:id="@id/cvBreakdownBillingCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" app:cardBackgroundColor="?colorSurfaceContainer" style="@style/GCredit.CardViewCorner">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <include android:id="@id/incBreakdownCreditDue" layout="@layout/gcredit_loan_details_section_credit_due" />
+                    <include android:id="@id/incBreakdownBillingDetails" layout="@layout/gcredit_loan_details_section_billing_details" />
+                </rSTe01.cXkVN9.usKwO3>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" style="@style/GCredit.CardViewCorner">
+                <include android:id="@id/incBreakdownLinkedAccounts" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="16.0dp" android:layout_marginStart="16.0dp" android:layout_marginVertical="16.0dp" layout="@layout/gcredit_section_linked_accounts" />
+            </androidx.cardview.widget.CardView>
+            <include android:id="@id/incBreakdownPoweredBy" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" layout="@layout/gcredit_section_powered_by" />
+            <include android:id="@id/incBreakdownFooterFuse" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" layout="@layout/gcredit_partial_multi_funder_dashboard_footer" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.tfL8l2>
+</rSTe01.cXkVN9.usKwO3>

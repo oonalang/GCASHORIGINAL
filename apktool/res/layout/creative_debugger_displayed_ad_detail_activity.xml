@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="18.0sp" android:id="@id/email_report_tv" android:paddingBottom="80.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" android:maxLength="3000" />
+    </rSTe01.cXkVN9.tfL8l2>
+    <rSTe01.cXkVN9.slM7U0 android:layout_gravity="center|bottom" android:id="@id/report_ad_button" android:paddingLeft="48.0dp" android:paddingRight="48.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="Report Ad" style="@style/com.applovin.creative.debugger.ui.DisplayedAdActivity.ReportAdButton" />
+</rSTe01.cXkVN9.bA1To6>

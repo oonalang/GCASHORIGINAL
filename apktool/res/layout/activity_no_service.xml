@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:id="@id/wrapper_splashscreen" android:background="@color/bg_0103" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="19.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/tvHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginRight="25.0dp" android:layout_marginBottom="5.0dp" android:fontFamily="@font/hiraya_sans_medium" android:textAlignment="center" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/tvMessage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginRight="25.0dp" android:layout_marginBottom="50.0dp" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/imageView" android:layout_width="match_parent" android:layout_height="320.0dp" android:src="@drawable/img_gcat_with_hard_hat" android:scaleType="fitXY" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.f7WII2>

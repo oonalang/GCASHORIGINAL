@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/layout_bottom_sheet" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Headlines.Section" android:textSize="22.0dp" android:textColor="@color/font_0a2757" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_settings" android:layout_marginEnd="@null" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/btn_close" android:background="?selectableItemBackgroundBorderless" android:padding="2.0dp" android:layout_width="@dimen/icon_size_regular" android:layout_height="@dimen/icon_size_regular" android:layout_alignParentEnd="true" app:srcCompat="@null" app:tint="@color/font_0A2757" />
+    </rSTe01.cXkVN9.f7WII2>
+    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/ll_enable_title_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/iv_biometric_icon" android:layout_width="35.0dp" android:layout_height="35.0dp" app:srcCompat="@drawable/ic_biometrics_toggle" app:tint="#005ce5" />
+                <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Headlines.Block" android:textSize="18.0dp" android:textColor="@color/font_0a2757" android:layout_gravity="center" android:id="@id/tv_enable_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_pay_offline" android:layout_marginStart="@dimen/two_dp" />
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Secondary.Bold.Caption" android:textSize="12.0dp" android:textColor="@color/font_3E4147" android:id="@id/tv_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_low" android:text="@string/msg_biometrics_prompt" android:lineSpacingExtra="20.0dp" android:lineSpacingMultiplier="0.0" android:alpha="0.8" />
+        </rSTe01.cXkVN9.usKwO3>
+        <androidx.appcompat.widget.SwitchCompat android:theme="@style/switchStyle" android:layout_gravity="center_vertical" android:id="@id/sc_set_default" android:padding="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:thumb="@drawable/thumb_selector" app:track="@drawable/track_selector" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.usKwO3>

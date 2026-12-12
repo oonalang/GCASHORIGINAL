@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_credit__0" android:pathData="M8,10L31,10A2,2 0,0 1,33 12L33,28A2,2 0,0 1,31 30L8,30A2,2 0,0 1,6 28L6,12A2,2 0,0 1,8 10z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_credit__1" android:pathData="M18,18L40,18A2,2 0,0 1,42 20L42,36A2,2 0,0 1,40 38L18,38A2,2 0,0 1,16 36L16,20A2,2 0,0 1,18 18z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_credit__2" android:pathData="M33,28a2,2 0,0 1,-2 2H16V20a2,2 0,0 1,2 -2h15v10z" android:strokeAlpha="0.8" android:fillAlpha="0.8" />
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_credit__3" android:pathData="M6,12h27v4H6z" />
+    <path android:fillColor="#d9fbff" android:pathData="M32,33L38,33A1,1 0,0 1,39 34L39,34A1,1 0,0 1,38 35L32,35A1,1 0,0 1,31 34L31,34A1,1 0,0 1,32 33z" />
+    <path android:fillColor="#d9d9d9" android:pathData="M24.35,21.5a2.25,2.25 0,1 1,-1.55 3.878,2.25 2.25,0 1,1 0,-3.257 2.24,2.24 0,0 1,1.55 -0.621z" />
+    <path android:fillColor="#d9fbff" android:pathData="M24.35,21.5a2.25,2.25 0,1 1,-1.55 3.878,2.25 2.25,0 1,1 0,-3.257 2.24,2.24 0,0 1,1.55 -0.621z" />
+</vector>

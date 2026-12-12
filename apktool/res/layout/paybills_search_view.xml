@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:id="@id/search_view" android:background="@color/background_blue" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:gravity="center_vertical" android:id="@id/rl_search" android:background="@color/white" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/search_iv_paybills" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/searchpaybills" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" />
+        <rSTe01.ezPNI4.vmhwz6 android:textAppearance="@style/search_some" android:textSize="@null" android:id="@id/searchEditText_sbd1" android:background="@null" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="" android:layout_toRightOf="@id/search_iv_paybills" android:layout_centerVertical="true" android:lineSpacingExtra="10.0sp" android:inputType="text" android:paddingStart="5.0dp" android:layout_marginEnd="@dimen/_20sdp" />
+        <rSTe01.ezPNI4.vmhwz6 android:textAppearance="@style/search_some" android:textSize="@null" android:id="@id/searchEditText_sbd" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/managebill_searchtxt" android:layout_toRightOf="@id/search_iv_paybills" android:layout_centerVertical="true" android:lineSpacingExtra="10.0sp" android:inputType="text" android:fontFamily="@font/hiraya_sans_regular" android:paddingStart="5.0dp" android:layout_marginEnd="@dimen/_20sdp" />
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/closeIv_sbd" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@null" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" android:layout_alignParentEnd="true" />
+    </rSTe01.cXkVN9.f7WII2>
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/vw_line" android:background="@color/bg_0054" android:layout_width="match_parent" android:layout_height="5.0px" android:layout_below="@id/rl_search" />
+</rSTe01.cXkVN9.f7WII2>

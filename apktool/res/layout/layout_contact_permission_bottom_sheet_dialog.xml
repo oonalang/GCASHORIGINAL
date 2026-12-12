@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/panel_contacts" android:background="#6607162f" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="bottom" android:id="@id/container_contacts" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="8.0dp" app:cardElevation="4.0dp">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="24.0dp">
+            <rSTe01.cXkVN9.usKwO3 android:layout_gravity="top" android:orientation="horizontal" android:id="@id/ll_heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="2.0" app:layout_constraintTop_toTopOf="parent">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="20.0sp" android:textColor="@color/font_0099" android:id="@id/heading_contacts" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/title_contact_access" android:layout_weight="1.5" android:fontFamily="@font/hiraya_sans_semibold" />
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/btn_contacts_close" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_weight="0.5" app:srcCompat="@null" />
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.usKwO3 android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/ll_contacts" android:paddingTop="10.0dp" android:paddingBottom="30.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="4.0" app:layout_constraintTop_toBottomOf="@id/ll_heading">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0sp" android:textColor="@color/font_0a2757" android:id="@id/txt_contacts_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/description_contact_access" android:layout_weight="1.0" android:alpha="0.7" android:fontFamily="@font/hiraya_sans_regular" />
+                <rSTe01.cXkVN9.slM7U0 android:textSize="@null" android:id="@id/btn_contacts_go_to_settings" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:text="@string/btn_go_to_settings" android:fontFamily="@font/hiraya_sans_semibold" style="@style/GCashBlueButton2" />
+                <rSTe01.cXkVN9.slM7U0 android:textSize="@null" android:id="@id/btn_contacts_maybe_later" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/btn_maybe_later" android:fontFamily="@font/hiraya_sans_semibold" style="@style/GCashRoyalBlueStrokeButton" />
+            </rSTe01.cXkVN9.usKwO3>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</rSTe01.cXkVN9.bA1To6>

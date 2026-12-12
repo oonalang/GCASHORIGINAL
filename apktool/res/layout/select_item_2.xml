@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:id="@android:id/text1" android:layout_width="match_parent" android:layout_height="?android:listPreferredItemHeightSmall"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:ellipsize="end" android:id="@id/key" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/padding_regular" android:maxLines="1" android:maxLength="16" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:textAllCaps="false" android:fontFamily="@font/hiraya_sans_regular" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textStyle="bold" android:textColor="@color/font_0024" android:gravity="right|center" android:id="@id/value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15.0dp" android:maxLines="1" android:maxLength="14" android:layout_toRightOf="@id/key" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/check" android:visibility="gone" android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginRight="15.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</rSTe01.cXkVN9.f7WII2>

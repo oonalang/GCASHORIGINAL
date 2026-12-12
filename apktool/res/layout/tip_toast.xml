@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:background="@drawable/tip_background" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.bA1To6 android:id="@id/fl_root" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.bA1To6 android:layout_gravity="center_horizontal" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="18.0dp">
+            <rSTe01.cXkVN9.bA1To6 android:id="@id/fl_fill" android:background="@drawable/tip_fill" android:layout_width="24.0dp" android:layout_height="24.0dp">
+                <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center" android:id="@id/iv_fill" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/tip_right" />
+            </rSTe01.cXkVN9.bA1To6>
+        </rSTe01.cXkVN9.bA1To6>
+        <rSTe01.cXkVN9.wLlXh5 android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="48.0dp" android:text="操作成功" android:maxLines="1" android:singleLine="true" />
+    </rSTe01.cXkVN9.bA1To6>
+</rSTe01.cXkVN9.f7WII2>

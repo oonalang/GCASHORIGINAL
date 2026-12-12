@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:background="@color/bg_0052" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.bA1To6 android:id="@id/referral_x_wrapper" android:background="@drawable/bg_transparent_hover_10" android:padding="20.0dp" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+        <rSTe01.cXkVN9.yVD4b0 android:gravity="center" android:id="@id/img_x_referral" android:layout_width="20.0dp" android:layout_height="20.0dp" />
+    </rSTe01.cXkVN9.bA1To6>
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_invitation_success" android:layout_width="match_parent" android:layout_height="140.0dp" android:layout_below="@id/referral_x_wrapper" android:layout_centerHorizontal="true" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:id="@id/invitation_sent_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="@string/invitation_sent_title" android:layout_below="@id/img_invitation_success" android:layout_centerHorizontal="true" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:id="@id/lbl_sms" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/invitation_sent_message" android:layout_below="@id/invitation_sent_title" android:layout_centerHorizontal="true" />
+</rSTe01.cXkVN9.f7WII2>

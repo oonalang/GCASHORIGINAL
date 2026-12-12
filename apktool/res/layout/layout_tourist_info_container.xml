@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_tourist_info_container" android:background="@color/bg_F6F9FD" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp" android:layout_marginHorizontal="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:paddingLeft="16.0dp" android:paddingTop="12.0dp" android:paddingRight="16.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp" android:paddingVertical="12.0dp">
+        <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_2340A9" android:id="@id/tv_tourist_validity_info" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/tourist_account_validity_info_default" android:layout_weight="1.0" style="@style/Secondary.Heavy.Caption" />
+        <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_005CE5" android:layout_gravity="center_vertical" android:id="@id/tv_tourist_what_is_this" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tourist_what_is_this" style="@style/Primary.Label.Fine" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/infoBorder" android:background="@color/bg_D2E5FF" android:layout_width="wrap_content" android:layout_height="1.0dp" />
+</rSTe01.cXkVN9.usKwO3>

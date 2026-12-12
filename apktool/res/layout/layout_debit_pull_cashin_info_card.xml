@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/parent_info_card_dpa" android:background="@color/bg_FFFAE4" android:paddingLeft="@dimen/_24sdp" android:paddingTop="@dimen/_12sdp" android:paddingRight="@dimen/_24sdp" android:paddingBottom="@dimen/_12sdp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_24sdp" android:paddingVertical="@dimen/_12sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Fine" android:textColor="@color/font_86480E" android:gravity="start" android:id="@id/tv_info_card_title_dpa" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" />
+    <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Secondary.Bold.SmallCaption" android:textColor="@color/font_86480E" android:gravity="start" android:id="@id/tv_info_card_message_dpa" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="3.0dp" android:alpha="0.6" />
+</rSTe01.cXkVN9.usKwO3>

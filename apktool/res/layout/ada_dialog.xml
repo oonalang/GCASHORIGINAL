@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.q69WT0 android:background="#1a000000" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="52.0dp" />
+    <cx.ada.messaging.widget.AdaMessagingView android:id="@id/ada_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="53.0dp" />
+    <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="start|top" android:id="@id/ada_dismiss_button" android:background="?actionBarItemBackground" android:padding="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:src="@drawable/ada_ic_dismiss" android:contentDescription="@string/ada_dismiss_button_content_description" android:layout_marginStart="2.0dp" />
+</rSTe01.cXkVN9.bA1To6>

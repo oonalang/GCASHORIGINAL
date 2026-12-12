@@ -1,0 +1,46 @@
+.class public Lcom/huawei/agconnect/common/api/BaseResponse;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field private ret:Lcom/huawei/agconnect/credential/obs/an;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getRet()Lcom/huawei/agconnect/credential/obs/an;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    iget-object v0, p0, Lcom/huawei/agconnect/common/api/BaseResponse;->ret:Lcom/huawei/agconnect/credential/obs/an;
+
+    return-object v0
+.end method

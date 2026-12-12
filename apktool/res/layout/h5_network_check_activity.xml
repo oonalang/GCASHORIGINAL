@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/h5_error_check_layout" android:background="@color/h5_nav_bar" android:layout_width="match_parent" android:layout_height="@dimen/h5_title_height">
+        <rSTe01.cXkVN9.vq6sO2 android:id="@id/h5_lv_nav_back" android:background="@drawable/h5_title_bar_back_btn_bg_selector" android:layout_width="46.0dp" android:layout_height="match_parent" android:src="@null" android:scaleType="centerInside" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <rSTe01.cXkVN9.q69WT0 android:layout_gravity="center" android:id="@id/h5_v_divider" android:background="#ffd9d9d9" android:layout_width="0.70000005dp" android:layout_height="24.0dp" android:layout_marginRight="12.0dp" android:layout_toRightOf="@id/h5_lv_nav_back" android:layout_centerVertical="true" />
+        <rSTe01.cXkVN9.f7WII2 android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/h5_v_divider" android:layout_centerVertical="true">
+            <rSTe01.cXkVN9.usKwO3 android:gravity="left|center" android:orientation="vertical" android:id="@id/h5_ll_lv_title" android:paddingRight="20.0dp" android:layout_width="wrap_content" android:layout_height="match_parent">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0dp" android:textColor="@color/h5_white" android:ellipsize="end" android:gravity="left" android:id="@id/h5_lv_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/h5_network_check" android:singleLine="true" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.f7WII2>
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/h5_nav_title_text" android:textColor="@color/network_check_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/h5_network_check_errorcode" />
+        <rSTe01.cXkVN9.q69WT0 android:layout_gravity="center" android:background="@color/network_check_split" android:layout_width="match_parent" android:layout_height="0.70000005dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/h5_nav_subtitle_text" android:textColor="@color/network_check_value" android:id="@id/error_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/h5_nav_title_text" android:textColor="@color/network_check_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/h5_network_check_url" />
+        <rSTe01.cXkVN9.q69WT0 android:layout_gravity="center" android:background="@color/network_check_split" android:layout_width="match_parent" android:layout_height="0.70000005dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/h5_nav_subtitle_text" android:textColor="@color/network_check_value" android:id="@id/url" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/h5_nav_title_text" android:textColor="@color/network_check_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/h5_network_check_state" />
+        <rSTe01.cXkVN9.q69WT0 android:layout_gravity="center" android:background="@color/network_check_split" android:layout_width="match_parent" android:layout_height="0.70000005dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/h5_nav_subtitle_text" android:textColor="@color/network_check_value" android:id="@id/state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/h5_nav_title_text" android:textColor="@color/network_check_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/h5_network_check_dns" />
+        <rSTe01.cXkVN9.q69WT0 android:layout_gravity="center" android:background="@color/network_check_split" android:layout_width="match_parent" android:layout_height="0.70000005dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/h5_nav_subtitle_text" android:textColor="@color/network_check_value" android:id="@id/dns" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/h5_nav_title_text" android:textColor="@color/network_check_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/h5_network_check_fail" />
+        <rSTe01.cXkVN9.q69WT0 android:layout_gravity="center" android:background="@color/network_check_split" android:layout_width="match_parent" android:layout_height="0.70000005dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/h5_nav_subtitle_text" android:textColor="@color/network_check_value" android:id="@id/reason" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.usKwO3>

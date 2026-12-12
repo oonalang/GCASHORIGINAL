@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:background="@color/header_blue" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.Toolbar android:layout_gravity="top" android:id="@id/toolbar" android:background="?colorPrimary" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:titleTextAppearance="@style/GcToolbar"
+      xmlns:app="http://schemas.android.com/apk/res-auto" />
+    <rSTe01.cXkVN9.f7WII2 android:background="@color/bg_0009" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/toolbar" android:layout_alignParentBottom="true">
+        <rSTe01.cXkVN9.tfL8l2 android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.f7WII2 android:id="@id/btn_qr_code_scanner" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:id="@id/label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="Payments made easier via \nGCash QR Code or Barcode!" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_regular" />
+                    <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_qr_scanner" android:layout_width="120.0dp" android:layout_height="120.0dp" android:scaleType="centerInside" android:layout_below="@id/label" android:layout_centerInParent="true" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:id="@id/textView6" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:text="Scan QR Code" android:layout_below="@id/img_qr_scanner" android:fontFamily="@font/hiraya_sans_regular" />
+                </rSTe01.cXkVN9.f7WII2>
+                <include android:id="@id/divider" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_margin="20.0dp" layout="@layout/inc_hr_0001" />
+                <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/btn_qr_code_generator" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_qr" android:padding="5.0dp" android:layout_width="120.0dp" android:layout_height="120.0dp" />
+                    <rSTe01.cXkVN9.q69WT0 android:layout_width="match_parent" android:layout_height="10.0dp" />
+                    <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_barcode" android:padding="5.0dp" android:layout_width="300.0dp" android:layout_height="50.0dp" android:src="@drawable/img_barcode" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:id="@id/textView5" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="15.0dp" android:text="Generate Code" android:fontFamily="@font/hiraya_sans_regular" />
+                </rSTe01.cXkVN9.usKwO3>
+                <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/bg_0022" android:gravity="center" android:id="@id/tvMerchantSearch" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/padding_regular" android:text="Where can I use GCash?" android:fontFamily="@font/hiraya_sans_medium" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.tfL8l2>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.f7WII2>

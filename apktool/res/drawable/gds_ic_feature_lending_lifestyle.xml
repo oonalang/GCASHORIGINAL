@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_lifestyle__0" android:pathData="M36.5,11.5m-7.5,0a7.5,7.5 0,1 1,15 0a7.5,7.5 0,1 1,-15 0" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_lifestyle__1" android:pathData="M20.222,40.345c0,0.914 0.796,1.655 1.778,1.655s1.778,-0.741 1.778,-1.655V26.649l13.75,-13.871a1.57,1.57 0,0 0,0.323 -1.787c-0.284,-0.602 -0.923,-0.991 -1.629,-0.991H7.778c-0.706,0 -1.345,0.39 -1.629,0.991a1.57,1.57 0,0 0,0.322 1.787l13.751,13.87v13.697z" />
+    <path android:fillColor="#33a3ff" android:pathData="M36.223,10c0.706,0 1.344,0.39 1.628,0.991a1.57,1.57 0,0 1,-0.322 1.787l-5.024,5.068A7.492,7.492 0,0 1,29.15 10h7.073z" />
+    <path android:fillColor="#1450ff" android:pathData="M28,39a1.5,1.5 0,0 1,0 3H16a1.5,1.5 0,0 1,0 -3h12z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_lifestyle__2" android:pathData="M20.1,26.5L11.644,18H32.3l-8.4,8.5h-3.8z" />
+</vector>

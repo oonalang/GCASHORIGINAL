@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/ll_theme_item" android:paddingTop="@dimen/_10sdp" android:paddingBottom="@dimen/_10sdp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="2.0" android:paddingStart="@dimen/_15sdp" android:paddingEnd="@dimen/_15sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="@dimen/_160sdp" android:layout_height="@dimen/_140sdp" android:layout_weight="1.0" android:layout_marginEnd="@dimen/_6sdp" android:elevation="10.0dp" app:cardCornerRadius="8.0dp">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_theme_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    </androidx.cardview.widget.CardView>
+    <androidx.cardview.widget.CardView android:layout_width="@dimen/_160sdp" android:layout_height="@dimen/_140sdp" android:layout_weight="1.0" android:layout_marginStart="@dimen/_6sdp" android:elevation="10.0dp" app:cardCornerRadius="8.0dp">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_theme_body" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    </androidx.cardview.widget.CardView>
+</rSTe01.cXkVN9.usKwO3>

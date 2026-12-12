@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:paddingLeft="@dimen/activity_horizontal_margin" android:paddingTop="@dimen/activity_vertical_margin" android:paddingRight="@dimen/activity_horizontal_margin" android:paddingBottom="@dimen/activity_vertical_margin" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="20.0sp" android:textStyle="bold" android:gravity="center_horizontal" android:id="@id/choose_authenticator_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="7.0dp" android:text="@string/choose_authenticator_title" />
+    <rSTe01.cXkVN9.usKwO3 android:background="#0000cc" android:layout_width="match_parent" android:layout_height="2.0dp" android:layout_marginBottom="7.0dp" />
+    <ListView android:id="@id/list_view_authenticatorsets" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="#0000cc" android:dividerHeight="0.100000024dp" android:choiceMode="singleChoice" android:layout_weight="1.0" android:layout_below="@id/choose_authenticator_title" />
+    <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7.0dp">
+        <rSTe01.cXkVN9.slM7U0 android:id="@id/choose_authenticator_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" android:layout_centerHorizontal="true" />
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.usKwO3>

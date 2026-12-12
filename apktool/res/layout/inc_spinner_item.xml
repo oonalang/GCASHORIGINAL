@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:gravity="center" android:id="@id/tvLabel" android:background="@drawable/bg_spinner_item" android:layout_width="match_parent" android:layout_height="50.0dp" android:hint="N/A" android:fontFamily="@font/hiraya_sans_regular"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

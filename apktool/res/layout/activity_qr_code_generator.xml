@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:layout_gravity="center" android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.f7WII2 android:layout_gravity="center" android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/wrapper_generate_scan">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:id="@id/qr_code_top_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/message_0019" android:layout_alignParentTop="true" android:fontFamily="@font/hiraya_sans_regular" android:layout_alignParentStart="true" />
+                <rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_below="@id/qr_code_top_text" android:layout_alignParentBottom="true" android:scrollbarFadeDuration="0" android:fadeScrollbars="false">
+                    <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:id="@id/generate_barcode_iv" android:clickable="true" android:layout_width="300.0dp" android:layout_height="80.0dp" android:layout_marginTop="@dimen/barcode_top_margin" android:onClick="onClick" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:layout_gravity="center_horizontal" android:id="@id/barcode_string" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:fontFamily="@font/hiraya_sans_medium" />
+                            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:id="@id/img_qr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/qr_top_margin" android:scaleType="centerInside" />
+                        </rSTe01.cXkVN9.usKwO3>
+                    </rSTe01.cXkVN9.f7WII2>
+                </rSTe01.cXkVN9.tfL8l2>
+            </rSTe01.cXkVN9.f7WII2>
+            <rSTe01.cXkVN9.usKwO3 android:layout_gravity="center" android:orientation="vertical" android:id="@id/wrapper_generate_scan" android:paddingTop="10.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:layout_gravity="center" android:id="@id/btn_generate" android:background="@drawable/bg_0004" android:paddingTop="@dimen/btn_01_padding_top" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:text="GENERATE NEW CODE" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:onClick="onClick" android:fontFamily="@font/hiraya_sans_medium" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="or" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/bg_0052" android:gravity="center" android:layout_gravity="center" android:id="@id/btn_scan_qr" android:clickable="true" android:layout_width="match_parent" android:layout_height="30.0dp" android:text="Scan QR Code" android:onClick="onClick" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="match_parent" app:cardCornerRadius="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:id="@id/ivMarkAsPaidCategory" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_marginTop="14.0dp" android:src="@drawable/ic_sample" style="@style/Header.Bold" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0dp" android:textColor="@color/font_0035" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tvMarkAsPaidTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_mark_as_paid_title" android:fontFamily="@font/hiraya_sans_medium" style="@style/Body.1" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0dp" android:textColor="@color/font_0041" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tvMarkAsPaidDesc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/text_mark_as_paid_desc" android:fontFamily="@font/hiraya_sans_regular" style="@style/Body.1" />
+        <rSTe01.cXkVN9.slM7U0 android:textSize="14.0dp" android:textColor="@android:color/white" android:id="@id/btnMarkAsPaidAccept" android:background="@drawable/bg_oval_blue_selector" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="YES, I'M SURE" android:fontFamily="@font/hiraya_sans_medium" style="@style/Header.Button" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0dp" android:textColor="@color/font_0039" android:gravity="center" android:id="@id/txtMarkAsPaidDeny" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="GO BACK" android:fontFamily="@font/hiraya_sans_medium" style="@style/Header.Button" />
+    </rSTe01.cXkVN9.usKwO3>
+</androidx.cardview.widget.CardView>

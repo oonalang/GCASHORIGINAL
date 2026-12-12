@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/page" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="fitXY" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="#999999" android:gravity="center_horizontal" android:id="@id/page_index" android:layout_width="match_parent" android:layout_height="16.0dp" android:textAlignment="center" />
+</rSTe01.cXkVN9.usKwO3>

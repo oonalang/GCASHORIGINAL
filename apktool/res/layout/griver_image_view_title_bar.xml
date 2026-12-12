@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:background="#80000000" android:layout_width="match_parent" android:layout_height="48.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/llOptions" android:layout_alignParentStart="true">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivBack" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/griver_base_ic_image_title_back" android:layout_marginStart="6.5999756dp" />
+        <rSTe01.cXkVN9.q69WT0 android:layout_gravity="center_vertical" android:background="#4dffffff" android:layout_width="1.0dp" android:layout_height="33.0dp" android:layout_marginStart="6.5999756dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="17.299988sp" android:textColor="#ffffff" android:layout_gravity="center_vertical" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="14.599976dp" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/llOptions" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="12.0dp" android:layout_alignParentEnd="true">
+        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_vertical" android:id="@id/ivFlash" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/griver_image_ic_flash_off" android:scaleType="centerInside" />
+        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_vertical" android:id="@id/ivChangeCamera" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/griver_image_ic_change_camera" android:scaleType="centerInside" android:layout_marginStart="12.599976dp" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.f7WII2>

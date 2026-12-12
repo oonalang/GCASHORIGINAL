@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_icon_ap" android:layout_width="0.0dp" android:layout_height="375.0dp" android:layout_marginTop="47.0dp" android:src="@null" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:id="@id/txtTitleLabel" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Fill in your Gifts with equal or random amounts" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="28.0dp" android:layout_marginEnd="28.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv_icon_ap" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0041" android:id="@id/txtContentLabel" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/ang_pao_tutorial_2_content" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="28.0dp" android:layout_marginEnd="28.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/txtTitleLabel" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</rSTe01.cXkVN9.f7WII2>

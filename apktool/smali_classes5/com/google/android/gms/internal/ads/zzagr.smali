@@ -1,0 +1,125 @@
+.class final synthetic Lcom/google/android/gms/internal/ads/zzagr;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzgts;
+
+
+# static fields
+.field static final synthetic zza:Lcom/google/android/gms/internal/ads/zzagr;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    new-instance v0, Lcom/google/android/gms/internal/ads/zzagr;
+
+    invoke-direct {v0}, Lcom/google/android/gms/internal/ads/zzagr;-><init>()V
+
+    sput-object v0, Lcom/google/android/gms/internal/ads/zzagr;->zza:Lcom/google/android/gms/internal/ads/zzagr;
+
+    return-void
+.end method
+
+.method private synthetic constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic zza(Ljava/lang/Object;)Z
+    .locals 2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    check-cast p1, Lcom/google/android/gms/internal/ads/zzaju;
+
+    .line 2
+    .line 3
+    iget-object v0, p1, Lcom/google/android/gms/internal/ads/zzaju;->zza:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    const-string v1, "com.apple.iTunes"
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    if-eqz v0, :cond_1
+
+    .line 12
+    .line 13
+    iget-object p1, p1, Lcom/google/android/gms/internal/ads/zzaju;->zzb:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    const-string v0, "iTunSMPB"
+
+    .line 16
+    .line 17
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p1
+
+    .line 21
+    if-eqz p1, :cond_1
+
+    .line 22
+    .line 23
+    const/4 p1, 0x1
+
+    .line 24
+    return p1
+
+    .line 25
+    :cond_1
+    const/4 p1, 0x0
+
+    .line 26
+    return p1
+.end method

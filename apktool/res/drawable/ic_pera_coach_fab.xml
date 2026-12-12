@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="76.0dp" android:width="72.0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#00000000" />
+        </shape>
+    </item>
+    <item android:gravity="center|bottom" android:height="64.0dp" android:width="64.0dp" android:bottom="2.0dp">
+        <shape android:shape="oval">
+            <gradient android:startColor="#66000000" android:endColor="#00000000" android:angle="0.0" android:type="radial" android:centerX="0.5" android:centerY="0.5" android:gradientRadius="32.0dp" android:centerColor="#28000000" />
+        </shape>
+    </item>
+    <item android:gravity="center|top" android:height="68.0dp" android:width="68.0dp" android:drawable="@drawable/ic_pera_coach_fab_icon_cropped" />
+</layer-list>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:background="@color/bg_0001" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.oginotihiro.cropview.CropView android:id="@id/crop_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/wrapper_tools" />
+            <rSTe01.cXkVN9.f7WII2 android:gravity="center" android:id="@id/wrapper_tools" android:background="@color/bg_0001" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0025" android:gravity="center" android:id="@id/btn_confirm" android:padding="@dimen/padding_regular" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Next" android:fontFamily="@font/hiraya_sans_medium" />
+            </rSTe01.cXkVN9.f7WII2>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

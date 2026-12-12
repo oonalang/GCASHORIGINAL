@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h48v48h-48z" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_accident__0" android:pathData="M24.013,10.06H11.852C10.82,10.06 9.984,10.893 9.984,11.921V30.146C9.984,30.929 10.192,31.698 10.587,32.374C14.196,38.554 20.097,40.936 22.684,41.717C23.526,41.971 24.424,41.968 25.265,41.715C27.858,40.934 33.742,38.556 37.349,32.374C37.744,31.698 37.953,30.929 37.953,30.147V11.921C37.953,10.893 37.116,10.06 36.084,10.06H24.013Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_accident__1" android:pathData="M14.034,36.738C17.236,39.769 20.808,41.157 22.667,41.718C23.509,41.972 24.406,41.969 25.248,41.716C26.63,41.299 28.948,40.429 31.358,38.77C32.976,37.656 33.556,35.539 32.718,33.762L31.443,31.059C30.563,29.192 28.684,28.001 26.619,28.001H21.437C19.344,28.001 17.445,29.225 16.581,31.13L14.035,36.738H14.034Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_accident__2" android:pathData="M24.001,25.922C26.751,25.922 28.979,23.693 28.979,20.944C28.979,18.195 26.751,15.966 24.001,15.966C21.252,15.966 19.024,18.195 19.024,20.944C19.024,23.693 21.252,25.922 24.001,25.922Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+        <path android:fillColor="#e9fdff" android:pathData="M20.088,28.174C19.198,28.406 18.387,28.865 17.73,29.5L23.508,40H26.596L20.088,28.174Z" android:strokeAlpha="0.6" android:fillAlpha="0.6" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_accident__3" android:pathData="M31.442,31.059C30.562,29.192 28.683,28 26.618,28H26.047V40H29.345C30.003,39.645 30.687,39.232 31.379,38.755C32.988,37.645 33.551,35.529 32.717,33.762L31.442,31.059Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+        <path android:fillColor="@drawable/$gds_ic_product_ginsure_accident__4" android:pathData="M21.006,33.988C19.346,33.988 18,35.334 18,36.994C18,38.654 19.346,40 21.006,40H29.356L26.047,33.987H21.006V33.988Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+    </group>
+</vector>

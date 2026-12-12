@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.apxor.androidsdk.plugins.survey.views.RatingButton android:id="@id/apx_nps_emoji_container_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.wLlXh5 android:id="@id/apx_nps_emoji_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.apxor.androidsdk.plugins.survey.views.RatingButton>
+</rSTe01.cXkVN9.f7WII2>

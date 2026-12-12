@@ -1,0 +1,48 @@
+.class public Lorg/openjdk/tools/sjavac/server/SysInfo;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# static fields
+.field static final serialVersionUID:J = -0x2d0eca6cd1bL
+
+
+# instance fields
+.field public maxMemory:J
+
+.field public numCores:I
+
+
+# direct methods
+.method public constructor <init>(IJ)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput p1, p0, Lorg/openjdk/tools/sjavac/server/SysInfo;->numCores:I
+
+    .line 5
+    .line 6
+    iput-wide p2, p0, Lorg/openjdk/tools/sjavac/server/SysInfo;->maxMemory:J
+
+    .line 7
+    .line 8
+    return-void
+.end method

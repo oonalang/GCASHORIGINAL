@@ -1,0 +1,74 @@
+.class final synthetic Lcom/google/android/gms/internal/ads/zzvx;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzvy;
+
+
+# static fields
+.field static final synthetic zza:Lcom/google/android/gms/internal/ads/zzvx;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    new-instance v0, Lcom/google/android/gms/internal/ads/zzvx;
+
+    invoke-direct {v0}, Lcom/google/android/gms/internal/ads/zzvx;-><init>()V
+
+    sput-object v0, Lcom/google/android/gms/internal/ads/zzvx;->zza:Lcom/google/android/gms/internal/ads/zzvx;
+
+    return-void
+.end method
+
+.method private synthetic constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic zza(Ljava/lang/String;ZZ)Ljava/util/List;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-static {p1, p2, p3}, Lcom/google/android/gms/internal/ads/zzwi;->zzb(Ljava/lang/String;ZZ)Ljava/util/List;
+
+    move-result-object p1
+
+    return-object p1
+.end method

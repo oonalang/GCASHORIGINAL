@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/wrapper_qr_code_payment" android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:layout_gravity="center" android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/barcode_receipt_wrapper" android:background="@color/bg_0052" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/ic_receipt_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="20.0dp" android:fillViewport="true">
+                    <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/innerReceipt" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.yVD4b0 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:id="@id/generate_barcode_merchant_icon_iv" android:background="@drawable/bg_circle_gray" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_marginTop="40.0dp" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_regular" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:id="@id/generate_barcode_merchant_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:fontFamily="@font/hiraya_sans_medium" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="the amount of" android:fontFamily="@font/hiraya_sans_regular" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0024" android:id="@id/generate_barcode_cash_in_amount_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAllCaps="false" android:fontFamily="@font/hiraya_sans_medium" />
+                        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="10.0dp">
+                            <rSTe01.cXkVN9.yVD4b0 android:id="@id/generate_barcode_iv" android:layout_width="300.0dp" android:layout_height="90.0dp" android:layout_marginLeft="50.0dp" android:layout_marginRight="50.0dp" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:id="@id/generate_barcode_reference_number_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_medium" />
+                        </rSTe01.cXkVN9.usKwO3>
+                        <rSTe01.cXkVN9.wLlXh5 android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/valid_until_title" android:fontFamily="@font/hiraya_sans_medium" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:id="@id/barcode_time_stamp_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_medium" />
+                        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:id="@id/wrapper_cashin_gcash_logo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <rSTe01.cXkVN9.yVD4b0 android:id="@id/cashin_barcode_gcash_logo" android:layout_width="82.0dp" android:layout_height="23.0dp" android:layout_marginTop="10.0dp" android:src="@drawable/ic_gcash_logo" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cash In" android:fontFamily="@font/hiraya_sans_regular" />
+                        </rSTe01.cXkVN9.usKwO3>
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="Please show this screen to the cashier." android:fontFamily="@font/hiraya_sans_regular" />
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.tfL8l2>
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

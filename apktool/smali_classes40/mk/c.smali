@@ -1,0 +1,82 @@
+.class public final synthetic Lmk/c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic e:Landroid/widget/FrameLayout;
+
+.field public final synthetic f:Lgcash/module/showcase/UserGuideView;
+
+.field public final synthetic g:I
+
+.field public final synthetic h:[Lgcash/module/showcase/UserGuideView;
+
+.field public final synthetic i:Landroidx/appcompat/app/AppCompatActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/widget/FrameLayout;Lgcash/module/showcase/UserGuideView;I[Lgcash/module/showcase/UserGuideView;Landroidx/appcompat/app/AppCompatActivity;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lmk/c;->e:Landroid/widget/FrameLayout;
+
+    iput-object p2, p0, Lmk/c;->f:Lgcash/module/showcase/UserGuideView;
+
+    iput p3, p0, Lmk/c;->g:I
+
+    iput-object p4, p0, Lmk/c;->h:[Lgcash/module/showcase/UserGuideView;
+
+    iput-object p5, p0, Lmk/c;->i:Landroidx/appcompat/app/AppCompatActivity;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 6
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lmk/c;->e:Landroid/widget/FrameLayout;
+
+    iget-object v1, p0, Lmk/c;->f:Lgcash/module/showcase/UserGuideView;
+
+    iget v2, p0, Lmk/c;->g:I
+
+    iget-object v3, p0, Lmk/c;->h:[Lgcash/module/showcase/UserGuideView;
+
+    iget-object v4, p0, Lmk/c;->i:Landroidx/appcompat/app/AppCompatActivity;
+
+    move-object v5, p1
+
+    invoke-static/range {v0 .. v5}, Lgcash/module/showcase/manager/UserGuideManager;->E(Landroid/widget/FrameLayout;Lgcash/module/showcase/UserGuideView;I[Lgcash/module/showcase/UserGuideView;Landroidx/appcompat/app/AppCompatActivity;Landroid/view/View;)V
+
+    return-void
+.end method

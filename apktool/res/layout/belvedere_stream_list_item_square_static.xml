@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.bA1To6 android:id="@id/list_item_static_click_area" android:background="@drawable/belvedere_round_corner_background" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="125.0dp" android:foreground="?android:selectableItemBackground" android:contentDescription="@string/belvedere_stream_item_camera_tile_desc">
+        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center" android:id="@id/list_item_static_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" />
+    </rSTe01.cXkVN9.bA1To6>
+</rSTe01.cXkVN9.usKwO3>

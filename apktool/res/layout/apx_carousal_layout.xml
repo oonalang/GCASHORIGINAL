@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/apx_ob_layout" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/apx_onboarding_layout" />
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/apx_divider" android:background="#000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="3.0dp" android:layout_marginLeft="6.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="6.0dp" android:layout_marginBottom="8.0dp" />
+    <rSTe01.cXkVN9.f7WII2 android:layout_gravity="start" android:orientation="horizontal" android:id="@id/apx_button_dots_layout" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:id="@id/apx_prev_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="PREV" android:layout_alignParentLeft="true" />
+        <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:id="@id/apx_next_button" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="NEXT" android:layout_alignParentRight="true" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/apx_numbers_dots_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:layout_centerInParent="true">
+            <rSTe01.cXkVN9.wLlXh5 android:textColor="#000000" android:gravity="center" android:id="@id/apx_counter_view" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="1/2" android:layout_centerInParent="true" />
+            <rSTe01.cXkVN9.usKwO3 android:layout_gravity="center" android:orientation="horizontal" android:id="@id/apx_dots_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.usKwO3>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashin_otc__0" android:pathData="m32,35.001c0,-3.238 1.2,-5.001 4,-5.001s4,1.763 4,5.001v5.999h-8z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashin_otc__1" android:pathData="m38.951,25.911c0,1.608 -1.332,2.911 -2.976,2.911 -1.643,0 -2.975,-1.303 -2.975,-2.911s1.332,-2.911 2.975,-2.911c1.644,0 2.976,1.303 2.976,2.911z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashin_otc__2" android:pathData="m11.183,14.016h17.571c0.662,0 1.198,0.697 1.198,1.557v22.805c0,0.86 -0.536,1.558 -1.198,1.558h-17.571c-0.662,0 -1.199,-0.698 -1.199,-1.558v-22.805c0,-0.86 0.537,-1.557 1.199,-1.557z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashin_otc__3" android:pathData="m11.201,14h17.598c0.664,0 1.201,0.699 1.201,1.562v22.876c0,0.863 -0.537,1.562 -1.201,1.562h-17.598c-0.663,0 -1.201,-0.699 -1.201,-1.562v-22.876c0,-0.863 0.538,-1.562 1.201,-1.562z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashin_otc__4" android:pathData="m10,20.224c0,-1.228 0.996,-2.224 2.224,-2.224h15.552c1.228,0 2.224,0.996 2.224,2.224v11.776h-20z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashin_otc__5" android:pathData="M7.2,37L40.8,37A1.2,1.2 0,0 1,42 38.2L42,40.8A1.2,1.2 0,0 1,40.8 42L7.2,42A1.2,1.2 0,0 1,6 40.8L6,38.2A1.2,1.2 0,0 1,7.2 37z" />
+    <path android:fillColor="#001dcc" android:pathData="m29.953,38.375c0,0.86 -0.537,1.558 -1.199,1.558h-17.57c-0.662,0 -1.2,-0.698 -1.2,-1.558v-1.379h19.969z" />
+    <path android:fillColor="#0228eb" android:pathData="M7.345,9.984L32.785,9.984A1.2,1.2 0,0 1,33.985 11.184L33.985,18.768A1.2,1.2 0,0 1,32.785 19.968L7.345,19.968A1.2,1.2 0,0 1,6.145 18.768L6.145,11.184A1.2,1.2 0,0 1,7.345 9.984z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashin_otc__6" android:pathData="M7.2,10L32.8,10A1.2,1.2 0,0 1,34 11.2L34,18.8A1.2,1.2 0,0 1,32.8 20L7.2,20A1.2,1.2 0,0 1,6 18.8L6,11.2A1.2,1.2 0,0 1,7.2 10z" />
+    <path android:fillColor="#0228eb" android:pathData="m28.754,14.781c0.662,0 1.199,0.608 1.199,1.357v3.828h-19.969v-3.828c0,-0.749 0.538,-1.357 1.2,-1.357z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashin_otc__7" android:pathData="m28.8,14c0.663,0 1.2,0.703 1.2,1.569v4.431h-20v-4.431c0,-0.866 0.537,-1.569 1.2,-1.569z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashin_otc__8" android:pathData="m20.001,27.888c2.401,0 4.363,1.819 4.499,4.112h-9c0.137,-2.293 2.099,-4.112 4.501,-4.112z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashin_otc__9" android:pathData="m20.001,21c1.666,0 3.016,1.313 3.016,2.932 0,1.62 -1.35,2.932 -3.016,2.933 -1.667,-0.001 -3.017,-1.313 -3.017,-2.933 0,-1.619 1.351,-2.932 3.017,-2.932z" />
+</vector>

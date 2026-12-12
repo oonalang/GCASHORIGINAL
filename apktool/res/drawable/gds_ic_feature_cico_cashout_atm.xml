@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_atm__0" android:pathData="M8,8a2,2 0,0 1,2 -2h11.614a2,2 0,0 1,1.873 1.298L28.64,21.04a2,2 0,0 1,-0.208 1.811l-3.264,4.896a1,1 0,0 0,-0.168 0.555V40a2,2 0,0 1,-2 2H10a2,2 0,0 1,-2 -2V8z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_atm__1" android:pathData="M23,20.225c-0.022,-0.459 -0.376,-0.847 -0.855,-0.847h-0.609c-0.398,-1.652 -1.941,-2.878 -3.779,-2.878h-3.336a0.936,0.936 0,0 0,-0.768 0.391,0.918 0.918,0 0,0 -0.216,0.59v1.897h-0.582c-0.447,0 -0.875,0.39 -0.854,0.847 0.02,0.459 0.375,0.847 0.854,0.847h0.582v5.403c0,0.573 0.476,1.06 1.052,1.023 0.513,-0.033 0.92,-0.442 0.92,-0.943L15.409,23.94h2.348c1.838,0 3.374,-1.226 3.776,-2.867h0.612c0.447,0 0.875,-0.39 0.854,-0.848zM17.757,18.28c0.803,0 1.496,0.447 1.822,1.099h-4.17L15.409,18.28h2.348zM17.757,22.16L15.41,22.16v-1.088h4.166a2.03,2.03 0,0 1,-1.818 1.088z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_atm__2" android:pathData="M37,40h-4l0.018,-12H37v12z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_atm__3" android:pathData="M35.375,15.125a1.799,1.799 0,0 1,2.459 0.657,1.2 1.2,0 0,1 -0.44,1.638L32.7,20.13c-0.003,0.003 -0.006,0.004 -0.01,0.006a1.394,1.394 0,0 1,-0.94 0.365h-3.31l-1.06,-2.8h3.599a1.51,1.51 0,0 1,0.223 -0.16l4.173,-2.416z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_atm__4" android:pathData="M35,7.5a3.5,3.5 0,1 1,0 7,3.5 3.5,0 0,1 0,-7z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_atm__5" android:pathData="M37.839,15.714a1.75,1.75 0,0 0,-2.39 -0.64l-1.85,1.075L35,18.799l-2.48,1.43 -0.52,0.22v7.177c0,0.207 0.168,0.375 0.375,0.375h5.45a0.375,0.375 0,0 0,0.375 -0.375l-0.02,-10.025c0,-0.102 -0.08,-0.89 -0.08,-0.89s-0.08,-0.683 -0.261,-0.997z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_cico_cashout_atm__6" android:pathData="M31,41.857A2.857,2.857 0,0 1,33.857 39H37v2.6a0.4,0.4 0,0 1,-0.4 0.4h-5.457a0.143,0.143 0,0 1,-0.143 -0.143z" />
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapper_a" android:layout_width="170.0dp" android:layout_height="wrap_content" android:layout_below="@id/lbl_description" android:layout_centerHorizontal="true">
+        <rSTe01.cXkVN9.usKwO3 android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:id="@id/tvEnterAmount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="Enter Amount" android:fontFamily="@font/hiraya_sans_regular" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="5.0dp" android:paddingEnd="5.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:id="@id/txt_currency" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PHP" android:fontFamily="@font/hiraya_sans_medium" />
+            <rSTe01.ezPNI4.vmhwz6 android:textSize="@null" android:textColor="@color/font_0024" android:gravity="right|center" android:id="@id/txt_amount" android:background="@null" android:layout_width="match_parent" android:layout_height="30.0dp" android:hint="0.00" android:maxLength="9" android:inputType="numberDecimal" android:windowSoftInputMode="stateAlwaysHidden" android:imeOptions="actionDone" android:fontFamily="@font/hiraya_sans_regular" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.q69WT0 android:id="@id/v_amount_line" android:background="@color/bg_0100" android:layout_width="match_parent" android:layout_height="2.0px" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0027" android:layout_gravity="center_horizontal" android:id="@id/tv_amount_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="Maximum of PHP 50,000.00" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+    </rSTe01.cXkVN9.usKwO3>
+</merge>

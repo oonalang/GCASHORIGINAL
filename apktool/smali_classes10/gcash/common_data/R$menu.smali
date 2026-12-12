@@ -1,0 +1,91 @@
+.class public final Lgcash/common_data/R$menu;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lgcash/common_data/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "menu"
+.end annotation
+
+
+# static fields
+.field public static final apx_popup_menu:I = 0x7f100000
+
+.field public static final creative_debugger_displayed_ad_activity_menu:I = 0x7f100002
+
+.field public static final mediation_debugger_activity_menu:I = 0x7f100005
+
+.field public static final menu_action_done:I = 0x7f100007
+
+.field public static final menu_action_info:I = 0x7f100008
+
+.field public static final menu_action_mastercard:I = 0x7f100009
+
+.field public static final menu_action_paynamics:I = 0x7f10000a
+
+.field public static final menu_action_save_image:I = 0x7f10000b
+
+.field public static final menu_buyload_denomination:I = 0x7f10000f
+
+.field public static final menu_buyload_recipient:I = 0x7f100010
+
+.field public static final menu_cashin_bpi_authenticate:I = 0x7f100011
+
+.field public static final menu_change_pin:I = 0x7f100012
+
+.field public static final menu_cinema_list:I = 0x7f100015
+
+.field public static final menu_contact_detail:I = 0x7f100017
+
+.field public static final menu_contacts_selection:I = 0x7f100019
+
+.field public static final menu_dashboard:I = 0x7f10001a
+
+.field public static final menu_generate_qr_code:I = 0x7f10001f
+
+.field public static final menu_gscore_credit:I = 0x7f100022
+
+.field public static final menu_login:I = 0x7f10002a
+
+.field public static final menu_popup:I = 0x7f100030
+
+.field public static final menu_receipt:I = 0x7f100034
+
+.field public static final menu_refresh:I = 0x7f100036
+
+.field public static final menu_scanner_qr_code:I = 0x7f10003b
+
+.field public static final menu_search_cinemas:I = 0x7f10003c
+
+.field public static final menu_send_money_confirmation:I = 0x7f10003d
+
+.field public static final menu_send_money_denomination:I = 0x7f10003e
+
+.field public static final menu_send_money_message:I = 0x7f10003f
+
+.field public static final menu_send_money_recipient:I = 0x7f100040
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

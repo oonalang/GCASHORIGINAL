@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/lLWrapper" android:background="@drawable/bg_card_blue_border" android:paddingLeft="12.0dp" android:paddingTop="15.0dp" android:paddingRight="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:backgroundTint="#fffae4" android:paddingHorizontal="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="horizontal" android:id="@id/llWrapperHeader" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_86480E" android:id="@id/tvNonAvailSpmHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/non_avail_smp_offer_header" android:layout_weight="1.0" android:lineSpacingExtra="4.0sp" android:fontFamily="@font/hiraya_sans_semibold" android:letterSpacing="0.02" />
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_peso_protect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/peso_insurance_icon" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_86480E" android:id="@id/tvNonAvailSpmSubDes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/non_avail_smp_offer_des" android:lineSpacingExtra="4.0sp" android:alpha="0.6" android:fontFamily="@font/hiraya_sans_medium" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0039" android:id="@id/tvNonAvailSpmLinkTex" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:foreground="?android:selectableItemBackground" android:text="@string/non_avail_smp_offer_des_link_text" android:lineSpacingExtra="4.0sp" android:fontFamily="@font/hiraya_sans_regular" />
+</rSTe01.cXkVN9.usKwO3>

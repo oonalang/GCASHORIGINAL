@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="360.0dp" android:width="336.0dp" android:viewportWidth="336.0" android:viewportHeight="360.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$bg_voucher_card__0" android:pathData="M15,0H321A15,15 0,0 1,336 15V167.01C335.83,167 335.67,167 335.5,167C328.04,167 322,172.82 322,180H14C14,172.82 7.96,167 0.5,167C0.33,167 0.17,167 0,167.01V15A15,15 0,0 1,15 0Z" />
+    <path android:fillColor="@drawable/$bg_voucher_card__1" android:pathData="M15,360H321A15,15 0,0 0,336 345V192.99C335.83,193 335.67,193 335.5,193C328.04,193 322,187.18 322,180H14C14,187.18 7.96,193 0.5,193C0.33,193 0.17,193 0,192.99V345A15,15 0,0 0,15 360Z" />
+</vector>

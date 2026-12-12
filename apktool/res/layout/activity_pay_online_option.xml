@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:orientation="vertical" android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.f7WII2 android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/toolbar" layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/toolbar">
+            <rSTe01.cXkVN9.f7WII2 android:id="@id/fragment_ad" android:layout_width="match_parent" android:layout_height="100.0dp">
+                <androidx.viewpager.widget.ViewPager android:id="@id/pagerAd" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+                <com.google.android.material.tabs.TabLayout android:id="@id/tabDots" android:layout_width="wrap_content" android:layout_height="15.0dp" android:layout_marginBottom="15.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:tabBackground="@drawable/tab_selector_ad" app:tabGravity="center" app:tabIndicatorHeight="0.0dp" app:tabMinWidth="0.0dp" />
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_collapse_ad" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="fitXY" android:adjustViewBounds="true" android:layout_centerInParent="true" />
+            </rSTe01.cXkVN9.f7WII2>
+            <rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <rSTe01.cXkVN9.wLlXh5 android:textStyle="bold" android:textColor="@color/bg_0103" android:id="@id/header" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/multiple_ways_to_pay_online" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                    <androidx.cardview.widget.CardView android:id="@id/payGCashContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginEnd="16.0dp" app:cardBackgroundColor="@android:color/white" app:cardCornerRadius="@dimen/cardview_default_radius" app:cardElevation="@dimen/cardview_default_elevation" app:layout_constraintEnd_toStartOf="@id/payGcashCardContainer" app:layout_constraintStart_toStartOf="@id/header" app:layout_constraintTop_toBottomOf="@id/header">
+                        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/payGCash" android:background="?selectableItemBackground" android:padding="6.0dp" android:layout_width="120.0dp" android:layout_height="wrap_content">
+                            <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivPayGCash" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="@color/bg_0103" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pay_with_gcash" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ivPayGCash" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:id="@id/payGcashCardContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginStart="16.0dp" app:cardBackgroundColor="@android:color/white" app:cardCornerRadius="@dimen/cardview_default_radius" app:cardElevation="@dimen/cardview_default_elevation" app:layout_constraintEnd_toEndOf="@id/header" app:layout_constraintStart_toEndOf="@id/payGCashContainer" app:layout_constraintTop_toBottomOf="@id/header">
+                        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/payGCashCard" android:background="?selectableItemBackground" android:padding="6.0dp" android:layout_width="120.0dp" android:layout_height="wrap_content">
+                            <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivPayGCashCard" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="@color/bg_0103" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pay_with_gcash_card" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ivPayGCashCard" />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </androidx.cardview.widget.CardView>
+                    <rSTe01.cXkVN9.q69WT0 android:id="@id/divider1" android:background="@color/bg_s0127" android:layout_width="match_parent" android:layout_height="12.0sp" android:layout_marginTop="16.0dp" app:layout_constraintTop_toBottomOf="@id/payGCashContainer" />
+                    <rSTe01.cXkVN9.bA1To6 android:id="@id/container" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/divider1" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </rSTe01.cXkVN9.tfL8l2>
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.bA1To6>

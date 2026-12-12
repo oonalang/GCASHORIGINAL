@@ -1,0 +1,262 @@
+.class Lgcash/common_presentation/dialog/DialogHelper$f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lgcash/common_presentation/dialog/DialogHelper;->showMessage(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/content/DialogInterface$OnClickListener;Ljava/lang/String;Landroid/content/DialogInterface$OnClickListener;ZLgcash/common_presentation/utility/Command;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic e:Ljava/lang/ref/WeakReference;
+
+.field final synthetic f:Ljava/lang/String;
+
+.field final synthetic g:Ljava/lang/String;
+
+.field final synthetic h:Ljava/lang/String;
+
+.field final synthetic i:Landroid/content/DialogInterface$OnClickListener;
+
+.field final synthetic j:Z
+
+.field final synthetic k:Ljava/lang/String;
+
+.field final synthetic l:Landroid/content/DialogInterface$OnClickListener;
+
+.field final synthetic m:Lgcash/common_presentation/utility/Command;
+
+
+# direct methods
+.method constructor <init>(Ljava/lang/ref/WeakReference;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/content/DialogInterface$OnClickListener;ZLjava/lang/String;Landroid/content/DialogInterface$OnClickListener;Lgcash/common_presentation/utility/Command;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput-object p1, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->e:Ljava/lang/ref/WeakReference;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->f:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    iput-object p3, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->g:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    iput-object p4, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->h:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    iput-object p5, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->i:Landroid/content/DialogInterface$OnClickListener;
+
+    .line 10
+    .line 11
+    iput-boolean p6, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->j:Z
+
+    .line 12
+    .line 13
+    iput-object p7, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->k:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    iput-object p8, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->l:Landroid/content/DialogInterface$OnClickListener;
+
+    .line 16
+    .line 17
+    iput-object p9, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->m:Lgcash/common_presentation/utility/Command;
+
+    .line 18
+    .line 19
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 7
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->e:Ljava/lang/ref/WeakReference;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_2
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    check-cast v0, Landroid/app/Activity;
+
+    .line 10
+    .line 11
+    if-eqz v0, :cond_2
+
+    .line 12
+    .line 13
+    invoke-virtual {v0}, Landroid/app/Activity;->isDestroyed()Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v1
+
+    .line 17
+    if-nez v1, :cond_2
+
+    .line 18
+    .line 19
+    invoke-virtual {v0}, Landroid/app/Activity;->isFinishing()Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v0
+
+    .line 23
+    if-eqz v0, :cond_1
+
+    .line 24
+    .line 25
+    goto :goto_1
+
+    .line 26
+    :cond_1
+    iget-object v0, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->e:Ljava/lang/ref/WeakReference;
+
+    .line 27
+    .line 28
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    move-object v1, v0
+
+    .line 33
+    check-cast v1, Landroid/app/Activity;
+
+    .line 34
+    .line 35
+    iget-object v2, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->f:Ljava/lang/String;
+
+    .line 36
+    .line 37
+    iget-object v3, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->g:Ljava/lang/String;
+
+    .line 38
+    .line 39
+    iget-object v4, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->h:Ljava/lang/String;
+
+    .line 40
+    .line 41
+    iget-object v5, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->i:Landroid/content/DialogInterface$OnClickListener;
+
+    .line 42
+    .line 43
+    iget-boolean v6, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->j:Z
+
+    .line 44
+    .line 45
+    invoke-static/range {v1 .. v6}, Lgcash/common_presentation/dialog/DialogHelper;->a(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/content/DialogInterface$OnClickListener;Z)Landroidx/appcompat/app/AlertDialog$Builder;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object v0
+
+    .line 49
+    iget-object v1, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->k:Ljava/lang/String;
+
+    .line 50
+    .line 51
+    iget-object v2, p0, Lgcash/common_presentation/dialog/DialogHelper$f;->l:Landroid/content/DialogInterface$OnClickListener;
+
+    .line 52
+    .line 53
+    invoke-virtual {v0, v1, v2}, Landroidx/appcompat/app/AlertDialog$Builder;->setNegativeButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroidx/appcompat/app/AlertDialog$Builder;
+
+    .line 54
+    .line 55
+    .line 56
+    new-instance v1, Lgcash/common_presentation/dialog/DialogHelper$f$a;
+
+    .line 57
+    .line 58
+    invoke-direct {v1, p0}, Lgcash/common_presentation/dialog/DialogHelper$f$a;-><init>(Lgcash/common_presentation/dialog/DialogHelper$f;)V
+
+    .line 59
+    .line 60
+    .line 61
+    invoke-virtual {v0, v1}, Landroidx/appcompat/app/AlertDialog$Builder;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)Landroidx/appcompat/app/AlertDialog$Builder;
+
+    .line 62
+    .line 63
+    .line 64
+    invoke-virtual {v0}, Landroidx/appcompat/app/AlertDialog$Builder;->create()Landroidx/appcompat/app/AlertDialog;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object v0
+
+    .line 68
+    invoke-virtual {v0}, Landroid/app/Dialog;->show()V
+
+    .line 69
+    .line 70
+    .line 71
+    :cond_2
+    :goto_1
+    return-void
+.end method

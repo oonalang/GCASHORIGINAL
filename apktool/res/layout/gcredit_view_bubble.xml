@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:id="@id/pointer_top" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_12sdp" android:layout_marginBottom="-1.0dp" android:src="@drawable/gcredit_ic_pointer_up" android:importantForAccessibility="no" />
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/bubble_content" android:background="@drawable/gcredit_showcase_bubble_background" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/_16sdp" android:layout_marginRight="@dimen/_16sdp" android:layout_marginHorizontal="@dimen/_16sdp">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Large" android:textColor="?android:textColorPrimary" android:id="@id/header" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="bottom" android:id="@id/close" android:padding="4.0dp" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@null" android:contentDescription="@string/gcredit_content_desc_close" android:backgroundTint="#bcc0bf" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0sp" android:textColor="#444" android:id="@id/message" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:id="@id/pointer_bottom" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-1.0dp" android:src="@drawable/gcredit_ic_pointer_down" android:importantForAccessibility="no" />
+</rSTe01.cXkVN9.usKwO3>

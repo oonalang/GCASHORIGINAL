@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_valid_ids" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0dp" android:textColor="@color/font_0A2757" android:id="@id/dot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="12.0dp" app:layout_constraintBottom_toBottomOf="@id/tv_valid_id_name" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/tv_valid_id_name" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0dp" android:textColor="@color/font_0A2757" android:id="@id/tv_valid_id_name" android:paddingTop="3.0dp" android:paddingBottom="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="10.0dp" app:layout_constraintStart_toEndOf="@id/dot" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

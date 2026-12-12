@@ -1,0 +1,111 @@
+syntax = "proto3";
+
+package unified_analytics.ingest.v1;
+option go_package = "./;unified_analytics_ingest_v1";
+option java_package = "com.contentsquare.proto.unifiedanalytics.ingest.v1";
+option java_outer_classname = "UnifiedAnalyticsEnvelopeProtos";
+
+import "google/protobuf/timestamp.proto";
+import "google/protobuf/empty.proto";
+import "unified_analytics_common.proto";
+import "unified_analytics_context.proto";
+import "unified_analytics_events.proto";
+
+// Per-event construction info.
+message EventInfo {
+  EventIdentifier id = 1;
+  google.protobuf.Timestamp time = 2;
+  google.protobuf.Timestamp system_uptime = 3; // since device boot
+  optional LibraryInfo source_library = 4;     // library that produced the event
+}
+
+// Per-event header
+message EventHeader {
+  EventInfo event_info = 1;
+  ContextInfo context_info = 2;
+  optional ScreenviewInfo screenview_info = 3;
+
+  // Previously session_info, user_info, environment_info, base_library, application_info, and
+  // device_info. Removed at the request of DT since these are included in the batch header.
+  reserved 4 to 9;
+}
+
+// Batch-level header, minimal for routing.
+message BatchHeader {
+  reserved 1; // EventInfo is per-event.
+  reserved 2; // ContextInfo may vary per-event.
+
+  optional ScreenviewInfo batch_screenview_info = 3;
+  SessionInfo session_info = 4;
+  UserInfo user_info = 5;
+  EnvironmentInfo environment_info = 6;
+  LibraryInfo base_library = 7;
+  ApplicationInfo application_info = 8;
+  DeviceInfo device_info = 9;
+
+  reserved 10 to 19;
+
+  string batch_identifier = 20;
+  google.protobuf.Timestamp batch_send_time = 21;
+  repeated int32 event_types = 22;
+}
+
+// Field numbers match the spec's event ids where possible.
+message Event {
+  oneof kind {
+    // 001 / 002 / 024 / 100 - empty payload events
+    google.protobuf.Empty app_show = 1;            // 001
+    google.protobuf.Empty app_hide = 2;            // 002
+    ScreenviewStartEvent screenview_start = 4;     // 004
+    ScreenResizeEvent screen_resize = 5;           // 005
+    TapEvent tap = 6;                              // 006
+    LongPressEvent long_press = 8;                 // 008
+    SwipeEvent slow_swipe = 9;                     // 009
+    SwipeEvent fast_swipe = 10;                    // 010
+    TransactionEvent transaction = 16;             // 016
+    // 017 crash reserved (binary payload; future use)
+    DynamicVariableEvent dynamic_variable = 18;    // 018
+    NetworkRequestMetric network_request_metric = 21; // 021
+    UserIdentifierEvent user_identifier = 22;      // 022
+    ScrollEvent scroll = 23;                       // 023
+    google.protobuf.Empty screenview_end = 24;     // 024
+    CustomErrorEvent custom_error = 25;            // 025
+    CodeBasedErrorEvent javascript_error = 26;     // 026
+    TriggerReplayEvent replay_triggered_for_session = 28; // 028
+    TriggerReplayEvent replay_triggered_for_screen = 29;  // 029
+    ContainerAppearedEvent activity_appeared = 30;        // 030
+    ContainerAppearedEvent view_controller_appeared = 31; // 031
+    CustomEvent custom_event = 32;                 // 032
+    InteractionEvent touch = 33;                   // 033
+    InteractionEvent value_change = 34;            // 034
+    InteractionEvent scroll_view_page = 35;        // 035
+    AppVersionChangeEvent app_version_change = 36; // 036
+    VisibleComponentTransitionEvent visible_component_transition = 37; // 037
+    NotificationInteraction notification_interaction = 38; // 038
+    InteractionEvent submit = 39;                  // 039
+    InteractionEvent click = 40;                   // 040
+
+    // 100 - session_start
+    google.protobuf.Empty session_start = 100;     // 100
+  }
+
+  // Keep 17 free for future crash payload.
+  reserved 17;
+
+  // Per-event header (self-contained events).
+  EventHeader header = 1001;
+}
+
+// A batch of events.
+message EventBatch {
+  BatchHeader header = 1;
+  repeated Event events = 2;
+}
+
+message EventBatch_HeaderOnly {
+  BatchHeader header = 1;
+}
+
+message EventBatch_EventsOnly {
+  repeated Event events = 2;
+}

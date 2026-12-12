@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar_old" />
+        <rSTe01.cXkVN9.f7WII2 android:background="@color/font_0002" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.tfL8l2 android:paddingBottom="10.0dp" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:layout_above="@id/btn_confirm">
+                <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <rSTe01.cXkVN9.f7WII2 android:id="@id/wrapper_a" android:background="@color/bg_0093" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivHolder" android:background="@drawable/bg_circle_white" android:padding="5.0dp" android:layout_width="90.0dp" android:layout_height="90.0dp" android:layout_marginTop="20.0dp" android:layout_centerHorizontal="true" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="#fff" android:gravity="center" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Confirmation" android:layout_below="@id/ivHolder" android:layout_centerHorizontal="true" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" />
+                    </rSTe01.cXkVN9.f7WII2>
+                    <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:paddingLeft="@dimen/padding_regular" android:paddingRight="@dimen/padding_regular" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp">
+                        <rSTe01.cXkVN9.wLlXh5 android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="You are about to deposit" android:fontFamily="@font/hiraya_sans_regular" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:gravity="center_horizontal" android:id="@id/tvAmount" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_medium" />
+                        <rSTe01.cXkVN9.wLlXh5 android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="to your GSave account using your GCash" android:fontFamily="@font/hiraya_sans_regular" />
+                    </rSTe01.cXkVN9.usKwO3>
+                    <include android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" layout="@layout/layout_confirmation_notes" />
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.tfL8l2>
+            <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:layout_gravity="center" android:id="@id/btn_confirm" android:paddingTop="@dimen/btn_01_padding_top" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="20.0dp" android:text="CONFIRM" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:onClick="onClick" style="@style/GCashBlueButton2" />
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

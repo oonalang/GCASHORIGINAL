@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:orientation="vertical" android:background="@color/header_blue" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include android:id="@id/customer_referral_select_contact_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentStart="true" layout="@layout/inc_select_contact" />
+            <include android:id="@id/added_contact_list_layout" android:layout_width="match_parent" android:layout_height="250.0dp" android:layout_marginLeft="40.0dp" android:layout_marginTop="40.0dp" android:layout_marginRight="40.0dp" android:layout_below="@id/customer_referral_select_contact_layout" layout="@layout/inc_added_referral_contact_list_layout" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textStyle="bold" android:textColor="@color/font_0002" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/customer_referral_send_sms_next_button" android:background="@drawable/bg_0004" android:paddingLeft="@dimen/btn_01_padding_left" android:paddingTop="@dimen/btn_01_padding_top" android:paddingRight="@dimen/btn_01_padding_right" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="15.0dp" android:text="NEXT" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_medium" />
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

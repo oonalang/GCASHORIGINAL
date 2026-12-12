@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:background="@color/bg_0009" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="20.0dp" android:layout_marginBottom="10.0dp" android:layout_weight="1.0" android:layout_below="@id/toolbar">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapperRegistration" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/ic_support_ticket_grey" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textStyle="italic" android:gravity="center" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="40.0dp" android:text="Please confirm your e-mail address below. We will get in touch with you through here if we need more information." android:fontFamily="@font/hiraya_sans_regular" />
+                    <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:background="@color/bg_0009" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_weight="100.0">
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:gravity="start|center" android:layout_gravity="center_vertical" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Email Address" android:layout_weight="35.0" android:fontFamily="@font/hiraya_sans_medium" />
+                        <rSTe01.ezPNI4.vmhwz6 android:textSize="@null" android:textColor="@color/font_0024" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/txt_email" android:background="@null" android:layout_width="0.0dp" android:layout_height="30.0dp" android:hint="Email Address" android:maxLines="1" android:ems="10" android:layout_weight="55.0" android:inputType="text" android:imeOptions="actionDone" android:fontFamily="@font/hiraya_sans_regular" />
+                        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_vertical" android:id="@id/ivEdit" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="0.0dp" android:layout_height="26.0dp" android:src="@drawable/ic_gmovies_email_edit" android:layout_weight="10.0" />
+                    </rSTe01.cXkVN9.usKwO3>
+                    <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.tfL8l2>
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:id="@id/btn_next" android:background="@drawable/bg_0004" android:paddingLeft="@dimen/btn_01_padding_left" android:paddingTop="@dimen/btn_01_padding_top" android:paddingRight="@dimen/btn_01_padding_right" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="15.0dp" android:text="NEXT" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_medium" />
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

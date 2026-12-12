@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/wrapper_send_money_confirmation" android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.f7WII2 android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:layout_above="@id/btn_submit">
+                <rSTe01.cXkVN9.f7WII2 android:paddingTop="30.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <include layout="@layout/inc_type_amount_0001" />
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:id="@id/lbl_description_b" android:paddingLeft="15.0dp" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:text="MY BPI ACCOUNTS" android:layout_below="@id/wrapper_a" android:fontFamily="@font/hiraya_sans_regular" />
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/lbl_description_b">
+                        <include android:layout_width="match_parent" android:layout_height="1.0dp" layout="@layout/inc_hr_0001" />
+                        <ListView android:id="@id/list" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:choiceMode="singleChoice" android:nestedScrollingEnabled="false" />
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.f7WII2>
+            </androidx.core.widget.NestedScrollView>
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:layout_gravity="center" android:id="@id/btn_submit" android:background="@drawable/bg_0004" android:paddingLeft="@dimen/btn_01_padding_left" android:paddingTop="@dimen/btn_01_padding_top" android:paddingRight="@dimen/btn_01_padding_right" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="@dimen/padding_regular" android:text="NEXT" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_medium" />
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

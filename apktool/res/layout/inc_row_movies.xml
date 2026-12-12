@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivMovieImg" android:background="@color/bg_0002" android:layout_width="wrap_content" android:layout_height="245.0dp" android:src="@drawable/ic_movie_placeholder" android:scaleType="fitXY" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tvMovieTitle" android:layout_width="wrap_content" android:layout_height="35.0dp" android:hint="Movie Title" android:fontFamily="@font/hiraya_sans_regular" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/btnBuyTicket" android:background="@drawable/bg_0004" android:paddingTop="@dimen/btn_01_padding_bottom" android:paddingBottom="@dimen/btn_01_padding_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:text="BOOK MOVIE" android:fontFamily="@font/hiraya_sans_medium" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

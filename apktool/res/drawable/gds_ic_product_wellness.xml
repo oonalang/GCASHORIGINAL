@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#00c2ff" android:pathData="M28,7a1,1 0,0 1,1 -1h2a1,1 0,0 1,1 1v9a1,1 0,0 1,-1 1h-2a1,1 0,0 1,-1 -1V7Z" />
+    <path android:fillColor="#002cca" android:pathData="M37,6a1,1 0,1 1,0 2H22.038c-1.046,0 -1.432,0.307 -1.635,0.614 -0.268,0.409 -0.403,1.1 -0.403,2.198v1.177a1,1 0,0 1,-2 0v-1.177c0,-1.143 0.115,-2.36 0.731,-3.296C19.414,6.478 20.547,6 22.038,6H37Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_wellness__0" android:pathData="M22,14a2,2 0,0 1,2 -2h12a2,2 0,0 1,2 2v26a2,2 0,0 1,-2 2H24a2,2 0,0 1,-2 -2V14Z" />
+    <path android:fillColor="#007fff" android:pathData="M32,16.2a0.8,0.8 0,0 1,-0.8 0.8h-2.4a0.8,0.8 0,0 1,-0.8 -0.8V12h4v4.2Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_wellness__1" android:pathData="M22,21h16v14H22z" android:strokeAlpha="0.7" android:fillAlpha="0.7" />
+    <path android:fillColor="@drawable/$gds_ic_product_wellness__2" android:pathData="M20.875,33.535c0,3.85 -2.066,5.403 -4.615,5.403 -2.55,0 -4.616,-1.554 -4.616,-5.403 0,-3.849 3.873,-8.535 4.616,-8.535 0.743,0 4.615,4.686 4.615,8.535Z" />
+    <path android:fillColor="#c4acfd" android:pathData="M21.148,36.93c-2.783,2.783 -5.401,2.413 -7.244,0.57s-2.213,-4.46 0.57,-7.244c2.782,-2.783 8.97,-3.371 9.508,-2.834 0.537,0.537 -0.052,6.726 -2.834,9.508Z" android:strokeAlpha="0.79" android:fillAlpha="0.79" />
+    <path android:fillColor="@drawable/$gds_ic_product_wellness__3" android:pathData="M21.148,36.93c-2.783,2.783 -5.401,2.413 -7.244,0.57s-2.213,-4.46 0.57,-7.244c2.782,-2.783 8.97,-3.371 9.508,-2.834 0.537,0.537 -0.052,6.726 -2.834,9.508Z" android:strokeAlpha="0.79" android:fillAlpha="0.79" />
+    <path android:fillColor="@drawable/$gds_ic_product_wellness__4" android:pathData="M17.846,30.22c2.782,2.783 2.412,5.4 0.569,7.244 -1.843,1.843 -4.46,2.213 -7.244,-0.57 -2.783,-2.783 -3.371,-8.971 -2.834,-9.508 0.537,-0.538 6.726,0.05 9.509,2.834Z" android:strokeAlpha="0.79" android:fillAlpha="0.79" />
+</vector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:id="@id/cvFootnote" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/extra_large_28" android:layout_marginRight="@dimen/extra_large_28" android:layout_marginHorizontal="@dimen/extra_large_28" app:cardBackgroundColor="@color/bg_FFFAE4" app:cardCornerRadius="@dimen/extra_small" app:cardElevation="0.0dp" app:layout_constraintBottom_toBottomOf="parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/small_medium" android:textColor="@color/font_86480E" android:id="@id/tvFootnote" android:paddingLeft="@dimen/extra_large" android:paddingTop="@dimen/small_medium" android:paddingRight="@dimen/extra_large" android:paddingBottom="@dimen/small_medium" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/seedbox_subscription_confirm" android:lineSpacingExtra="@dimen/medium_small" android:fontFamily="@font/hiraya_sans_medium" android:paddingHorizontal="@dimen/extra_large" android:paddingVertical="@dimen/small_medium" />
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.f7WII2 android:background="@drawable/bg_0019" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+        <rSTe01.cXkVN9.f7WII2 android:id="@id/wrapper_referral" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:id="@id/registration_referral_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/registration_referral_text" android:fontFamily="@font/hiraya_sans_medium" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="(Don't worry, this is optional)" android:layout_below="@id/registration_referral_text" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivShowReferral" android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/ic_arrow_down_2" android:layout_centerVertical="true" android:layout_marginEnd="20.0dp" android:layout_alignParentEnd="true" />
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivLessReferral" android:visibility="gone" android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/ic_arrow_up_2" android:layout_centerVertical="true" android:layout_marginEnd="20.0dp" android:layout_alignParentEnd="true" />
+        </rSTe01.cXkVN9.f7WII2>
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapperReferralField" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/wrapper_referral">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0040" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Referral Code" android:fontFamily="@font/hiraya_sans_regular" />
+            <androidx.appcompat.widget.AppCompatEditText android:textSize="@null" android:id="@id/tvReferralCode" android:layout_width="250.0dp" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:hint="Enter your code" android:maxLines="1" android:singleLine="true" android:maxLength="6" android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890" android:inputType="textFilter|textNoSuggestions" android:fontFamily="@font/hiraya_sans_regular" app:backgroundTint="@color/bg_0002" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+</merge>

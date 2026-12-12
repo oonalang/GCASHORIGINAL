@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:background="@android:color/background_light" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0028" android:id="@id/key" android:visibility="visible" android:layout_width="120.0dp" android:layout_height="wrap_content" android:text="Label" android:fontFamily="@font/hiraya_sans_regular" />
+    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_0020" android:id="@id/value" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Value" android:fontFamily="@font/hiraya_sans_regular" />
+</rSTe01.cXkVN9.usKwO3>

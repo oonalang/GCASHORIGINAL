@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/GCashFont.Headline.Block" android:textSize="@dimen/font_15sp" android:textColor="@color/font_6780A9" android:id="@id/item_ch_rv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="8.0dp" android:fontFamily="@font/hiraya_sans_semibold" />
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/GCashFontSecondary.SemiBold" android:textSize="18.0sp" android:textColor="@color/font_0A2757" android:id="@id/item_ch_rv_value" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_medium" app:lineHeight="14.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+</androidx.constraintlayout.widget.ConstraintLayout>

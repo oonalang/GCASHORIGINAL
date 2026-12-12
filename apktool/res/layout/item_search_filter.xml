@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_contact_search_filter" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_search_filter_items" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_search_filter_selected" android:visibility="invisible" android:layout_width="21.0dp" android:layout_height="21.0dp" android:src="@null" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0sp" android:textColor="@color/font_0099" android:id="@id/tv_search_filter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_all_contacts" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="10.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/iv_search_filter_selected" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <rSTe01.cXkVN9.q69WT0 android:background="@color/bg_0096" android:layout_width="match_parent" android:layout_height="1.0dp" app:layout_constraintBottom_toBottomOf="@id/cl_search_filter_items" />
+</androidx.constraintlayout.widget.ConstraintLayout>

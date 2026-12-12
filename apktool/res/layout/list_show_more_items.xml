@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapperService" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp">
+        <rSTe01.cXkVN9.f7WII2 android:layout_gravity="center" android:id="@id/wrapperServiceItem" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0dp" android:textColor="@color/font_0024" android:gravity="center_horizontal" android:id="@id/tvItemLabel" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="3.0dp" android:lines="2" android:layout_below="@id/frame" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="2.0dp" android:layout_marginEnd="2.0dp" />
+            <rSTe01.cXkVN9.f7WII2 android:id="@id/frame" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:layout_centerHorizontal="true">
+                <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center" android:id="@id/ivItemLogo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_paybills_transportation" android:adjustViewBounds="true" />
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivItemAdd" android:visibility="gone" android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/ic_add_service" android:layout_alignEnd="@id/ivItemLogo" />
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivItemLess" android:visibility="gone" android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/ic_less_service" android:layout_alignEnd="@id/ivItemLogo" />
+            </rSTe01.cXkVN9.f7WII2>
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/badge" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="12.0dp" android:layout_marginTop="3.0dp" android:src="@drawable/ic_red_badge_new_font" android:layout_marginEnd="-5.0dp" android:layout_alignEnd="@id/frame" />
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.usKwO3>

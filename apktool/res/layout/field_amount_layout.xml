@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/llRecipientAmount" android:background="@color/bg_0009" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="24.0dp" android:paddingEnd="24.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Base" android:textColor="@color/font_0099" android:id="@id/tvRecipientAmountTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:text="@string/title_amount" android:layout_centerVertical="true" android:alpha="0.8" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/llRecipientAmountField" android:background="@drawable/bg_input_field_default" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.usKwO3 android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Large.Light" android:textColor="@color/font_0a2757" android:id="@id/tvCurrency" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PHP" />
+                    <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center" android:id="@id/ivRecipientCurrencySign" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_peso_sign_new" />
+                    <gcash.common_presentation.custom.LongClickHandledEditText android:textAppearance="@style/Primary.Label.Base.Light" android:textColor="@color/font_0099" android:ellipsize="end" android:layout_gravity="center" android:id="@id/txtRecipientAmount" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="0.00" android:maxLines="1" android:completionThreshold="1" android:dropDownSelector="@android:color/white" android:inputType="numberDecimal" android:imeOptions="actionDone" android:layout_marginStart="10.0dp" />
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Secondary.Bold.Caption" android:id="@id/tvRecipientAmountError" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:lineSpacingExtra="4.0sp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Secondary.Bold.Caption" android:textColor="@color/font_0102" android:id="@id/tvBalanceCredit" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:baselineAligned="false" />
+    </rSTe01.cXkVN9.usKwO3>
+</merge>

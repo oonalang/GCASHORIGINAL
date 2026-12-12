@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/picture_view" android:background="@color/bg_0010" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_above="@id/wrapper_tools" />
+            <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/video_indicator" android:background="@color/bg_0026" android:padding="5.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/audio_indicator" android:background="@color/bg_0026" android:padding="5.0dp" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/wrapper_tools">
+                <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_vertical" android:layout_width="match_parent" android:layout_height="130.0dp" android:src="@null" />
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.f7WII2 android:gravity="center" android:id="@id/wrapper_tools" android:background="@color/font_0035" android:padding="@dimen/padding_regular" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0025" android:gravity="center" android:id="@id/txt_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="15.0dp" android:fontFamily="@font/hiraya_sans_regular" />
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_retake" android:padding="@dimen/padding_regular" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_retake" android:layout_below="@id/txt_info" android:layout_marginStart="20.0dp" android:layout_alignParentStart="true" />
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_confirm" android:padding="@dimen/padding_regular" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_check_preview" android:layout_below="@id/txt_info" android:layout_marginEnd="20.0dp" android:layout_alignParentEnd="true" />
+            </rSTe01.cXkVN9.f7WII2>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:id="@id/rlTopic" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0041" android:ellipsize="end" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_centerVertical="true" android:textAllCaps="false" android:fontFamily="@font/hiraya_sans_regular" android:layout_alignParentStart="true" />
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivChevron" android:visibility="invisible" android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/ic_chevron_gray" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</rSTe01.cXkVN9.f7WII2>

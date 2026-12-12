@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_entertainment__0" android:pathData="M6,11a2,2 0,0 1,2 -2h32a2,2 0,0 1,2 2v26a2,2 0,0 1,-2 2H8a2,2 0,0 1,-2 -2V11z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_entertainment__1" android:pathData="M23.402,20.211a0.667,0.667 0,0 1,1.196 0l1.598,3.239a0.666,0.666 0,0 0,0.502 0.364l3.574,0.52c0.547,0.08 0.765,0.751 0.37,1.137l-2.587,2.52a0.667,0.667 0,0 0,-0.192 0.59l0.61,3.56a0.667,0.667 0,0 1,-0.966 0.703l-3.197,-1.68a0.667,0.667 0,0 0,-0.62 0l-3.197,1.68a0.667,0.667 0,0 1,-0.967 -0.703l0.61,-3.56a0.667,0.667 0,0 0,-0.191 -0.59l-2.586,-2.52a0.667,0.667 0,0 1,0.37 -1.137l3.573,-0.52a0.666,0.666 0,0 0,0.502 -0.364l1.598,-3.239z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_entertainment__2" android:pathData="M6,11a2,2 0,0 1,2 -2h32a2,2 0,0 1,2 2v5H6v-5z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_entertainment__3" android:pathData="M12.798,15.997H7.744l7.7,-7h5.054l-7.7,7z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_entertainment__4" android:pathData="M23.298,15.997h-5.054l7.7,-7h5.054l-7.7,7z" />
+    <path android:fillColor="@drawable/$gds_ic_feature_lending_entertainment__5" android:pathData="M40,8.997c0.297,0 0.578,0.067 0.831,0.183l-6.816,6.817h-4.809l7,-7H40z" />
+</vector>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.Toolbar android:gravity="center" android:layout_gravity="top" android:id="@id/toolbar" android:background="?colorPrimaryDark" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:titleTextAppearance="@style/GcToolbar"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0096" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GCash Partners" android:lineSpacingExtra="6.0sp" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="10.0dp" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Manage the marketing communications and offers you will receive from our partners." android:lineSpacingExtra="2.0sp" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="10.0dp" />
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.usKwO3 android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true">
+                    <rSTe01.cXkVN9.bA1To6 android:id="@id/wrapperPartner" android:background="@color/bg_0108" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </rSTe01.cXkVN9.tfL8l2>
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.wLlXh5 android:enabled="false" android:textSize="@null" android:textColor="@color/griver_white" android:gravity="center" android:layout_gravity="center" android:id="@id/btn_update" android:background="@drawable/bg_button_blue" android:paddingTop="@dimen/btn_01_padding_top" android:paddingBottom="@dimen/btn_01_padding_bottom" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_marginBottom="15.0dp" android:text="UPDATE" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

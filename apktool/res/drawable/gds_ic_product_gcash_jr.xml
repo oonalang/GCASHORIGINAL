@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="40.0dp" android:width="40.0dp" android:viewportWidth="40.0" android:viewportHeight="40.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_product_gcash_jr__0" android:pathData="M33.432,19.668c-0.224,-7.143 -6.2,-12.95 -13.433,-12.95s-13.21,5.807 -13.433,12.95h-0.007v0.615c0,0.992 0.803,1.796 1.794,1.796h23.29c0.992,0 1.796,-0.804 1.796,-1.796v-0.615h-0.008Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gcash_jr__1" android:pathData="M6.419,20.01h4.33c0.794,0 1.437,0.518 1.437,1.157v5.303c0,0.64 -0.644,1.157 -1.437,1.157H7.67c-0.69,0 -1.284,-0.395 -1.413,-0.941l-1.252,-5.302c-0.168,-0.713 0.511,-1.374 1.413,-1.374Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gcash_jr__2" android:pathData="M33.6,20.01h-4.33c-0.794,0 -1.438,0.518 -1.438,1.157v5.303c0,0.64 0.644,1.157 1.438,1.157h3.078c0.69,0 1.283,-0.395 1.412,-0.941l1.252,-5.302c0.169,-0.713 -0.51,-1.374 -1.412,-1.374Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gcash_jr__3" android:pathData="M11,14h18v9.798C29,28.877 24.967,33 20,33s-9,-4.123 -9,-9.202V14Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gcash_jr__4" android:pathData="M11,20.03c0.675,0.094 1.188,0.569 1.188,1.139v5.303c0,0.348 -0.192,0.66 -0.495,0.872A9.342,9.342 0,0 1,11 23.8v-3.77Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gcash_jr__5" android:pathData="M29,23.8a9.34,9.34 0,0 1,-0.69 3.53c-0.291,-0.212 -0.476,-0.517 -0.476,-0.858v-5.303c0,-0.564 0.502,-1.035 1.166,-1.137V23.8Z" />
+    <path android:fillColor="#007cff" android:pathData="M17,24a1,1 0,1 0,0 -2,1 1,0 0,0 0,2ZM23,24a1,1 0,1 0,0 -2,1 1,0 0,0 0,2ZM21.967,25.5a0.5,0.5 0,0 1,0.5 0.5c0,1.26 -1.145,2.191 -2.41,2.191 -1.264,0 -2.402,-0.926 -2.409,-2.18a0.5,0.5 0,0 1,1 -0.005c0.004,0.595 0.58,1.185 1.41,1.185s1.409,-0.594 1.409,-1.191a0.5,0.5 0,0 1,0.5 -0.5Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gcash_jr__6" android:pathData="M22.249,18.09c0.317,0.173 1.019,0.895 1.392,1.638 0.111,0.22 0.324,0.356 0.554,0.356h6.501c0.368,0 0.659,-0.342 0.632,-0.744 -0.392,-5.855 -5.366,-10.55 -11.358,-10.55 -5.993,0 -10.967,4.695 -11.359,10.55 -0.027,0.402 0.264,0.744 0.632,0.744H21.3c0.314,0 0.58,-0.252 0.626,-0.593l0.18,-1.336c0.01,-0.075 0.082,-0.098 0.144,-0.065Z" />
+</vector>

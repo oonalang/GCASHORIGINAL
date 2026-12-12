@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_root" android:background="@drawable/griver_audio_record_bg" android:layout_width="112.0dp" android:layout_height="112.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="58.0dp" android:layout_marginTop="17.0dp">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_mic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_marginEnd="6.0dp" />
+        <com.alibaba.griver.media.recorder.widget.RecordVolumeView android:id="@id/rv_volume" android:layout_width="18.0dp" android:layout_height="30.0dp" app:lineColor="@color/griver_audio_record_volume_normal" app:lineHeight="2.0dp" app:lineRadius="6.0dp" app:maxLines="7" app:startLineWidth="8.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="11.0sp" android:textColor="@color/griver_core_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/griver_audio_recording" />
+</rSTe01.cXkVN9.usKwO3>

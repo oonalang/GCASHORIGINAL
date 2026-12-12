@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/cl_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <gcash.common_presentation.custom.CustomToolbar android:id="@id/toolbar" android:tag="Terms and Conditions" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/terms_conditions" app:layout_constraintTop_toTopOf="parent" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:paddingTop="@dimen/_5sdp" android:paddingBottom="@dimen/_15sdp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/_10sdp" android:paddingEnd="@dimen/_10sdp">
+                    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_1972f9" android:gravity="center" android:layout_gravity="center" android:padding="@dimen/_10sdp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/message_terms_and_condition" android:fontFamily="@font/hiraya_sans_semibold" android:lineHeight="20.0dp" />
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/pp_terms_wrapper" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp" />
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.tfL8l2>
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

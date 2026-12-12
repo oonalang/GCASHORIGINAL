@@ -1,0 +1,91 @@
+syntax = "proto3";
+package state_proto.v1;
+option java_package = "com.contentsquare.proto.state.v1";
+
+import "remote-config.proto";
+import "google/protobuf/timestamp.proto";
+
+message Value {
+    // A string-encoded value.
+    string string = 1;
+}
+
+message SdkState {
+    enum ConsentType {
+        // Consent has not been explicitly set and will be determined based on
+        // project config.
+        CONFIGURATION_BASED = 0;
+
+        // The developer has called `Contentsquare.optOut()`
+        EXPLICIT_OPT_OUT = 1;
+
+        // The developer has called `Contentsquare.optIn()`
+        EXPLICIT_OPT_IN = 2;
+    }
+
+    // The current consent state.
+    ConsentType consent_type = 1;
+
+    // The marketing version of the app that was observed when last starting the
+    // SDK.
+    optional string last_observed_app_version = 2;
+
+    // The build identifier of the app that was observed when last starting the
+    // SDK.
+    optional string last_observed_app_build_number = 3;
+
+    // The current device's sample value for DXA.
+    //
+    // This value is between 0 and 1.  If less than
+    // `config.projectConfigs.projectConfig.sample`, the user is within the sample
+    // group.
+    double dxa_sample_value = 4;
+
+    // The remote configuration to apply.
+    state_proto.v1.RemoteConfiguration remote_configuration = 5;
+    state_proto.v1.ConfigMetadata config_metadata = 8;
+
+    optional SdkUser user = 6;
+
+    map<string, Value> custom_event_properties = 7;
+
+    message InAppFeatures {
+        optional string activation_key = 2;
+        optional string user_id = 3;
+        bool force_tracking = 4;
+        bool override_feature_flags = 5;
+        repeated string enabled_feature_flags = 6;
+    }
+
+    optional InAppFeatures in_app_features = 9;
+    bool previously_activated_in_app_features = 10;
+}
+
+message SdkUser {
+    optional string visitor_id = 1;
+    int64 javascript_compatible_user_id = 2;
+    optional string identity = 3;
+    optional int64 dxa_project_id = 4;
+    optional int64 pa_environment_id = 5;
+    
+    reserved 6; // is_pa_manually_initialized has been removed.
+
+    google.protobuf.Timestamp user_expiration_date = 7;
+
+    optional SdkSession session = 8;
+
+    int64 session_count = 9;
+}
+
+message SdkSession {
+    int64 session_number = 1;
+    int64 session_id = 2;
+    google.protobuf.Timestamp time = 3;
+    int64 unattributed_pageview_id = 4;
+
+    int64 screen_count = 5;
+    optional google.protobuf.Timestamp last_screen_view_date = 6;
+
+    google.protobuf.Timestamp expiration_date = 7;
+    optional google.protobuf.Timestamp last_event_date = 8;
+}

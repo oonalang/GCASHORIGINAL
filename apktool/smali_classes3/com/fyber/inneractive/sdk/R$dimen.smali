@@ -1,0 +1,161 @@
+.class public final Lcom/fyber/inneractive/sdk/R$dimen;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/fyber/inneractive/sdk/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "dimen"
+.end annotation
+
+
+# static fields
+.field public static final compat_button_inset_horizontal_material:I = 0x7f070311
+
+.field public static final compat_button_inset_vertical_material:I = 0x7f070312
+
+.field public static final compat_button_padding_horizontal_material:I = 0x7f070313
+
+.field public static final compat_button_padding_vertical_material:I = 0x7f070314
+
+.field public static final compat_control_corner_material:I = 0x7f070315
+
+.field public static final compat_notification_large_icon_max_height:I = 0x7f070316
+
+.field public static final compat_notification_large_icon_max_width:I = 0x7f070317
+
+.field public static final ia_bg_corner_radius:I = 0x7f0705bb
+
+.field public static final ia_button_padding_lateral:I = 0x7f0705bc
+
+.field public static final ia_endcard_button_margin_bottom:I = 0x7f0705bd
+
+.field public static final ia_endcard_button_padding_vertical:I = 0x7f0705be
+
+.field public static final ia_endcard_overlay_button_height_large:I = 0x7f0705bf
+
+.field public static final ia_endcard_overlay_button_height_medium:I = 0x7f0705c0
+
+.field public static final ia_endcard_overlay_button_width_large:I = 0x7f0705c1
+
+.field public static final ia_endcard_overlay_button_width_medium:I = 0x7f0705c2
+
+.field public static final ia_identifier_image_height:I = 0x7f0705c3
+
+.field public static final ia_identifier_image_width:I = 0x7f0705c4
+
+.field public static final ia_identifier_layout_height:I = 0x7f0705c5
+
+.field public static final ia_identifier_layout_width:I = 0x7f0705c6
+
+.field public static final ia_identifier_overlay_margin_bottom:I = 0x7f0705c7
+
+.field public static final ia_identifier_overlay_margin_left:I = 0x7f0705c8
+
+.field public static final ia_identifier_padding:I = 0x7f0705c9
+
+.field public static final ia_identifier_text_height:I = 0x7f0705ca
+
+.field public static final ia_identifier_text_text_size:I = 0x7f0705cb
+
+.field public static final ia_identifier_text_width:I = 0x7f0705cc
+
+.field public static final ia_image_control_padding:I = 0x7f0705cd
+
+.field public static final ia_image_control_size:I = 0x7f0705ce
+
+.field public static final ia_inner_drawable_padding:I = 0x7f0705cf
+
+.field public static final ia_overlay_control_margin:I = 0x7f0705d0
+
+.field public static final ia_overlay_stroke_width:I = 0x7f0705d1
+
+.field public static final ia_play_button_size:I = 0x7f0705d2
+
+.field public static final ia_progress_bar_height:I = 0x7f0705d3
+
+.field public static final ia_round_control_padding:I = 0x7f0705d4
+
+.field public static final ia_round_control_size:I = 0x7f0705d5
+
+.field public static final ia_round_control_size_clickable:I = 0x7f0705d6
+
+.field public static final ia_round_overlay_radius:I = 0x7f0705d7
+
+.field public static final ia_video_control_margin:I = 0x7f0705d8
+
+.field public static final ia_video_overlay_button_width:I = 0x7f0705d9
+
+.field public static final ia_video_overlay_cta_button_height:I = 0x7f0705da
+
+.field public static final ia_video_overlay_cta_button_margin:I = 0x7f0705db
+
+.field public static final ia_video_overlay_cta_button_padding:I = 0x7f0705dc
+
+.field public static final ia_video_overlay_cta_button_width:I = 0x7f0705dd
+
+.field public static final ia_video_overlay_margin_bottom:I = 0x7f0705de
+
+.field public static final ia_video_overlay_text_large:I = 0x7f0705df
+
+.field public static final ia_video_overlay_text_large_for_cta:I = 0x7f0705e0
+
+.field public static final ia_video_overlay_text_large_plus:I = 0x7f0705e1
+
+.field public static final ia_video_overlay_text_small:I = 0x7f0705e2
+
+.field public static final ia_video_text_padding:I = 0x7f0705e3
+
+.field public static final notification_action_icon_size:I = 0x7f070a8f
+
+.field public static final notification_action_text_size:I = 0x7f070a90
+
+.field public static final notification_big_circle_margin:I = 0x7f070a91
+
+.field public static final notification_content_margin_start:I = 0x7f070a92
+
+.field public static final notification_large_icon_height:I = 0x7f070a93
+
+.field public static final notification_large_icon_width:I = 0x7f070a94
+
+.field public static final notification_main_column_padding_top:I = 0x7f070a95
+
+.field public static final notification_media_narrow_margin:I = 0x7f070a96
+
+.field public static final notification_right_icon_size:I = 0x7f070a97
+
+.field public static final notification_right_side_padding_top:I = 0x7f070a98
+
+.field public static final notification_small_icon_background_padding:I = 0x7f070a99
+
+.field public static final notification_small_icon_size_as_large:I = 0x7f070a9a
+
+.field public static final notification_subtext_size:I = 0x7f070a9b
+
+.field public static final notification_top_pad:I = 0x7f070a9c
+
+.field public static final notification_top_pad_large_text:I = 0x7f070a9d
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/document_imageView" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_instapay_bank_transfer" android:scaleType="centerCrop" android:contentDescription="@string/desc" />
+    <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Small.Multiline" android:textSize="14.0sp" android:textColor="@color/font_0a2757" android:gravity="center" android:id="@id/document_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bank_statement" android:layout_marginStart="4.0dp" />
+</rSTe01.cXkVN9.usKwO3>

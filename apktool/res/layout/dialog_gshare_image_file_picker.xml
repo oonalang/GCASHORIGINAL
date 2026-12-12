@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/transparent" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/top" android:background="@drawable/bg_card_dialog" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8.0dp" android:layout_marginTop="20.0dp">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/upload_font_007aff" android:gravity="center" android:id="@id/tvFileManager" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/choose_file" android:fontFamily="@font/hiraya_sans_regular" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.q69WT0 android:background="@color/bg_0011" android:layout_width="match_parent" android:layout_height="1.0dp" app:layout_constraintBottom_toTopOf="@id/tvCancel" />
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/upload_font_007aff" android:gravity="center" android:id="@id/tvCamera" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/take_photo" android:fontFamily="@font/hiraya_sans_regular" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.q69WT0 android:background="@color/bg_0011" android:layout_width="match_parent" android:layout_height="1.0dp" app:layout_constraintBottom_toTopOf="@id/tvCancel" />
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="48.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/upload_font_007aff" android:gravity="center" android:id="@id/tvGallery" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/photo_library" android:fontFamily="@font/hiraya_sans_regular" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/bottom" android:background="@drawable/bg_card_dialog" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="8.0dp" android:layout_marginTop="25.0dp">
+        <androidx.appcompat.widget.AppCompatTextView android:textStyle="bold" android:textColor="@color/upload_font_007aff" android:gravity="center" android:id="@id/tv_cancel" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="@string/cancel" android:fontFamily="@font/hiraya_sans_regular" app:layout_constraintBottom_toBottomOf="parent" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.usKwO3>

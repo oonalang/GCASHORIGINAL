@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="ring" android:thicknessRatio="2.0" android:useLevel="false" android:innerRadius="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#f6f9fd" />
+    <stroke android:width="2.0dp" android:color="#e1e9f9" />
+    <size android:height="27.0dp" android:width="27.0dp" />
+</shape>

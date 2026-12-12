@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/llContactsHeader" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0099" android:id="@id/tv_contact_header" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_semibold" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" />
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/v_contact_header" android:background="@color/bg_0128" android:layout_width="match_parent" android:layout_height="3.0dp" android:alpha="0.1" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_contact_content" android:background="@android:color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</rSTe01.cXkVN9.usKwO3>

@@ -1,0 +1,148 @@
+.class public Lcom/bytedance/adsdk/oa/lw/wrv;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/bytedance/adsdk/oa/lw/rl;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/bytedance/adsdk/oa/lw/rl<",
+        "Ljava/lang/Float;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final uef:Lcom/bytedance/adsdk/oa/lw/wrv;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    new-instance v0, Lcom/bytedance/adsdk/oa/lw/wrv;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/bytedance/adsdk/oa/lw/wrv;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/bytedance/adsdk/oa/lw/wrv;->uef:Lcom/bytedance/adsdk/oa/lw/wrv;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic oa(Landroid/util/JsonReader;F)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-virtual {p0, p1, p2}, Lcom/bytedance/adsdk/oa/lw/wrv;->uef(Landroid/util/JsonReader;F)Ljava/lang/Float;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    return-object p1
+.end method
+
+.method public uef(Landroid/util/JsonReader;F)Ljava/lang/Float;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p1}, Lcom/bytedance/adsdk/oa/lw/oib;->oa(Landroid/util/JsonReader;)F
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    mul-float/2addr p1, p2
+
+    .line 6
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    return-object p1
+.end method

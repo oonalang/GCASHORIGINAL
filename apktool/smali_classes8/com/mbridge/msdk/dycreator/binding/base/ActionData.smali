@@ -1,0 +1,115 @@
+.class public Lcom/mbridge/msdk/dycreator/binding/base/ActionData;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field private a:Lcom/mbridge/msdk/dycreator/viewdata/base/a;
+
+.field private b:Lcom/mbridge/msdk/dycreator/listener/action/EAction;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getBaseViewData()Lcom/mbridge/msdk/dycreator/viewdata/base/a;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/mbridge/msdk/dycreator/binding/base/ActionData;->a:Lcom/mbridge/msdk/dycreator/viewdata/base/a;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public geteAction()Lcom/mbridge/msdk/dycreator/listener/action/EAction;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/mbridge/msdk/dycreator/binding/base/ActionData;->b:Lcom/mbridge/msdk/dycreator/listener/action/EAction;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public setBaseViewData(Lcom/mbridge/msdk/dycreator/viewdata/base/a;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput-object p1, p0, Lcom/mbridge/msdk/dycreator/binding/base/ActionData;->a:Lcom/mbridge/msdk/dycreator/viewdata/base/a;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public seteAction(Lcom/mbridge/msdk/dycreator/listener/action/EAction;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput-object p1, p0, Lcom/mbridge/msdk/dycreator/binding/base/ActionData;->b:Lcom/mbridge/msdk/dycreator/listener/action/EAction;
+
+    .line 2
+    .line 3
+    return-void
+.end method

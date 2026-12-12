@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.yVD4b0 android:id="@id/bannerImageView" android:background="@drawable/bg_image_view_rounded" android:layout_width="@dimen/_268sdp" android:layout_height="@dimen/_50sdp" android:scaleType="fitStart" android:layout_marginEnd="@dimen/_2sdp" android:clipToOutline="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

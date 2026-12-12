@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Headlines.Section" android:textColor="@color/font_0A2757" android:id="@id/tv_completed_payments" android:background="@color/white" android:paddingLeft="@dimen/space_xlarge" android:paddingTop="@dimen/space_large" android:paddingRight="@dimen/space_xlarge" android:paddingBottom="@dimen/space_large" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/title_completed_payments" android:paddingHorizontal="@dimen/space_xlarge" android:paddingVertical="@dimen/space_large"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_action_cards" android:background="@color/bg_0012" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_loading_state" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/viewAction" android:background="@color/bg_0009" android:paddingTop="@null" android:paddingBottom="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+            <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@null" android:paddingEnd="@null">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:ellipsize="end" android:id="@id/card_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="More to look forward to" android:lines="1" android:includeFontPadding="true" android:fontFamily="@font/hiraya_sans_medium" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:ellipsize="end" android:id="@id/card_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/padding_regular" android:text="Because you deserve only the best from us" android:lines="1" android:layout_below="@id/card_title" android:fontFamily="@font/hiraya_sans_regular" />
+            </rSTe01.cXkVN9.f7WII2>
+            <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:id="@id/tv_empty_state" android:visibility="gone" android:layout_width="match_parent" android:layout_height="140.0dp" android:text="Something exciting is in the works!" />
+            <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/ll_card_content" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.f7WII2 android:background="@drawable/bg_card" android:layout_width="280.0dp" android:layout_height="140.0dp" android:layout_marginEnd="10.0dp">
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="105.0dp">
+                        <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_0003_hover" android:layout_width="130.0dp" android:layout_height="12.0dp" />
+                        <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_0003_hover" android:layout_width="145.0dp" android:layout_height="6.0dp" android:layout_marginTop="10.0dp" />
+                        <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_0003_hover" android:layout_width="145.0dp" android:layout_height="6.0dp" android:layout_marginTop="5.0dp" />
+                        <rSTe01.cXkVN9.q69WT0 android:layout_width="110.0dp" android:layout_height="30.0dp" android:layout_marginTop="15.0dp" style="@style/GCashBlueButton" />
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.f7WII2>
+                <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_card" android:layout_width="280.0dp" android:layout_height="140.0dp" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/viewPromos" android:background="@color/bg_0009" android:paddingTop="@null" android:paddingBottom="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+            <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@null" android:paddingEnd="@null">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:ellipsize="end" android:id="@id/card_title2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="We’re sure you’ll like this" android:lines="1" android:includeFontPadding="true" android:fontFamily="@font/hiraya_sans_medium" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:ellipsize="end" android:id="@id/card_desc2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/padding_regular" android:text="Promos and freebies all day, everyday" android:lines="1" android:layout_below="@id/card_title2" android:fontFamily="@font/hiraya_sans_regular" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/bg_0093" android:id="@id/card_top_btn2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="View all" android:fontFamily="@font/hiraya_sans_medium" android:layout_alignParentEnd="true" />
+            </rSTe01.cXkVN9.f7WII2>
+            <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:id="@id/tv_empty_state2" android:visibility="gone" android:layout_width="match_parent" android:layout_height="140.0dp" android:text="Stay tuned for more updates!" />
+            <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/ll_card_content2" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_card" android:layout_width="230.0dp" android:layout_height="150.0dp" android:layout_marginEnd="10.0dp" />
+                <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_card" android:layout_width="230.0dp" android:layout_height="150.0dp" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/viewBlogs" android:background="@color/bg_0009" android:paddingTop="@null" android:paddingBottom="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+            <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@null" android:paddingEnd="@null">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:ellipsize="end" android:id="@id/card_title3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your cashless life starts now" android:lines="1" android:includeFontPadding="true" android:fontFamily="@font/hiraya_sans_medium" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:ellipsize="end" android:id="@id/card_desc3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/padding_regular" android:text="Life’s good when you make it rain!" android:lines="1" android:layout_below="@id/card_title3" android:fontFamily="@font/hiraya_sans_regular" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/bg_0093" android:id="@id/card_top_btn3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="View all" android:fontFamily="@font/hiraya_sans_medium" android:layout_alignParentEnd="true" />
+            </rSTe01.cXkVN9.f7WII2>
+            <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:id="@id/tv_empty_state3" android:visibility="gone" android:layout_width="match_parent" android:layout_height="140.0dp" android:text="Stay tuned for more updates!" />
+            <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/ll_card_content3" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_card" android:layout_width="160.0dp" android:layout_height="140.0dp" android:layout_marginEnd="10.0dp" />
+                    <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_card" android:layout_width="160.0dp" android:layout_height="@null" android:layout_marginTop="10.0dp" android:layout_marginEnd="10.0dp" />
+                    <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_card" android:layout_width="120.0dp" android:layout_height="@null" android:layout_marginTop="5.0dp" android:layout_marginEnd="10.0dp" />
+                </rSTe01.cXkVN9.usKwO3>
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_card" android:layout_width="160.0dp" android:layout_height="140.0dp" android:layout_marginEnd="10.0dp" />
+                    <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_card" android:layout_width="160.0dp" android:layout_height="@null" android:layout_marginTop="10.0dp" android:layout_marginEnd="10.0dp" />
+                    <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_card" android:layout_width="120.0dp" android:layout_height="@null" android:layout_marginTop="5.0dp" android:layout_marginEnd="10.0dp" />
+                </rSTe01.cXkVN9.usKwO3>
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_card" android:layout_width="160.0dp" android:layout_height="140.0dp" android:layout_marginEnd="10.0dp" />
+                    <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_card" android:layout_width="160.0dp" android:layout_height="@null" android:layout_marginTop="10.0dp" android:layout_marginEnd="10.0dp" />
+                    <rSTe01.cXkVN9.q69WT0 android:background="@drawable/bg_card" android:layout_width="120.0dp" android:layout_height="@null" android:layout_marginTop="5.0dp" android:layout_marginEnd="10.0dp" />
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.usKwO3>

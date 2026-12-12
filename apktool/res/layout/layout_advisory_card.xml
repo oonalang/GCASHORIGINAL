@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_E7F8F0" android:paddingLeft="@dimen/_20sdp" android:paddingTop="@dimen/_10sdp" android:paddingRight="@dimen/_20sdp" android:paddingBottom="@dimen/_10sdp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_20sdp" android:paddingVertical="@dimen/_10sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Base.Multiline" android:textColor="@color/font_035E50" android:gravity="start" android:id="@id/tv_infocard_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:text="@string/text_payoneer_cashin_advisory_title" />
+    <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Secondary.Default.Caption" android:textColor="@color/font_035E50" android:gravity="start" android:id="@id/tv_infocard_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/text_payoneer_cashin_advisory_message" android:alpha="0.6" />
+</rSTe01.cXkVN9.usKwO3>

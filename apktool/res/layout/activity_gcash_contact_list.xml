@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/new_header_blue" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/llContactList" android:background="@color/white" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <gcash.common_presentation.custom.CustomToolbar android:id="@id/tbContactList" android:tag="@string/tb_contact_list" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" />
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/gcontactSwipeRefresh" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true">
+            <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <rSTe01.cXkVN9.aV9mm2 android:id="@id/pbToggleReload" android:visibility="gone" android:layout_width="20.0sp" android:layout_height="20.0sp" android:layout_centerHorizontal="true" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" style="?android:progressBarStyleSmall" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_gcash_contacts" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/clReloading" />
+            </rSTe01.cXkVN9.f7WII2>
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

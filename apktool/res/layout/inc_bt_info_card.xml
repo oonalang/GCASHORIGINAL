@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/bg_FFF9EB" android:paddingTop="12.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Primary.Label.Base.Multiline" android:textColor="@color/font_966F0B" android:id="@id/tvTitle_btic" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:lineSpacingExtra="4.0sp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/Secondary.Bold.Caption" android:textColor="@color/font_966F0B" android:id="@id/tvSubTitle_btic" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="3" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvTitle_btic" />
+</androidx.constraintlayout.widget.ConstraintLayout>

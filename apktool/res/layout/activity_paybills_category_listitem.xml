@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/GCashImageButton"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:id="@id/grid_item_image" android:visibility="visible" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="@color/font_0020" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/grid_item_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:maxLines="2" android:fontFamily="@font/hiraya_sans_regular" />
+</rSTe01.cXkVN9.usKwO3>

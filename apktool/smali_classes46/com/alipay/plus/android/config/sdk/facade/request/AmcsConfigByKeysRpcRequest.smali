@@ -1,0 +1,56 @@
+.class public Lcom/alipay/plus/android/config/sdk/facade/request/AmcsConfigByKeysRpcRequest;
+.super Lcom/alipay/plus/android/config/sdk/facade/request/AmcsConfigRpcRequest;
+
+
+# instance fields
+.field public keys:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Lcom/alipay/plus/android/config/sdk/facade/request/AmcsConfigRpcRequest;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public toString()Ljava/lang/String;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-static {p0}, Lcom/alipay/plus/android/config/sdk/utils/ConfigUtils;->toJSONString(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method

@@ -1,0 +1,37 @@
+.class public final Lcom/moloco/sdk/internal/publisher/j;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static final a(Lcom/moloco/sdk/publisher/AdShowListener;)Lcom/moloco/sdk/publisher/AdShowListener;
+    .locals 1
+    .param p0    # Lcom/moloco/sdk/publisher/AdShowListener;
+        .annotation build Lorg/jetbrains/annotations/Nullable;
+        .end annotation
+    .end param
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    new-instance v0, Lcom/moloco/sdk/internal/publisher/i;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Lcom/moloco/sdk/internal/publisher/i;-><init>(Lcom/moloco/sdk/publisher/AdShowListener;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method

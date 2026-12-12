@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_confirm_section" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0107" android:gravity="center" android:id="@id/tv_confirm_section_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gcash_padala_dashboard_confirm_section_desc" android:lineSpacingExtra="@dimen/_3sdp" android:fontFamily="@font/hiraya_sans_regular" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/ll_padala_partners_links" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_025ae9" android:id="@id/tv_list_of_partner_links" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gcash_padala_dashboard_partner_links" android:layout_weight="1.0" android:fontFamily="@font/hiraya_sans_semibold" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0107" android:id="@id/tv_div" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" | " android:layout_weight="1.0" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_025ae9" android:id="@id/tv_list_of_valid_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gcash_padala_dashboard_valid_id" android:layout_weight="1.0" android:fontFamily="@font/hiraya_sans_semibold" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.slM7U0 android:textColor="@android:color/white" android:id="@id/btn_send_padala" android:visibility="gone" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginLeft="15.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="10.0dp" android:text="@string/gcash_padala_dashboard_send_btn" android:fontFamily="@font/hiraya_sans_semibold" app:layout_constraintTop_toBottomOf="@id/ll_padala_partners_links" style="@style/RoyalBlue.Button" />
+    </rSTe01.cXkVN9.usKwO3>
+</androidx.constraintlayout.widget.ConstraintLayout>

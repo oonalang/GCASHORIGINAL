@@ -1,0 +1,103 @@
+.class final enum Lorg/openjdk/tools/javac/main/Option$11;
+.super Lorg/openjdk/tools/javac/main/Option;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/openjdk/tools/javac/main/Option;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4008
+    name = null
+.end annotation
+
+
+# direct methods
+.method constructor <init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/openjdk/tools/javac/main/Option$OptionKind;Lorg/openjdk/tools/javac/main/Option$OptionGroup;)V
+    .locals 9
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    const/4 v8, 0x0
+
+    .line 2
+    move-object v0, p0
+
+    .line 3
+    move-object v1, p1
+
+    .line 4
+    move v2, p2
+
+    .line 5
+    move-object v3, p3
+
+    .line 6
+    move-object v4, p4
+
+    .line 7
+    move-object v5, p5
+
+    .line 8
+    move-object v6, p6
+
+    .line 9
+    move-object/from16 v7, p7
+
+    .line 10
+    .line 11
+    invoke-direct/range {v0 .. v8}, Lorg/openjdk/tools/javac/main/Option;-><init>(Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/openjdk/tools/javac/main/Option$OptionKind;Lorg/openjdk/tools/javac/main/Option$OptionGroup;Lorg/openjdk/tools/javac/main/Option$1;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method
+
+
+# virtual methods
+.method public process(Lorg/openjdk/tools/javac/main/OptionHelper;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/openjdk/tools/javac/main/Option$InvalidValueException;
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    sget-object p2, Lorg/openjdk/tools/javac/main/Option;->ENDORSEDDIRS:Lorg/openjdk/tools/javac/main/Option;
+
+    .line 2
+    .line 3
+    const-string v0, "-endorseddirs"
+
+    .line 4
+    .line 5
+    invoke-virtual {p2, p1, v0, p3}, Lorg/openjdk/tools/javac/main/Option;->process(Lorg/openjdk/tools/javac/main/OptionHelper;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method

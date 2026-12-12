@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="8.0dp" android:width="328.0dp" android:viewportWidth="328.0" android:viewportHeight="8.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$img_shadow__0" android:pathData="M0,0h328v8h-328z" android:strokeAlpha="0.2" android:fillAlpha="0.2" />
+</vector>

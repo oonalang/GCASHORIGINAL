@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:gravity="center" android:layout_gravity="center" android:id="@id/notification_banner_layout" android:background="@color/bg_0009" android:padding="5.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+        <rSTe01.cXkVN9.aV9mm2 android:id="@id/progress_bar" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:indeterminate="true" android:layout_centerInParent="true" />
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/notif_banner_icon" android:layout_width="100.0dp" android:layout_height="70.0dp" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" android:layout_toStartOf="@id/img_chevron" android:layout_toEndOf="@id/notif_banner_icon">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0dp" android:textColor="@color/font_0020" android:id="@id/txt_inbox_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginEnd="10.0dp" style="@style/Body.Bold" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0dp" android:textColor="@color/font_0020" android:id="@id/txt_inbox_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:layout_marginBottom="10.0dp" style="@style/Body" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_chevron" android:layout_width="15.0dp" android:layout_height="15.0dp" android:src="@drawable/ic_chevron_iris_blue" android:layout_centerVertical="true" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" />
+    </rSTe01.cXkVN9.f7WII2>
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="end|top" android:id="@id/txt_inbox_new_message" android:background="@drawable/bg_inbox_new" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NEW" android:fontFamily="@font/hiraya_sans_regular" />
+</rSTe01.cXkVN9.bA1To6>

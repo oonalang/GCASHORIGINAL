@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:gravity="center_vertical" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="39.0dp">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="15.0sp" android:textColor="#ff999999" android:gravity="center" android:id="@id/tv_cancel" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/pickerview_cancel" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="15.0sp" android:textColor="#ff108ee9" android:gravity="center" android:id="@id/tv_confirm" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/set_security_confirm" android:layout_alignParentRight="true" />
+    </rSTe01.cXkVN9.f7WII2>
+    <rSTe01.cXkVN9.q69WT0 android:background="#ffeeeeee" android:layout_width="match_parent" android:layout_height="2.0px" />
+    <ListView android:id="@id/listView" android:layout_width="match_parent" android:layout_height="264.0dp" android:divider="@null" />
+</rSTe01.cXkVN9.usKwO3>

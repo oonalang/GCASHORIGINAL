@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:id="@id/wrapper_webview" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar_old" />
+        <gcash.common.android.util.CustomToolbar android:id="@id/layout_custom_toolbar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <rSTe01.cXkVN9.f7WII2 android:background="@color/bg_0012" android:layout_width="match_parent" android:layout_height="match_parent">
+            <gcash.common.android.webview.GCashWebView android:id="@id/view_webview" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

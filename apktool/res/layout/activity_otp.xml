@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/rl_title" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="45.0dp">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_back" android:paddingLeft="10.0dp" android:paddingRight="16.0dp" android:layout_width="wrap_content" android:layout_height="44.0dp">
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_back" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" android:layout_centerVertical="true" />
+            <rSTe01.cXkVN9.wLlXh5 android:textColor="@android:color/white" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="18.0dp" android:textColor="@android:color/black" android:id="@id/tv_verification" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="@string/theme_title" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </rSTe01.cXkVN9.f7WII2>
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:paddingLeft="21.0dp" android:paddingTop="30.0dp" android:paddingRight="21.0dp" android:paddingBottom="30.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.alipay.androidinter.app.safepaybase.widget.CenterTextView android:textSize="17.0dp" android:textColor="#777777" android:gravity="center" android:id="@id/tv_send_tip" android:paddingLeft="3.0dp" android:paddingRight="3.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="A 6-digit code has been sent to" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="24.0dp" android:textColor="#333333" android:gravity="center" android:id="@id/tv_account" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TextView@sinax.com" />
+        <com.alipay.androidinter.app.safepaybase.widget.CenterTextView android:gravity="center" android:id="@id/tv_middle_describe" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" />
+        <com.alipay.mobile.verifyidentity.uitools.verification.VerificationCodeEditText android:textSize="20.0dp" android:textColor="#333333" android:id="@id/tv_ver" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="30.0dp" android:text="" android:cursorVisible="true" android:inputType="number" android:textCursorDrawable="@drawable/edit_focus" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:id="@id/tv_resent_front" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="17.0dp" android:gravity="center" android:id="@id/tv_resend" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/resend" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="17.0dp" android:textColor="#2d8bdf" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_remember" android:padding="2.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22.0dp" android:text="" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/tv_confirm" android:background="@drawable/otp_submit_unselected" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="@string/submit" />
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.usKwO3>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/rl_select" android:paddingLeft="2.0dp" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0sp" android:textColor="#4a4a4a" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_toRightOf="@id/iv_icon" />
+    </rSTe01.cXkVN9.f7WII2>
+    <rSTe01.cXkVN9.q69WT0 android:id="@id/line" android:background="#b8b8b8" android:layout_width="match_parent" android:layout_height="1.0px" />
+</rSTe01.cXkVN9.usKwO3>

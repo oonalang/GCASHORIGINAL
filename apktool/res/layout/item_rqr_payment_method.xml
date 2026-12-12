@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:id="@android:id/text1" android:padding="@dimen/padding_regular" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/key_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:ellipsize="end" android:id="@id/key" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:maxLength="16" android:textAllCaps="false" android:fontFamily="@font/hiraya_sans_regular" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0071" android:ellipsize="end" android:id="@id/key_error" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAllCaps="false" android:fontFamily="@font/hiraya_sans_regular" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0024" android:gravity="end" android:id="@id/value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:maxLength="14" android:layout_alignParentTop="true" android:textAllCaps="false" android:fontFamily="@font/hiraya_sans_regular" android:layout_toStartOf="@id/check" android:layout_toEndOf="@id/key_container" />
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/check" android:layout_width="15.0dp" android:layout_height="15.0dp" android:layout_marginLeft="@dimen/padding_regular" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0071" android:gravity="end|center" android:id="@id/key_error_pending_transaction" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/value" android:textAllCaps="false" android:fontFamily="@font/hiraya_sans_regular" android:layout_toStartOf="@id/check" />
+</rSTe01.cXkVN9.f7WII2>

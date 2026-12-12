@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_feature_billspay_electricity__0" android:pathData="M36.166,19.85c0.525,-0.884 -0.062,-2.044 -1.035,-2.044h-5.753c-0.867,0 -1.462,-0.943 -1.144,-1.814l2.933,-8.038c0.318,-0.87 -0.277,-1.813 -1.144,-1.813H19.87c-0.505,0 -0.96,0.333 -1.144,0.84l-7.12,19.51c-0.318,0.87 0.276,1.813 1.143,1.813h8.807c0.758,0 1.335,0.733 1.213,1.54l-1.578,10.463c-0.214,1.421 1.527,2.142 2.248,0.93L36.166,19.85z" />
+</vector>

@@ -1,0 +1,119 @@
+.class Lorg/openjdk/tools/javac/comp/Resolve$p;
+.super Lorg/openjdk/tools/javac/comp/Resolve$x;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lorg/openjdk/tools/javac/comp/Resolve;->A0(Lorg/openjdk/tools/javac/util/JCDiagnostic$DiagnosticPosition;Lorg/openjdk/tools/javac/comp/Env;Lorg/openjdk/tools/javac/util/Name;Lorg/openjdk/tools/javac/util/List;Lorg/openjdk/tools/javac/util/List;)Lorg/openjdk/tools/javac/code/Symbol;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic h:Lorg/openjdk/tools/javac/comp/Resolve;
+
+
+# direct methods
+.method constructor <init>(Lorg/openjdk/tools/javac/comp/Resolve;Lorg/openjdk/tools/javac/util/Name;Lorg/openjdk/tools/javac/code/Type;Lorg/openjdk/tools/javac/util/List;Lorg/openjdk/tools/javac/util/List;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput-object p1, p0, Lorg/openjdk/tools/javac/comp/Resolve$p;->h:Lorg/openjdk/tools/javac/comp/Resolve;
+
+    .line 2
+    .line 3
+    invoke-direct/range {p0 .. p5}, Lorg/openjdk/tools/javac/comp/Resolve$x;-><init>(Lorg/openjdk/tools/javac/comp/Resolve;Lorg/openjdk/tools/javac/util/Name;Lorg/openjdk/tools/javac/code/Type;Lorg/openjdk/tools/javac/util/List;Lorg/openjdk/tools/javac/util/List;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method e(Lorg/openjdk/tools/javac/comp/Env;Lorg/openjdk/tools/javac/comp/Resolve$MethodResolutionPhase;)Lorg/openjdk/tools/javac/code/Symbol;
+    .locals 7
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lorg/openjdk/tools/javac/comp/Env<",
+            "Lorg/openjdk/tools/javac/comp/AttrContext;",
+            ">;",
+            "Lorg/openjdk/tools/javac/comp/Resolve$MethodResolutionPhase;",
+            ")",
+            "Lorg/openjdk/tools/javac/code/Symbol;"
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lorg/openjdk/tools/javac/comp/Resolve$p;->h:Lorg/openjdk/tools/javac/comp/Resolve;
+
+    .line 2
+    .line 3
+    iget-object v2, p0, Lorg/openjdk/tools/javac/comp/Resolve$f0;->a:Lorg/openjdk/tools/javac/util/Name;
+
+    .line 4
+    .line 5
+    iget-object v3, p0, Lorg/openjdk/tools/javac/comp/Resolve$f0;->c:Lorg/openjdk/tools/javac/util/List;
+
+    .line 6
+    .line 7
+    iget-object v4, p0, Lorg/openjdk/tools/javac/comp/Resolve$f0;->d:Lorg/openjdk/tools/javac/util/List;
+
+    .line 8
+    .line 9
+    invoke-virtual {p2}, Lorg/openjdk/tools/javac/comp/Resolve$MethodResolutionPhase;->isBoxingRequired()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v5
+
+    .line 13
+    invoke-virtual {p2}, Lorg/openjdk/tools/javac/comp/Resolve$MethodResolutionPhase;->isVarargsRequired()Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v6
+
+    .line 17
+    move-object v1, p1
+
+    .line 18
+    invoke-virtual/range {v0 .. v6}, Lorg/openjdk/tools/javac/comp/Resolve;->H(Lorg/openjdk/tools/javac/comp/Env;Lorg/openjdk/tools/javac/util/Name;Lorg/openjdk/tools/javac/util/List;Lorg/openjdk/tools/javac/util/List;ZZ)Lorg/openjdk/tools/javac/code/Symbol;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    return-object p1
+.end method

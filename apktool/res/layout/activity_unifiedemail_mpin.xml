@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textStyle="italic" android:gravity="center" android:layout_gravity="center" android:id="@id/tvLabel1" android:padding="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:layout_gravity="center" android:id="@id/tvLabel2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="@string/text_0027" android:fontFamily="@font/hiraya_sans_regular" />
+            <com.dotx.dpasswordtext.DPasswordText android:textSize="@null" android:layout_gravity="center_horizontal" android:id="@id/mpin" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:cursorVisible="false" android:inputType="numberPassword" android:windowSoftInputMode="stateAlwaysVisible" android:imeOptions="actionDone" android:fontFamily="@font/hiraya_sans_regular" app:text_hint="dash" app:text_hint_color="@color/font_0024" app:text_mask="circle" app:text_mask_color="@color/font_0024" app:text_max_length="4" style="@style/Theme.AppCompat.Light">
+                <requestFocus />
+            </com.dotx.dpasswordtext.DPasswordText>
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

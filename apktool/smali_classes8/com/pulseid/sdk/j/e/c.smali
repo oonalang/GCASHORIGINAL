@@ -1,0 +1,301 @@
+.class public Lcom/pulseid/sdk/j/e/c;
+.super Lcom/pulseid/sdk/j/a/b;
+.source "SourceFile"
+
+
+# instance fields
+.field private deviceCharging:I
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "chrg"
+    .end annotation
+.end field
+
+.field private forAsset:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "for"
+    .end annotation
+.end field
+
+.field private locationString:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "xloc"
+    .end annotation
+.end field
+
+.field private updateCause:I
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "ca"
+    .end annotation
+.end field
+
+.field private wifiConnected:I
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "wi"
+    .end annotation
+.end field
+
+.field private wifiName:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "win"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Lcom/pulseid/sdk/j/a/b;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const-string v0, "asset"
+
+    .line 5
+    .line 6
+    iput-object v0, p0, Lcom/pulseid/sdk/j/e/c;->forAsset:Ljava/lang/String;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public getDeviceCharging()I
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget v0, p0, Lcom/pulseid/sdk/j/e/c;->deviceCharging:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public getLocationString()Ljava/lang/String;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/pulseid/sdk/j/e/c;->locationString:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public getUpdateCause()I
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget v0, p0, Lcom/pulseid/sdk/j/e/c;->updateCause:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public getWifiConnected()I
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget v0, p0, Lcom/pulseid/sdk/j/e/c;->wifiConnected:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public getWifiName()Ljava/lang/String;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/pulseid/sdk/j/e/c;->wifiName:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public setDeviceCharging(Z)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-virtual {p0, p1}, Lcom/pulseid/sdk/j/a/b;->boolToInt(Z)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    iput p1, p0, Lcom/pulseid/sdk/j/e/c;->deviceCharging:I
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public setLocationString(Ljava/lang/String;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput-object p1, p0, Lcom/pulseid/sdk/j/e/c;->locationString:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setUpdateCause(I)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput p1, p0, Lcom/pulseid/sdk/j/e/c;->updateCause:I
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setWifiConnected(Z)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-virtual {p0, p1}, Lcom/pulseid/sdk/j/a/b;->boolToInt(Z)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    iput p1, p0, Lcom/pulseid/sdk/j/e/c;->wifiConnected:I
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public setWifiName(Ljava/lang/String;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput-object p1, p0, Lcom/pulseid/sdk/j/e/c;->wifiName:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method

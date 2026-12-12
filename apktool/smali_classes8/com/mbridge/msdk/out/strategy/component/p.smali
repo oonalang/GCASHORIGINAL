@@ -1,0 +1,62 @@
+.class public final synthetic Lcom/mbridge/msdk/out/strategy/component/p;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic e:Lcom/mbridge/msdk/out/strategy/component/BaseComponentStrategy$2;
+
+.field public final synthetic f:Lcom/mbridge/msdk/out/MBridgeIds;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/mbridge/msdk/out/strategy/component/BaseComponentStrategy$2;Lcom/mbridge/msdk/out/MBridgeIds;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/mbridge/msdk/out/strategy/component/p;->e:Lcom/mbridge/msdk/out/strategy/component/BaseComponentStrategy$2;
+
+    iput-object p2, p0, Lcom/mbridge/msdk/out/strategy/component/p;->f:Lcom/mbridge/msdk/out/MBridgeIds;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/mbridge/msdk/out/strategy/component/p;->e:Lcom/mbridge/msdk/out/strategy/component/BaseComponentStrategy$2;
+
+    iget-object v1, p0, Lcom/mbridge/msdk/out/strategy/component/p;->f:Lcom/mbridge/msdk/out/MBridgeIds;
+
+    invoke-static {v0, v1}, Lcom/mbridge/msdk/out/strategy/component/BaseComponentStrategy$2;->i(Lcom/mbridge/msdk/out/strategy/component/BaseComponentStrategy$2;Lcom/mbridge/msdk/out/MBridgeIds;)V
+
+    return-void
+.end method

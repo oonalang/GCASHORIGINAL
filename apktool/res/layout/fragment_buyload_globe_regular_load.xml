@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.tfL8l2 android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:layout_above="@id/btn_next">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/wrapper_amount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp">
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Enter Amount" android:fontFamily="@font/hiraya_sans_regular" />
+                <include android:id="@id/include_money_denom_amount" layout="@layout/inc_buy_load_amount" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvMsg" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:fontFamily="@font/hiraya_sans_regular" />
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.f7WII2 android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="15.0dp">
+                <androidx.recyclerview.widget.RecyclerView android:gravity="center" android:id="@id/rv_regularload" android:paddingLeft="20.0dp" android:paddingTop="@dimen/padding_regular" android:paddingRight="25.0dp" android:paddingBottom="@dimen/padding_regular" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:verticalSpacing="10.0dp" android:stretchMode="spacingWidthUniform" android:columnWidth="90.0dp" android:numColumns="3" />
+                <include android:id="@id/emptyView" android:visibility="gone" layout="@layout/view_empty" />
+            </rSTe01.cXkVN9.f7WII2>
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.tfL8l2>
+    <rSTe01.cXkVN9.wLlXh5 android:id="@id/btn_next" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="@style/Cta.Button" />
+</rSTe01.cXkVN9.f7WII2>

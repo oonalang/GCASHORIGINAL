@@ -1,0 +1,6253 @@
+.class public final Lgcash/module/debit_pull/R$string;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lgcash/module/debit_pull/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "string"
+.end annotation
+
+
+# static fields
+.field public static final CronetProviderClassName:I = 0x7f150000
+
+.field public static final Set_Prepare_tv_bottom:I = 0x7f150001
+
+.field public static final Sysytem_error:I = 0x7f150002
+
+.field public static final _0_256:I = 0x7f150005
+
+.field public static final abc_action_bar_home_description:I = 0x7f150010
+
+.field public static final abc_action_bar_up_description:I = 0x7f150011
+
+.field public static final abc_action_menu_overflow_description:I = 0x7f150012
+
+.field public static final abc_action_mode_done:I = 0x7f150013
+
+.field public static final abc_activity_chooser_view_see_all:I = 0x7f150014
+
+.field public static final abc_activitychooserview_choose_application:I = 0x7f150015
+
+.field public static final abc_capital_off:I = 0x7f150016
+
+.field public static final abc_capital_on:I = 0x7f150017
+
+.field public static final abc_menu_alt_shortcut_label:I = 0x7f150018
+
+.field public static final abc_menu_ctrl_shortcut_label:I = 0x7f150019
+
+.field public static final abc_menu_delete_shortcut_label:I = 0x7f15001a
+
+.field public static final abc_menu_enter_shortcut_label:I = 0x7f15001b
+
+.field public static final abc_menu_function_shortcut_label:I = 0x7f15001c
+
+.field public static final abc_menu_meta_shortcut_label:I = 0x7f15001d
+
+.field public static final abc_menu_shift_shortcut_label:I = 0x7f15001e
+
+.field public static final abc_menu_space_shortcut_label:I = 0x7f15001f
+
+.field public static final abc_menu_sym_shortcut_label:I = 0x7f150020
+
+.field public static final abc_prepend_shortcut_label:I = 0x7f150021
+
+.field public static final abc_search_hint:I = 0x7f150022
+
+.field public static final abc_searchview_description_clear:I = 0x7f150023
+
+.field public static final abc_searchview_description_query:I = 0x7f150024
+
+.field public static final abc_searchview_description_search:I = 0x7f150025
+
+.field public static final abc_searchview_description_submit:I = 0x7f150026
+
+.field public static final abc_searchview_description_voice:I = 0x7f150027
+
+.field public static final abc_shareactionprovider_share_with:I = 0x7f150028
+
+.field public static final abc_shareactionprovider_share_with_application:I = 0x7f150029
+
+.field public static final abc_toolbar_collapse_description:I = 0x7f15002a
+
+.field public static final accessibility_err_body:I = 0x7f15002e
+
+.field public static final accessibility_err_btn_negative:I = 0x7f15002f
+
+.field public static final accessibility_err_btn_positive:I = 0x7f150030
+
+.field public static final accessibility_err_header:I = 0x7f150031
+
+.field public static final account_locked_5_mins:I = 0x7f150037
+
+.field public static final account_registration_terms:I = 0x7f150039
+
+.field public static final account_secure:I = 0x7f15003a
+
+.field public static final acplugin_add_phone:I = 0x7f15003d
+
+.field public static final acplugin_all_cities:I = 0x7f15003e
+
+.field public static final acplugin_allow:I = 0x7f15003f
+
+.field public static final acplugin_cancel:I = 0x7f150040
+
+.field public static final acplugin_choose_city:I = 0x7f150041
+
+.field public static final acplugin_choose_region:I = 0x7f150042
+
+.field public static final acplugin_confirm:I = 0x7f150043
+
+.field public static final acplugin_confirm_delete:I = 0x7f150044
+
+.field public static final acplugin_confirm_delete_desc:I = 0x7f150045
+
+.field public static final acplugin_default_region_format:I = 0x7f150046
+
+.field public static final acplugin_delete:I = 0x7f150047
+
+.field public static final acplugin_enable_locate:I = 0x7f150048
+
+.field public static final acplugin_enter_phone:I = 0x7f150049
+
+.field public static final acplugin_enter_verification_code:I = 0x7f15004a
+
+.field public static final acplugin_get_phone_desc:I = 0x7f15004b
+
+.field public static final acplugin_loading:I = 0x7f15004c
+
+.field public static final acplugin_locate_fail:I = 0x7f15004d
+
+.field public static final acplugin_location:I = 0x7f15004e
+
+.field public static final acplugin_network_error:I = 0x7f15004f
+
+.field public static final acplugin_next:I = 0x7f150050
+
+.field public static final acplugin_no_result:I = 0x7f150051
+
+.field public static final acplugin_operation_success:I = 0x7f150052
+
+.field public static final acplugin_phone_exist_desc:I = 0x7f150053
+
+.field public static final acplugin_popular_cities:I = 0x7f150054
+
+.field public static final acplugin_require:I = 0x7f150055
+
+.field public static final acplugin_resend:I = 0x7f150056
+
+.field public static final acplugin_resend_desc:I = 0x7f150057
+
+.field public static final acplugin_save_phone:I = 0x7f150058
+
+.field public static final acplugin_search_city:I = 0x7f150059
+
+.field public static final acplugin_search_region:I = 0x7f15005a
+
+.field public static final acplugin_send_verification_code_desc:I = 0x7f15005b
+
+.field public static final acplugin_set_phone:I = 0x7f15005c
+
+.field public static final acplugin_use_other_phone:I = 0x7f15005d
+
+.field public static final acplugin_verification_code_desc:I = 0x7f15005e
+
+.field public static final acplugin_verification_code_error:I = 0x7f15005f
+
+.field public static final acplugin_verify_phone:I = 0x7f150060
+
+.field public static final acsdk_loading:I = 0x7f150061
+
+.field public static final action_negative_location_permission:I = 0x7f150075
+
+.field public static final action_positive_location_permission:I = 0x7f15007e
+
+.field public static final action_positive_location_services:I = 0x7f15007f
+
+.field public static final action_scan_upload_qr:I = 0x7f150084
+
+.field public static final activate:I = 0x7f15008b
+
+.field public static final active_essi_label:I = 0x7f15008e
+
+.field public static final active_essi_sub_title:I = 0x7f15008f
+
+.field public static final active_essi_sub_title_monthly:I = 0x7f150090
+
+.field public static final active_essi_title:I = 0x7f150091
+
+.field public static final activity_result_error:I = 0x7f150094
+
+.field public static final ad_banner_bookmovies:I = 0x7f150095
+
+.field public static final ad_banner_target:I = 0x7f150096
+
+.field public static final ad_unit_id_gad_send_money_lp:I = 0x7f150097
+
+.field public static final ad_unit_id_gam_send_money_lp:I = 0x7f150098
+
+.field public static final address:I = 0x7f1500a2
+
+.field public static final ados_server_error:I = 0x7f1500a3
+
+.field public static final ag_sdk_cbg_root:I = 0x7f1500a4
+
+.field public static final ah_ad_networks:I = 0x7f1500aa
+
+.field public static final ah_ad_unit_ids:I = 0x7f1500ab
+
+.field public static final ah_ad_unit_no_data:I = 0x7f1500ac
+
+.field public static final ah_app_info:I = 0x7f1500ad
+
+.field public static final ah_app_version:I = 0x7f1500ae
+
+.field public static final ah_appharbr_info:I = 0x7f1500af
+
+.field public static final ah_block_all:I = 0x7f1500b0
+
+.field public static final ah_block_all_desc:I = 0x7f1500b1
+
+.field public static final ah_blocklist_version:I = 0x7f1500b2
+
+.field public static final ah_bundle_id:I = 0x7f1500b3
+
+.field public static final ah_complete:I = 0x7f1500b4
+
+.field public static final ah_config_version:I = 0x7f1500b5
+
+.field public static final ah_dashboard_tli:I = 0x7f1500b6
+
+.field public static final ah_dashboard_tli_desc:I = 0x7f1500b7
+
+.field public static final ah_dashboard_tlr:I = 0x7f1500b8
+
+.field public static final ah_dashboard_tlr_desc:I = 0x7f1500b9
+
+.field public static final ah_debug_enabled:I = 0x7f1500ba
+
+.field public static final ah_disabled:I = 0x7f1500bb
+
+.field public static final ah_done:I = 0x7f1500bc
+
+.field public static final ah_enabled:I = 0x7f1500bd
+
+.field public static final ah_failure:I = 0x7f1500be
+
+.field public static final ah_features_test:I = 0x7f1500bf
+
+.field public static final ah_features_test_disclaimer:I = 0x7f1500c0
+
+.field public static final ah_general_info:I = 0x7f1500c1
+
+.field public static final ah_impression_recorded:I = 0x7f1500c2
+
+.field public static final ah_initialization_state:I = 0x7f1500c3
+
+.field public static final ah_integrated:I = 0x7f1500c4
+
+.field public static final ah_integration_dashboard:I = 0x7f1500c5
+
+.field public static final ah_integration_status:I = 0x7f1500c6
+
+.field public static final ah_interstitial_time_limit:I = 0x7f1500c7
+
+.field public static final ah_interstitial_time_limit_arg:I = 0x7f1500c8
+
+.field public static final ah_mediations:I = 0x7f1500c9
+
+.field public static final ah_mute_auto_play_sound:I = 0x7f1500ca
+
+.field public static final ah_report_all:I = 0x7f1500cb
+
+.field public static final ah_report_all_desc:I = 0x7f1500cc
+
+.field public static final ah_rewarded_time_limit:I = 0x7f1500cd
+
+.field public static final ah_rewarded_time_limit_arg:I = 0x7f1500ce
+
+.field public static final ah_sdk_initialization_status:I = 0x7f1500cf
+
+.field public static final ah_sdk_version:I = 0x7f1500d0
+
+.field public static final ah_sdk_version_arg:I = 0x7f1500d1
+
+.field public static final ah_status_arg:I = 0x7f1500d2
+
+.field public static final ah_successful:I = 0x7f1500d3
+
+.field public static final ah_supported_sdk_versions_arg:I = 0x7f1500d4
+
+.field public static final ah_time_limit_status:I = 0x7f1500d5
+
+.field public static final ah_version_mismatch:I = 0x7f1500d6
+
+.field public static final ah_waiting_for_ad_load:I = 0x7f1500d7
+
+.field public static final ah_waiting_for_an_impression:I = 0x7f1500d8
+
+.field public static final ah_waiting_for_display:I = 0x7f1500d9
+
+.field public static final alert_interrupt_error_msg:I = 0x7f1500da
+
+.field public static final alert_interrupt_error_title:I = 0x7f1500db
+
+.field public static final alert_network_error_msg:I = 0x7f1500dc
+
+.field public static final alert_network_error_title:I = 0x7f1500dd
+
+.field public static final alert_timeout_error_msg:I = 0x7f1500de
+
+.field public static final alert_timeout_error_title:I = 0x7f1500df
+
+.field public static final alipay_keyboard:I = 0x7f1500e0
+
+.field public static final alipay_template_month_dialog_cancel:I = 0x7f1500e1
+
+.field public static final alipay_template_month_dialog_confirm:I = 0x7f1500e2
+
+.field public static final alipay_template_month_dialog_title:I = 0x7f1500e3
+
+.field public static final always_remember_to_unregister:I = 0x7f1500e7
+
+.field public static final amount:I = 0x7f1500ea
+
+.field public static final amount_with_currency:I = 0x7f150102
+
+.field public static final an_authentication_error_occurred:I = 0x7f150104
+
+.field public static final androidx_compose_foundation_autofill:I = 0x7f150105
+
+.field public static final androidx_compose_ui_autofill:I = 0x7f150106
+
+.field public static final androidx_startup:I = 0x7f150107
+
+.field public static final ang_pao_tutorial_1_content:I = 0x7f150108
+
+.field public static final ang_pao_tutorial_2_content:I = 0x7f150109
+
+.field public static final ang_pao_tutorial_3_content:I = 0x7f15010a
+
+.field public static final api_error_no_storage_permission:I = 0x7f15018e
+
+.field public static final app_name:I = 0x7f15019f
+
+.field public static final app_shortcut_buy_load_title:I = 0x7f1501a6
+
+.field public static final app_shortcut_pay_bills_title:I = 0x7f1501a7
+
+.field public static final app_shortcut_pay_qr_title:I = 0x7f1501a8
+
+.field public static final app_version:I = 0x7f1501ab
+
+.field public static final appbar_scrolling_view_behavior:I = 0x7f1501ac
+
+.field public static final applovin_agree_message:I = 0x7f1501ad
+
+.field public static final applovin_alt_privacy_policy_text:I = 0x7f1501ae
+
+.field public static final applovin_continue_button_text:I = 0x7f1501af
+
+.field public static final applovin_creative_debugger_disabled_text:I = 0x7f1501b0
+
+.field public static final applovin_creative_debugger_no_ads_text:I = 0x7f1501b1
+
+.field public static final applovin_list_item_image_description:I = 0x7f1501b2
+
+.field public static final applovin_mediation_debugger_no_axon_events_text:I = 0x7f1501b3
+
+.field public static final applovin_pp_and_tos_title:I = 0x7f1501b4
+
+.field public static final applovin_pp_title:I = 0x7f1501b5
+
+.field public static final applovin_privacy_policy_text:I = 0x7f1501b6
+
+.field public static final applovin_terms_of_service_text:I = 0x7f1501b7
+
+.field public static final applovin_terms_of_use_text:I = 0x7f1501b8
+
+.field public static final apx_close:I = 0x7f1501bd
+
+.field public static final apx_dialog_no:I = 0x7f1501be
+
+.field public static final apx_dialog_title:I = 0x7f1501bf
+
+.field public static final apx_edit_text_hint:I = 0x7f1501c0
+
+.field public static final apx_fetch_configs:I = 0x7f1501c1
+
+.field public static final apx_hide_embed_cards:I = 0x7f1501c2
+
+.field public static final apx_icon:I = 0x7f1501c3
+
+.field public static final apx_image_view:I = 0x7f1501c4
+
+.field public static final apx_no:I = 0x7f1501c5
+
+.field public static final apx_remove:I = 0x7f1501c6
+
+.field public static final apx_select_from_screen:I = 0x7f1501c7
+
+.field public static final apx_select_from_window:I = 0x7f1501c8
+
+.field public static final apx_select_this_screen:I = 0x7f1501c9
+
+.field public static final apx_show_embed_cards:I = 0x7f1501ca
+
+.field public static final apx_skip:I = 0x7f1501cb
+
+.field public static final apx_submit_button_text:I = 0x7f1501cc
+
+.field public static final apx_toggle_stories:I = 0x7f1501cd
+
+.field public static final apx_yes:I = 0x7f1501ce
+
+.field public static final ariver_engine_api_authorization_error:I = 0x7f1501d6
+
+.field public static final ariver_engine_api_forbidden_error:I = 0x7f1501d7
+
+.field public static final ariver_engine_api_user_not_grant:I = 0x7f1501d8
+
+.field public static final ariver_engine_api_user_not_grant_with_disturb:I = 0x7f1501d9
+
+.field public static final ariver_engine_api_user_not_grant_with_permanent:I = 0x7f1501da
+
+.field public static final ariver_jsapi_appinfo_mepty:I = 0x7f1501db
+
+.field public static final ariver_jsapi_cancel:I = 0x7f1501dc
+
+.field public static final ariver_jsapi_choosedate:I = 0x7f1501dd
+
+.field public static final ariver_jsapi_choosetime:I = 0x7f1501de
+
+.field public static final ariver_jsapi_date_longterm:I = 0x7f1501df
+
+.field public static final ariver_jsapi_datecancel:I = 0x7f1501e0
+
+.field public static final ariver_jsapi_dateconfirm:I = 0x7f1501e1
+
+.field public static final ariver_jsapi_datevalid:I = 0x7f1501e2
+
+.field public static final ariver_jsapi_download_fail:I = 0x7f1501e3
+
+.field public static final ariver_jsapi_install_fail:I = 0x7f1501e4
+
+.field public static final ariver_jsapi_invalid_api_params:I = 0x7f1501e5
+
+.field public static final ariver_jsapi_ok:I = 0x7f1501e6
+
+.field public static final ariver_jsapi_page_exited:I = 0x7f1501e7
+
+.field public static final ariver_jsapi_page_exited_render_is_empty:I = 0x7f1501e8
+
+.field public static final ariver_jsapi_push_window_in_trans_window:I = 0x7f1501e9
+
+.field public static final ariver_jsapi_unauthorized_user_info:I = 0x7f1501ea
+
+.field public static final ariver_jsapi_websocket_already_exist:I = 0x7f1501eb
+
+.field public static final ariver_resource_download_error:I = 0x7f1501ec
+
+.field public static final ariver_resource_network_is_dismatch:I = 0x7f1501ed
+
+.field public static final ariver_resource_none_subpackage_mode:I = 0x7f1501ee
+
+.field public static final ariver_resource_parse_error:I = 0x7f1501ef
+
+.field public static final ariver_websocket_already_connected:I = 0x7f1501f0
+
+.field public static final ariver_websocket_cannot_send_until_connection_is_open:I = 0x7f1501f1
+
+.field public static final ariver_websocket_connection_timeout:I = 0x7f1501f2
+
+.field public static final ariver_websocket_error_writing_to_stream:I = 0x7f1501f3
+
+.field public static final ariver_websocket_invalid_sec_ws_accept_resp:I = 0x7f1501f4
+
+.field public static final ariver_websocket_no_address:I = 0x7f1501f5
+
+.field public static final ariver_websocket_not_wss:I = 0x7f1501f6
+
+.field public static final ariver_websocket_placeholder:I = 0x7f1501f7
+
+.field public static final ariver_websocket_server_spec_sec_ws_proto_not_req:I = 0x7f1501f8
+
+.field public static final ariver_websocket_ssl_handshake_error:I = 0x7f1501f9
+
+.field public static final ariver_websocket_unable_alloc_mem_to_read:I = 0x7f1501fa
+
+.field public static final ariver_websocket_unknow_error:I = 0x7f1501fb
+
+.field public static final ariver_websocket_url_empty:I = 0x7f1501fc
+
+.field public static final ariver_websocket_url_invalid:I = 0x7f1501fd
+
+.field public static final auth_error_1001:I = 0x7f15020c
+
+.field public static final auth_error_1002:I = 0x7f15020d
+
+.field public static final auth_error_1003:I = 0x7f15020e
+
+.field public static final auth_error_1004:I = 0x7f15020f
+
+.field public static final auth_error_1005:I = 0x7f150210
+
+.field public static final auth_error_1006:I = 0x7f150211
+
+.field public static final auth_error_1007:I = 0x7f150212
+
+.field public static final auth_error_1008:I = 0x7f150213
+
+.field public static final auth_error_1009:I = 0x7f150214
+
+.field public static final auth_error_1010:I = 0x7f150215
+
+.field public static final auth_error_1011:I = 0x7f150216
+
+.field public static final auth_error_1012:I = 0x7f150217
+
+.field public static final auth_error_1014:I = 0x7f150218
+
+.field public static final auth_error_748:I = 0x7f150219
+
+.field public static final auth_error_749:I = 0x7f15021a
+
+.field public static final auth_error_750:I = 0x7f15021b
+
+.field public static final auth_error_751:I = 0x7f15021c
+
+.field public static final auth_error_752:I = 0x7f15021d
+
+.field public static final auth_error_753:I = 0x7f15021e
+
+.field public static final auth_error_754:I = 0x7f15021f
+
+.field public static final auth_error_756:I = 0x7f150220
+
+.field public static final auth_error_757:I = 0x7f150221
+
+.field public static final auth_error_758:I = 0x7f150222
+
+.field public static final auth_error_759:I = 0x7f150223
+
+.field public static final auth_error_760:I = 0x7f150224
+
+.field public static final auth_error_761:I = 0x7f150225
+
+.field public static final auth_error_762:I = 0x7f150226
+
+.field public static final auth_error_763:I = 0x7f150227
+
+.field public static final auth_error_775:I = 0x7f150228
+
+.field public static final auth_error_783:I = 0x7f150229
+
+.field public static final auth_error_797:I = 0x7f15022a
+
+.field public static final auth_error_798:I = 0x7f15022b
+
+.field public static final auth_error_799:I = 0x7f15022c
+
+.field public static final auth_error_800:I = 0x7f15022d
+
+.field public static final auth_error_801:I = 0x7f15022e
+
+.field public static final auth_error_802:I = 0x7f15022f
+
+.field public static final auth_error_803:I = 0x7f150230
+
+.field public static final auth_error_812:I = 0x7f150231
+
+.field public static final auth_error_851:I = 0x7f150232
+
+.field public static final auth_error_852:I = 0x7f150233
+
+.field public static final auth_error_853:I = 0x7f150234
+
+.field public static final auth_error_854:I = 0x7f150235
+
+.field public static final auth_error_855:I = 0x7f150236
+
+.field public static final auth_error_856:I = 0x7f150237
+
+.field public static final auth_error_857:I = 0x7f150238
+
+.field public static final auth_error_858:I = 0x7f150239
+
+.field public static final auth_error_859:I = 0x7f15023a
+
+.field public static final auth_error_913:I = 0x7f15023b
+
+.field public static final auth_error_914:I = 0x7f15023c
+
+.field public static final auth_error_915:I = 0x7f15023d
+
+.field public static final auth_error_916:I = 0x7f15023e
+
+.field public static final auth_error_917:I = 0x7f15023f
+
+.field public static final auth_error_918:I = 0x7f150240
+
+.field public static final auth_error_919:I = 0x7f150241
+
+.field public static final auth_error_927:I = 0x7f150242
+
+.field public static final auth_error_928:I = 0x7f150243
+
+.field public static final auth_error_929:I = 0x7f150244
+
+.field public static final auth_footer:I = 0x7f150245
+
+.field public static final auth_footer2:I = 0x7f150246
+
+.field public static final auth_info_footer:I = 0x7f150247
+
+.field public static final auth_mpin_otp:I = 0x7f150248
+
+.field public static final authentication:I = 0x7f15024a
+
+.field public static final authentication_failed:I = 0x7f15024d
+
+.field public static final authenticator_locked:I = 0x7f15024e
+
+.field public static final authenticator_locked_temp:I = 0x7f15024f
+
+.field public static final authenticator_max_attempts:I = 0x7f150250
+
+.field public static final authenticator_not_supported:I = 0x7f150251
+
+.field public static final authenticator_operation_failed:I = 0x7f150252
+
+.field public static final auto_start_alert_content:I = 0x7f150293
+
+.field public static final auto_start_alert_title:I = 0x7f150294
+
+.field public static final available_balance:I = 0x7f150295
+
+.field public static final back:I = 0x7f15029e
+
+.field public static final back_to_dashboard:I = 0x7f1502a0
+
+.field public static final back_to_gcash_dashboard:I = 0x7f1502a1
+
+.field public static final bank_name_placeholder:I = 0x7f1502aa
+
+.field public static final bank_transfer_ad_unit:I = 0x7f1502ae
+
+.field public static final bank_transfer_message_1:I = 0x7f1502b4
+
+.field public static final bank_transfer_message_2:I = 0x7f1502b5
+
+.field public static final bank_transfer_message_3:I = 0x7f1502b6
+
+.field public static final bank_transfer_scan_qr_message:I = 0x7f1502b8
+
+.field public static final bank_transfer_scan_qr_title:I = 0x7f1502b9
+
+.field public static final bank_transfer_scheduled_message_1:I = 0x7f1502ba
+
+.field public static final bank_transfer_scheduled_message_2:I = 0x7f1502bb
+
+.field public static final bank_transfer_scheduled_message_3:I = 0x7f1502bc
+
+.field public static final bank_transfer_scheduled_message_4:I = 0x7f1502bd
+
+.field public static final bank_transfer_scheduled_title_1:I = 0x7f1502be
+
+.field public static final bank_transfer_scheduled_title_2:I = 0x7f1502bf
+
+.field public static final bank_transfer_scheduled_title_3:I = 0x7f1502c0
+
+.field public static final bank_transfer_scheduled_title_4:I = 0x7f1502c1
+
+.field public static final bank_transfer_title_1:I = 0x7f1502c2
+
+.field public static final bank_transfer_title_2:I = 0x7f1502c3
+
+.field public static final bank_transfer_title_3:I = 0x7f1502c4
+
+.field public static final barcode_temp_text:I = 0x7f1502c6
+
+.field public static final bill_protect_info_learn_more:I = 0x7f1502ed
+
+.field public static final bill_protect_info_learn_more_view_group:I = 0x7f1502ee
+
+.field public static final bill_protect_info_message:I = 0x7f1502ef
+
+.field public static final bill_protect_info_message_2:I = 0x7f1502f0
+
+.field public static final bill_protect_info_title:I = 0x7f1502f1
+
+.field public static final bill_protect_info_view_group:I = 0x7f1502f2
+
+.field public static final bills:I = 0x7f1502f6
+
+.field public static final biometric_description:I = 0x7f1502f9
+
+.field public static final biometric_negative_button:I = 0x7f1502fa
+
+.field public static final biometric_subtitle:I = 0x7f1502fb
+
+.field public static final biometric_title:I = 0x7f1502fc
+
+.field public static final birth_date:I = 0x7f1502fe
+
+.field public static final black_listing_header:I = 0x7f150302
+
+.field public static final black_listing_header_gcrypto:I = 0x7f150303
+
+.field public static final black_listing_message:I = 0x7f150304
+
+.field public static final black_listing_message_gcrypto:I = 0x7f150305
+
+.field public static final borrow_from:I = 0x7f15030d
+
+.field public static final borrow_money:I = 0x7f150315
+
+.field public static final borrow_popup_button:I = 0x7f150316
+
+.field public static final borrow_popup_header:I = 0x7f150317
+
+.field public static final borrow_popup_message:I = 0x7f150318
+
+.field public static final borrow_products:I = 0x7f150319
+
+.field public static final borrow_products_num:I = 0x7f15031a
+
+.field public static final borrowload_pending_loan:I = 0x7f15031f
+
+.field public static final bottom_sheet_behavior:I = 0x7f150323
+
+.field public static final bottomsheet_action_collapse:I = 0x7f150324
+
+.field public static final bottomsheet_action_collapse_description:I = 0x7f150325
+
+.field public static final bottomsheet_action_expand:I = 0x7f150326
+
+.field public static final bottomsheet_action_expand_description:I = 0x7f150327
+
+.field public static final bottomsheet_action_expand_halfway:I = 0x7f150328
+
+.field public static final bottomsheet_action_half_expand_description:I = 0x7f150329
+
+.field public static final bottomsheet_drag_handle_content_description:I = 0x7f15032a
+
+.field public static final bottomsheet_state_collapsed:I = 0x7f15032e
+
+.field public static final bottomsheet_state_expanded:I = 0x7f15032f
+
+.field public static final bottomsheet_state_half_expanded:I = 0x7f150330
+
+.field public static final bpi_cashin_ad_unit:I = 0x7f150332
+
+.field public static final btn_Okay:I = 0x7f15037b
+
+.field public static final btn_Try_again:I = 0x7f15037c
+
+.field public static final btn_allow:I = 0x7f15037e
+
+.field public static final btn_back_to_dashboard:I = 0x7f15037f
+
+.field public static final btn_back_to_gcash_home:I = 0x7f150380
+
+.field public static final btn_back_to_login:I = 0x7f150381
+
+.field public static final btn_cancel:I = 0x7f150383
+
+.field public static final btn_cash_in_now:I = 0x7f150384
+
+.field public static final btn_close:I = 0x7f150386
+
+.field public static final btn_exit:I = 0x7f15038f
+
+.field public static final btn_file_a_report:I = 0x7f150390
+
+.field public static final btn_go_back_to_dashboard:I = 0x7f150393
+
+.field public static final btn_go_to_dashboard:I = 0x7f150394
+
+.field public static final btn_go_to_parent_dashboard:I = 0x7f150396
+
+.field public static final btn_go_to_settings:I = 0x7f150398
+
+.field public static final btn_label_go_to_bank_transfer:I = 0x7f15039c
+
+.field public static final btn_later:I = 0x7f15039e
+
+.field public static final btn_lbl_Close:I = 0x7f15039f
+
+.field public static final btn_lbl_go_back:I = 0x7f1503a0
+
+.field public static final btn_lbl_later:I = 0x7f1503a1
+
+.field public static final btn_lbl_link_now:I = 0x7f1503a2
+
+.field public static final btn_lbl_unlink:I = 0x7f1503a3
+
+.field public static final btn_logout:I = 0x7f1503a6
+
+.field public static final btn_maybe_later:I = 0x7f1503a8
+
+.field public static final btn_no:I = 0x7f1503aa
+
+.field public static final btn_no_thanks:I = 0x7f1503ac
+
+.field public static final btn_ok:I = 0x7f1503ad
+
+.field public static final btn_okay:I = 0x7f1503ae
+
+.field public static final btn_request_for_review:I = 0x7f1503ba
+
+.field public static final btn_retry:I = 0x7f1503bd
+
+.field public static final btn_return_to_login:I = 0x7f1503be
+
+.field public static final btn_share_location:I = 0x7f1503c3
+
+.field public static final btn_tell_more:I = 0x7f1503c8
+
+.field public static final btn_try_again:I = 0x7f1503cb
+
+.field public static final btn_verify:I = 0x7f1503ce
+
+.field public static final btn_verify_v3:I = 0x7f1503d3
+
+.field public static final btn_view_profile_limits:I = 0x7f1503d5
+
+.field public static final btn_yes:I = 0x7f1503d9
+
+.field public static final buy_load_ad_unit:I = 0x7f1503ec
+
+.field public static final buyload_no_promo:I = 0x7f150400
+
+.field public static final buyload_no_promo_blton:I = 0x7f150401
+
+.field public static final call_notification_answer_action:I = 0x7f150408
+
+.field public static final call_notification_answer_video_action:I = 0x7f150409
+
+.field public static final call_notification_decline_action:I = 0x7f15040a
+
+.field public static final call_notification_hang_up_action:I = 0x7f15040b
+
+.field public static final call_notification_incoming_text:I = 0x7f15040c
+
+.field public static final call_notification_ongoing_text:I = 0x7f15040d
+
+.field public static final call_notification_screening_text:I = 0x7f15040e
+
+.field public static final campaign_appName:I = 0x7f15040f
+
+.field public static final campaign_iconUrl:I = 0x7f150410
+
+.field public static final campaign_imageUrl:I = 0x7f150411
+
+.field public static final cancel:I = 0x7f150412
+
+.field public static final cancel_optin_network:I = 0x7f150413
+
+.field public static final canceldownload:I = 0x7f150416
+
+.field public static final cash_in:I = 0x7f150428
+
+.field public static final cashin_barcode_input_amount_place_holder_text:I = 0x7f15043e
+
+.field public static final categories_guide_description:I = 0x7f150443
+
+.field public static final categories_guide_header:I = 0x7f150444
+
+.field public static final character_counter_content_description:I = 0x7f150461
+
+.field public static final character_counter_overflowed_content_description:I = 0x7f150462
+
+.field public static final character_counter_pattern:I = 0x7f150463
+
+.field public static final choose_authenticator_title:I = 0x7f150476
+
+.field public static final choose_user_account_title:I = 0x7f15047d
+
+.field public static final clear_text_end_icon_content_description:I = 0x7f15049d
+
+.field public static final clevertap_hps_manifest_entry:I = 0x7f15049f
+
+.field public static final close_drawer:I = 0x7f1504a6
+
+.field public static final close_sheet:I = 0x7f1504a7
+
+.field public static final close_string:I = 0x7f1504a8
+
+.field public static final com_moloco_sdk_xenoss_player_learn_more:I = 0x7f1504b2
+
+.field public static final com_moloco_sdk_xenoss_player_skip:I = 0x7f1504b3
+
+.field public static final common_google_play_services_enable_button:I = 0x7f1504b6
+
+.field public static final common_google_play_services_enable_text:I = 0x7f1504b7
+
+.field public static final common_google_play_services_enable_title:I = 0x7f1504b8
+
+.field public static final common_google_play_services_install_button:I = 0x7f1504b9
+
+.field public static final common_google_play_services_install_text:I = 0x7f1504ba
+
+.field public static final common_google_play_services_install_title:I = 0x7f1504bb
+
+.field public static final common_google_play_services_notification_channel_name:I = 0x7f1504bc
+
+.field public static final common_google_play_services_notification_ticker:I = 0x7f1504bd
+
+.field public static final common_google_play_services_signin_required_text:I = 0x7f1504be
+
+.field public static final common_google_play_services_signin_required_title:I = 0x7f1504bf
+
+.field public static final common_google_play_services_try_again_text:I = 0x7f1504c0
+
+.field public static final common_google_play_services_try_again_title:I = 0x7f1504c1
+
+.field public static final common_google_play_services_unknown_issue:I = 0x7f1504c2
+
+.field public static final common_google_play_services_unsupported_text:I = 0x7f1504c3
+
+.field public static final common_google_play_services_unsupported_title:I = 0x7f1504c4
+
+.field public static final common_google_play_services_update_button:I = 0x7f1504c5
+
+.field public static final common_google_play_services_update_text:I = 0x7f1504c6
+
+.field public static final common_google_play_services_update_title:I = 0x7f1504c7
+
+.field public static final common_google_play_services_updating_client_title:I = 0x7f1504c8
+
+.field public static final common_google_play_services_updating_text:I = 0x7f1504c9
+
+.field public static final common_google_play_services_wear_update_text:I = 0x7f1504ca
+
+.field public static final common_open_on_phone:I = 0x7f1504cb
+
+.field public static final common_signin_button_text:I = 0x7f1504d3
+
+.field public static final common_signin_button_text_long:I = 0x7f1504d4
+
+.field public static final complete_profile:I = 0x7f1504d7
+
+.field public static final confirm:I = 0x7f1504db
+
+.field public static final confirm_btn:I = 0x7f1504dc
+
+.field public static final confirm_btn_content_description:I = 0x7f1504dd
+
+.field public static final confirm_device_credential_password:I = 0x7f1504df
+
+.field public static final confirm_referral_recipient_list_header_text:I = 0x7f1504e2
+
+.field public static final confirm_transaction_title:I = 0x7f1504e3
+
+.field public static final confirmation:I = 0x7f1504e5
+
+.field public static final congrats_your_loan_application_is_successful:I = 0x7f1504fa
+
+.field public static final congratulations_you_can_now_tap_in_to_gcredit_for_payment_at_an_instant:I = 0x7f1504ff
+
+.field public static final consent:I = 0x7f150502
+
+.field public static final consent_api_error_message:I = 0x7f150503
+
+.field public static final consent_api_error_title:I = 0x7f150504
+
+.field public static final console_toggle_button_text:I = 0x7f150509
+
+.field public static final copy:I = 0x7f1505b0
+
+.field public static final copy_toast_msg:I = 0x7f1505b1
+
+.field public static final country_of_nationality:I = 0x7f1505b3
+
+.field public static final credit_loan_upto:I = 0x7f1505ba
+
+.field public static final ct_action_button_content_description:I = 0x7f1505bc
+
+.field public static final ct_fcm_fallback_notification_channel_label:I = 0x7f1505bd
+
+.field public static final ct_inapp_close_btn:I = 0x7f1505be
+
+.field public static final ct_inapp_gif:I = 0x7f1505bf
+
+.field public static final ct_inapp_img:I = 0x7f1505c0
+
+.field public static final ct_inapp_media:I = 0x7f1505c1
+
+.field public static final ct_inbox_back_button_content_description:I = 0x7f1505c2
+
+.field public static final ct_inbox_icon_content_description:I = 0x7f1505c3
+
+.field public static final ct_inbox_image_content_description:I = 0x7f1505c4
+
+.field public static final ct_inbox_media_content_description:I = 0x7f1505c5
+
+.field public static final ct_mute_button_content_description:I = 0x7f1505c6
+
+.field public static final ct_notification_big_picture_alt_text:I = 0x7f1505c7
+
+.field public static final ct_pip_collapse_button_content_description:I = 0x7f1505c8
+
+.field public static final ct_pip_expand_button_content_description:I = 0x7f1505c9
+
+.field public static final ct_pip_pause_button_content_description:I = 0x7f1505ca
+
+.field public static final ct_pip_play_button_content_description:I = 0x7f1505cb
+
+.field public static final ct_unmute_button_content_description:I = 0x7f1505cc
+
+.field public static final cta_cancel:I = 0x7f1505ce
+
+.field public static final cta_get_fully_verified:I = 0x7f1505d0
+
+.field public static final cta_get_verified_now:I = 0x7f1505d1
+
+.field public static final cta_go_to_messenger:I = 0x7f1505d2
+
+.field public static final cta_ok:I = 0x7f1505d6
+
+.field public static final cta_okay:I = 0x7f1505d7
+
+.field public static final currency_php:I = 0x7f1505db
+
+.field public static final current_phone:I = 0x7f1505e1
+
+.field public static final customer_referral_footer_agreement_message:I = 0x7f1505e3
+
+.field public static final data_capture_failed:I = 0x7f1505ec
+
+.field public static final deactivate:I = 0x7f1505f6
+
+.field public static final debit_pull_bank_bpi_code:I = 0x7f1505f7
+
+.field public static final debit_pull_bank_bpi_legal_name:I = 0x7f1505f8
+
+.field public static final debit_pull_bank_ub_code:I = 0x7f1505f9
+
+.field public static final debit_pull_kyc_message:I = 0x7f1505fa
+
+.field public static final debit_pull_kyc_title:I = 0x7f1505fb
+
+.field public static final deeplink_env:I = 0x7f1505fc
+
+.field public static final default_bank_nickname:I = 0x7f1505fd
+
+.field public static final default_error_message:I = 0x7f1505fe
+
+.field public static final default_error_msg:I = 0x7f1505ff
+
+.field public static final default_error_title:I = 0x7f150600
+
+.field public static final default_passcode_mismatch_error:I = 0x7f150603
+
+.field public static final default_popup_window_title:I = 0x7f150604
+
+.field public static final defaults:I = 0x7f15060a
+
+.field public static final define_zxingandroidembedded:I = 0x7f15060b
+
+.field public static final desc:I = 0x7f15061d
+
+.field public static final desc_learn_more_tap_and_go:I = 0x7f150624
+
+.field public static final description_contact_access:I = 0x7f150630
+
+.field public static final description_item_bank_logo:I = 0x7f150633
+
+.field public static final description_please_switch_to_mobile_data:I = 0x7f150634
+
+.field public static final device_management:I = 0x7f150639
+
+.field public static final dialog_button_walk_me_discover:I = 0x7f15063e
+
+.field public static final dialog_header_unlink_unionbank_account:I = 0x7f15064a
+
+.field public static final dialog_message_outside_philippines:I = 0x7f150651
+
+.field public static final dialog_message_unlink_unionbank_account:I = 0x7f150655
+
+.field public static final dialog_processing:I = 0x7f150656
+
+.field public static final dialog_title_outside_philippines:I = 0x7f15065e
+
+.field public static final dialog_title_walk_me_contact_list:I = 0x7f150661
+
+.field public static final dialog_title_walk_me_express_send:I = 0x7f150662
+
+.field public static final dialog_title_walk_me_gcash_padala:I = 0x7f150663
+
+.field public static final dialog_title_walk_me_something_new:I = 0x7f150666
+
+.field public static final dialog_walk_me_profile_limit_daily_outgoing_body:I = 0x7f150667
+
+.field public static final dialog_walk_me_profile_limit_incoming_body:I = 0x7f150668
+
+.field public static final dialog_walk_me_profile_limit_incoming_title:I = 0x7f150669
+
+.field public static final dialog_walk_me_profile_limit_kyc_body:I = 0x7f15066a
+
+.field public static final dialog_walk_me_profile_limit_kyc_title:I = 0x7f15066b
+
+.field public static final dialog_walk_me_profile_limit_monthly_outgoing_body:I = 0x7f15066c
+
+.field public static final dialog_walk_me_profile_limit_outgoing_title:I = 0x7f15066d
+
+.field public static final dialog_walk_me_profile_limit_wallet_limit_body:I = 0x7f15066e
+
+.field public static final dialog_walk_me_profile_limit_wallet_limit_title:I = 0x7f15066f
+
+.field public static final dialog_walk_me_something_new_for_you:I = 0x7f150670
+
+.field public static final dialog_walk_me_something_new_for_you_heart:I = 0x7f150671
+
+.field public static final didn_t_get_the_code:I = 0x7f150674
+
+.field public static final dimension:I = 0x7f150675
+
+.field public static final do_it_later:I = 0x7f150681
+
+.field public static final do_it_later_1:I = 0x7f150682
+
+.field public static final download:I = 0x7f15068b
+
+.field public static final download_limit:I = 0x7f15068d
+
+.field public static final downloadfail:I = 0x7f15068e
+
+.field public static final downloading:I = 0x7f15068f
+
+.field public static final downloadsuccess:I = 0x7f150690
+
+.field public static final dp_account_linking_maintenance_title:I = 0x7f150691
+
+.field public static final dp_cash_in_bank_maintenance_title:I = 0x7f150692
+
+.field public static final dp_cash_in_maintenance_title:I = 0x7f150693
+
+.field public static final dp_gcash_wallet_limit_message:I = 0x7f150694
+
+.field public static final dp_gcash_wallet_limit_title:I = 0x7f150695
+
+.field public static final dp_label_amount:I = 0x7f150696
+
+.field public static final dp_label_bank:I = 0x7f150697
+
+.field public static final dp_label_date:I = 0x7f150698
+
+.field public static final dp_label_from:I = 0x7f150699
+
+.field public static final dp_label_instapay:I = 0x7f15069a
+
+.field public static final dp_label_ref_no:I = 0x7f15069b
+
+.field public static final dp_label_sent_via_gcash:I = 0x7f15069c
+
+.field public static final dp_label_total:I = 0x7f15069d
+
+.field public static final dp_label_transfer_method:I = 0x7f15069e
+
+.field public static final dp_linking_bank_maintenance_title:I = 0x7f15069f
+
+.field public static final dp_maybe_later_button:I = 0x7f1506a0
+
+.field public static final dp_monthly_limit_inline_error:I = 0x7f1506a1
+
+.field public static final dp_monthly_transaction_limit_message:I = 0x7f1506a2
+
+.field public static final dp_monthly_transaction_limit_title:I = 0x7f1506a3
+
+.field public static final dp_my_linked_banks_maintenance_title:I = 0x7f1506a4
+
+.field public static final dp_not_enough_space_error:I = 0x7f1506a5
+
+.field public static final dp_or_success_message:I = 0x7f1506a6
+
+.field public static final dp_re_link_now_button:I = 0x7f1506a7
+
+.field public static final dp_re_link_unlinking_error_message:I = 0x7f1506a8
+
+.field public static final dp_re_link_unlinking_error_title:I = 0x7f1506a9
+
+.field public static final dp_receipt_max_save_message:I = 0x7f1506aa
+
+.field public static final dp_receipt_save_message:I = 0x7f1506ab
+
+.field public static final dp_receipt_save_title:I = 0x7f1506ac
+
+.field public static final dp_unlink_bank_maintenance_title:I = 0x7f1506ad
+
+.field public static final dp_wallet_limit_inline_error:I = 0x7f1506ae
+
+.field public static final dropdown_menu:I = 0x7f1506af
+
+.field public static final dtr_network_unstable_message:I = 0x7f1506bd
+
+.field public static final dtr_network_unstable_title:I = 0x7f1506be
+
+.field public static final dyAction_getClick:I = 0x7f1506cf
+
+.field public static final dyAction_getLogicClick:I = 0x7f1506d0
+
+.field public static final dyAction_getLongClick:I = 0x7f1506d1
+
+.field public static final dyAction_getMove:I = 0x7f1506d2
+
+.field public static final dyAction_getWobble:I = 0x7f1506d3
+
+.field public static final dyEffect_getCountDown:I = 0x7f1506d4
+
+.field public static final dyEffect_getVisible:I = 0x7f1506d5
+
+.field public static final dyEffect_getVisibleParam:I = 0x7f1506d6
+
+.field public static final dyEffect_getWobble:I = 0x7f1506d7
+
+.field public static final dyStrategy_feedback:I = 0x7f1506d8
+
+.field public static final dyStrategy_getActivity:I = 0x7f1506d9
+
+.field public static final dyStrategy_getClose:I = 0x7f1506da
+
+.field public static final dyStrategy_getDeeplink:I = 0x7f1506db
+
+.field public static final dyStrategy_getDownload:I = 0x7f1506dc
+
+.field public static final dyStrategy_notice:I = 0x7f1506dd
+
+.field public static final dyStrategy_permissionInfo:I = 0x7f1506de
+
+.field public static final dyStrategy_privateAddress:I = 0x7f1506df
+
+.field public static final ePera_toolbar_title:I = 0x7f1506e0
+
+.field public static final eight_digit_ref_num:I = 0x7f1506fb
+
+.field public static final eleven_digit_ref_num:I = 0x7f1506fe
+
+.field public static final email:I = 0x7f150702
+
+.field public static final email_cta_1:I = 0x7f150706
+
+.field public static final email_cta_2:I = 0x7f150707
+
+.field public static final email_cta_new_1:I = 0x7f150708
+
+.field public static final email_cta_new_2:I = 0x7f150709
+
+.field public static final email_message:I = 0x7f15070a
+
+.field public static final email_message_new:I = 0x7f15070b
+
+.field public static final email_title:I = 0x7f15070d
+
+.field public static final email_title_new:I = 0x7f15070e
+
+.field public static final empty_message:I = 0x7f150712
+
+.field public static final enable_biometrics:I = 0x7f15071b
+
+.field public static final enable_notifications_to_receive_the_otp_code:I = 0x7f15071c
+
+.field public static final enrolled_data_missing:I = 0x7f15071f
+
+.field public static final enter_amount_pay:I = 0x7f150722
+
+.field public static final enter_minimum_for_buy:I = 0x7f150725
+
+.field public static final enter_minimum_for_buy_p:I = 0x7f150726
+
+.field public static final enter_minimum_of_php_for_buy:I = 0x7f150727
+
+.field public static final epera:I = 0x7f15072d
+
+.field public static final epera_kyc_summary_submit_button_epera:I = 0x7f15072e
+
+.field public static final epera_kyc_summary_update_account_info_button:I = 0x7f15072f
+
+.field public static final err_please_try_again_later:I = 0x7f150736
+
+.field public static final err_title_001:I = 0x7f150737
+
+.field public static final err_title_default:I = 0x7f150738
+
+.field public static final error_a11y_label:I = 0x7f15073a
+
+.field public static final error_activity_required:I = 0x7f15073c
+
+.field public static final error_after_five_selfie_msg:I = 0x7f15073d
+
+.field public static final error_alt_button:I = 0x7f15073f
+
+.field public static final error_cancel:I = 0x7f150740
+
+.field public static final error_cimb_header:I = 0x7f150743
+
+.field public static final error_cimb_message:I = 0x7f150744
+
+.field public static final error_device_lock_disabled:I = 0x7f150747
+
+.field public static final error_face_capture_device_not_supported_msg:I = 0x7f150760
+
+.field public static final error_face_capture_device_not_supported_title:I = 0x7f150761
+
+.field public static final error_face_capture_os_not_supported_msg:I = 0x7f150762
+
+.field public static final error_face_capture_os_not_supported_title:I = 0x7f150763
+
+.field public static final error_face_capture_sdk_version_not_supported_msg:I = 0x7f150764
+
+.field public static final error_face_capture_sdk_version_not_supported_title:I = 0x7f150765
+
+.field public static final error_face_capture_system_error_msg:I = 0x7f150766
+
+.field public static final error_face_capture_system_error_title:I = 0x7f150767
+
+.field public static final error_fragment_ados_authenticator_init_failure:I = 0x7f15076c
+
+.field public static final error_fragment_authenticator_locked_perm:I = 0x7f15076d
+
+.field public static final error_fragment_authenticator_locked_temp:I = 0x7f15076e
+
+.field public static final error_fragment_authenticator_no_keys:I = 0x7f15076f
+
+.field public static final error_high_risk_msg:I = 0x7f150773
+
+.field public static final error_hw_unavailable:I = 0x7f150774
+
+.field public static final error_icon_content_description:I = 0x7f150775
+
+.field public static final error_keys_invalidated:I = 0x7f15077e
+
+.field public static final error_lockout:I = 0x7f15077f
+
+.field public static final error_max_amount:I = 0x7f150780
+
+.field public static final error_min_amount:I = 0x7f15078f
+
+.field public static final error_no_challenge:I = 0x7f15079c
+
+.field public static final error_no_keys:I = 0x7f15079d
+
+.field public static final error_no_prints:I = 0x7f15079e
+
+.field public static final error_no_private_key:I = 0x7f15079f
+
+.field public static final error_permanent_lockout:I = 0x7f1507aa
+
+.field public static final error_permission_denied:I = 0x7f1507ab
+
+.field public static final error_registration_three_times_daily_msg:I = 0x7f1507b1
+
+.field public static final error_registration_three_times_daily_title:I = 0x7f1507b2
+
+.field public static final error_selfie_register_image_saving_failed_msg:I = 0x7f1507c9
+
+.field public static final error_selfie_register_image_saving_failed_title:I = 0x7f1507ca
+
+.field public static final error_selfie_register_system_error_msg:I = 0x7f1507cb
+
+.field public static final error_selfie_register_system_error_title:I = 0x7f1507cc
+
+.field public static final error_sign:I = 0x7f1507ce
+
+.field public static final error_timeout:I = 0x7f1507d1
+
+.field public static final error_try_again_msg:I = 0x7f1507d7
+
+.field public static final error_try_again_title:I = 0x7f1507d8
+
+.field public static final error_unable_to_process:I = 0x7f1507d9
+
+.field public static final error_user_not_authenticated:I = 0x7f1507da
+
+.field public static final error_vendor:I = 0x7f1507db
+
+.field public static final exclusive_benefits:I = 0x7f150801
+
+.field public static final exit_gcash_app:I = 0x7f150803
+
+.field public static final exo_controls_cc_disabled_description:I = 0x7f150804
+
+.field public static final exo_controls_cc_enabled_description:I = 0x7f150805
+
+.field public static final exo_controls_custom_playback_speed:I = 0x7f150806
+
+.field public static final exo_controls_fastforward_description:I = 0x7f150807
+
+.field public static final exo_controls_fullscreen_enter_description:I = 0x7f150808
+
+.field public static final exo_controls_fullscreen_exit_description:I = 0x7f150809
+
+.field public static final exo_controls_hide:I = 0x7f15080a
+
+.field public static final exo_controls_next_description:I = 0x7f15080b
+
+.field public static final exo_controls_overflow_hide_description:I = 0x7f15080c
+
+.field public static final exo_controls_overflow_show_description:I = 0x7f15080d
+
+.field public static final exo_controls_pause_description:I = 0x7f15080e
+
+.field public static final exo_controls_play_description:I = 0x7f15080f
+
+.field public static final exo_controls_playback_speed:I = 0x7f150810
+
+.field public static final exo_controls_previous_description:I = 0x7f150811
+
+.field public static final exo_controls_repeat_all_description:I = 0x7f150812
+
+.field public static final exo_controls_repeat_off_description:I = 0x7f150813
+
+.field public static final exo_controls_repeat_one_description:I = 0x7f150814
+
+.field public static final exo_controls_rewind_description:I = 0x7f150815
+
+.field public static final exo_controls_seek_bar_description:I = 0x7f150816
+
+.field public static final exo_controls_settings_description:I = 0x7f150817
+
+.field public static final exo_controls_show:I = 0x7f150818
+
+.field public static final exo_controls_shuffle_off_description:I = 0x7f150819
+
+.field public static final exo_controls_shuffle_on_description:I = 0x7f15081a
+
+.field public static final exo_controls_stop_description:I = 0x7f15081b
+
+.field public static final exo_controls_time_placeholder:I = 0x7f15081c
+
+.field public static final exo_controls_vr_description:I = 0x7f15081d
+
+.field public static final exo_download_completed:I = 0x7f15081e
+
+.field public static final exo_download_description:I = 0x7f15081f
+
+.field public static final exo_download_downloading:I = 0x7f150820
+
+.field public static final exo_download_failed:I = 0x7f150821
+
+.field public static final exo_download_notification_channel_name:I = 0x7f150822
+
+.field public static final exo_download_paused:I = 0x7f150823
+
+.field public static final exo_download_paused_for_network:I = 0x7f150824
+
+.field public static final exo_download_paused_for_wifi:I = 0x7f150825
+
+.field public static final exo_download_removing:I = 0x7f150826
+
+.field public static final exo_item_list:I = 0x7f150827
+
+.field public static final exo_track_bitrate:I = 0x7f150828
+
+.field public static final exo_track_mono:I = 0x7f150829
+
+.field public static final exo_track_resolution:I = 0x7f15082a
+
+.field public static final exo_track_role_alternate:I = 0x7f15082b
+
+.field public static final exo_track_role_closed_captions:I = 0x7f15082c
+
+.field public static final exo_track_role_commentary:I = 0x7f15082d
+
+.field public static final exo_track_role_supplementary:I = 0x7f15082e
+
+.field public static final exo_track_selection_auto:I = 0x7f15082f
+
+.field public static final exo_track_selection_none:I = 0x7f150830
+
+.field public static final exo_track_selection_title_audio:I = 0x7f150831
+
+.field public static final exo_track_selection_title_text:I = 0x7f150832
+
+.field public static final exo_track_selection_title_video:I = 0x7f150833
+
+.field public static final exo_track_stereo:I = 0x7f150834
+
+.field public static final exo_track_surround:I = 0x7f150835
+
+.field public static final exo_track_surround_5_point_1:I = 0x7f150836
+
+.field public static final exo_track_surround_7_point_1:I = 0x7f150837
+
+.field public static final exo_track_unknown:I = 0x7f150838
+
+.field public static final expand_button_title:I = 0x7f150839
+
+.field public static final expires_on:I = 0x7f15083d
+
+.field public static final expiry_date_label:I = 0x7f15083e
+
+.field public static final exposed_dropdown_menu_content_description:I = 0x7f150841
+
+.field public static final express_send_ad_unit:I = 0x7f150843
+
+.field public static final fab_transformation_scrim_behavior:I = 0x7f150852
+
+.field public static final fab_transformation_sheet_behavior:I = 0x7f150853
+
+.field public static final facebook_app_id:I = 0x7f150854
+
+.field public static final fallback_menu_item_copy_link:I = 0x7f15085a
+
+.field public static final fallback_menu_item_open_in_browser:I = 0x7f15085b
+
+.field public static final fallback_menu_item_share_link:I = 0x7f15085c
+
+.field public static final fb_login_protocol_scheme:I = 0x7f150860
+
+.field public static final fcm_fallback_notification_channel_label:I = 0x7f150863
+
+.field public static final featured_products_guide_description:I = 0x7f15086b
+
+.field public static final featured_products_guide_header:I = 0x7f15086c
+
+.field public static final fingerprint_cancel:I = 0x7f15087f
+
+.field public static final fingerprint_dialog_touch_sensor:I = 0x7f150880
+
+.field public static final fingerprint_enroll:I = 0x7f150881
+
+.field public static final fingerprint_enroll_complete:I = 0x7f150882
+
+.field public static final fingerprint_enroll_failed:I = 0x7f150883
+
+.field public static final fingerprint_error_hw_not_available:I = 0x7f150884
+
+.field public static final fingerprint_error_hw_not_present:I = 0x7f150885
+
+.field public static final fingerprint_error_lockout:I = 0x7f150886
+
+.field public static final fingerprint_error_no_fingerprints:I = 0x7f150887
+
+.field public static final fingerprint_error_user_canceled:I = 0x7f150888
+
+.field public static final fingerprint_not_recognized:I = 0x7f150889
+
+.field public static final fingerprint_verify:I = 0x7f15088a
+
+.field public static final fingerprint_verify_complete:I = 0x7f15088b
+
+.field public static final fingerprint_verify_failed:I = 0x7f15088c
+
+.field public static final fingerprint_verify_warning:I = 0x7f15088d
+
+.field public static final for_your_safety_account_locked:I = 0x7f1508a2
+
+.field public static final for_your_security:I = 0x7f1508a5
+
+.field public static final format_counter:I = 0x7f1508ab
+
+.field public static final full_name:I = 0x7f1508b5
+
+.field public static final gCredit:I = 0x7f1508d8
+
+.field public static final g_forest_default_emission_unit:I = 0x7f1508d9
+
+.field public static final g_forest_default_emission_value:I = 0x7f1508da
+
+.field public static final g_forest_description:I = 0x7f1508db
+
+.field public static final gaming_label_access_placeholder:I = 0x7f1508de
+
+.field public static final gaming_partner_information_label_placeholder:I = 0x7f1508df
+
+.field public static final gaming_toolbar_title:I = 0x7f1508e0
+
+.field public static final gcash:I = 0x7f15090b
+
+.field public static final gcash_contacts_message_1:I = 0x7f150910
+
+.field public static final gcash_contacts_message_2:I = 0x7f150911
+
+.field public static final gcash_contacts_message_3:I = 0x7f150912
+
+.field public static final gcash_contacts_message_4:I = 0x7f150913
+
+.field public static final gcash_contacts_message_5:I = 0x7f150914
+
+.field public static final gcash_contacts_message_6:I = 0x7f150915
+
+.field public static final gcash_contacts_message_7:I = 0x7f150916
+
+.field public static final gcash_contacts_message_8:I = 0x7f150917
+
+.field public static final gcash_contacts_title_1:I = 0x7f150918
+
+.field public static final gcash_contacts_title_2:I = 0x7f150919
+
+.field public static final gcash_contacts_title_3:I = 0x7f15091a
+
+.field public static final gcash_contacts_title_4:I = 0x7f15091b
+
+.field public static final gcash_contacts_title_5:I = 0x7f15091c
+
+.field public static final gcash_contacts_title_6:I = 0x7f15091d
+
+.field public static final gcash_contacts_title_7:I = 0x7f15091e
+
+.field public static final gcash_contacts_title_8:I = 0x7f15091f
+
+.field public static final gcash_jr:I = 0x7f150925
+
+.field public static final gcash_jr_dialog_message:I = 0x7f150926
+
+.field public static final gcash_jr_dialog_title:I = 0x7f150927
+
+.field public static final gcashjr_maintenance_screen_header:I = 0x7f150939
+
+.field public static final gcashjr_maintenance_screen_message:I = 0x7f15093a
+
+.field public static final gcredit:I = 0x7f150944
+
+.field public static final gcredit_application_message:I = 0x7f15094a
+
+.field public static final gcredit_application_successful:I = 0x7f15094b
+
+.field public static final gcredit_due_title:I = 0x7f150977
+
+.field public static final gcredit_management_auto_payment_message:I = 0x7f1509d8
+
+.field public static final gcredit_management_auto_payment_title:I = 0x7f1509d9
+
+.field public static final gcredit_management_breakdown_message:I = 0x7f1509da
+
+.field public static final gcredit_management_breakdown_title:I = 0x7f1509db
+
+.field public static final gcredit_management_credit_account_message:I = 0x7f1509dc
+
+.field public static final gcredit_management_credit_account_title:I = 0x7f1509dd
+
+.field public static final gcredit_management_header_message:I = 0x7f1509de
+
+.field public static final gcredit_management_header_title:I = 0x7f1509df
+
+.field public static final gcredit_management_transaction_message:I = 0x7f1509e0
+
+.field public static final gcredit_management_transaction_title:I = 0x7f1509e1
+
+.field public static final gcredit_next_amount_due:I = 0x7f1509ed
+
+.field public static final gcredit_next_due_date:I = 0x7f1509ee
+
+.field public static final gcredit_payment:I = 0x7f1509fc
+
+.field public static final gcredit_payment_showcase_amount_input_message:I = 0x7f1509ff
+
+.field public static final gcredit_payment_showcase_amount_input_title:I = 0x7f150a00
+
+.field public static final gcredit_payment_showcase_options_message:I = 0x7f150a01
+
+.field public static final gcredit_payment_showcase_options_title:I = 0x7f150a02
+
+.field public static final gcredit_pending_transaction_title:I = 0x7f150a04
+
+.field public static final gcredit_reactivation_dialog_header:I = 0x7f150a0f
+
+.field public static final gcredit_reactivation_dialog_message:I = 0x7f150a10
+
+.field public static final gcredit_receipt_date:I = 0x7f150a13
+
+.field public static final gcredit_receipt_dummy_reference:I = 0x7f150a17
+
+.field public static final gcredit_recipt_ref_no:I = 0x7f150a1b
+
+.field public static final gcredit_remaining_amount_value:I = 0x7f150a1d
+
+.field public static final gcredit_success_payment_title:I = 0x7f150a2c
+
+.field public static final gcrypto_maintenance_header:I = 0x7f150a75
+
+.field public static final gcrypto_maintenance_message:I = 0x7f150a76
+
+.field public static final gdeals_maintenance_message:I = 0x7f150a7b
+
+.field public static final gdeals_maintenance_title:I = 0x7f150a7c
+
+.field public static final gds_carbon_default_unit:I = 0x7f150a7d
+
+.field public static final gds_carbon_emission_toast_description:I = 0x7f150a7e
+
+.field public static final gds_label_active:I = 0x7f150a7f
+
+.field public static final gds_label_ads_remind_me_later:I = 0x7f150a80
+
+.field public static final gds_label_inactive:I = 0x7f150a81
+
+.field public static final gds_network_body_access_restricted:I = 0x7f150a82
+
+.field public static final gds_network_body_authorization_failed:I = 0x7f150a83
+
+.field public static final gds_network_body_bad_gateway:I = 0x7f150a84
+
+.field public static final gds_network_body_content_missing:I = 0x7f150a85
+
+.field public static final gds_network_body_gateway_timeout:I = 0x7f150a86
+
+.field public static final gds_network_body_generic_network_error:I = 0x7f150a87
+
+.field public static final gds_network_body_internal_server_error:I = 0x7f150a88
+
+.field public static final gds_network_body_invalid_request:I = 0x7f150a89
+
+.field public static final gds_network_body_request_failed:I = 0x7f150a8a
+
+.field public static final gds_network_body_request_timed_out:I = 0x7f150a8b
+
+.field public static final gds_network_body_request_unprocessed:I = 0x7f150a8c
+
+.field public static final gds_network_body_select_resource:I = 0x7f150a8d
+
+.field public static final gds_network_body_service_unavailable:I = 0x7f150a8e
+
+.field public static final gds_network_cta_learn_more:I = 0x7f150a8f
+
+.field public static final gds_network_cta_okay:I = 0x7f150a90
+
+.field public static final gds_network_cta_try_again:I = 0x7f150a91
+
+.field public static final gds_network_title_access_restricted:I = 0x7f150a92
+
+.field public static final gds_network_title_authorization_failed:I = 0x7f150a93
+
+.field public static final gds_network_title_bad_gateway:I = 0x7f150a94
+
+.field public static final gds_network_title_content_missing:I = 0x7f150a95
+
+.field public static final gds_network_title_gateway_timeout:I = 0x7f150a96
+
+.field public static final gds_network_title_generic_network_error:I = 0x7f150a97
+
+.field public static final gds_network_title_internal_server_error:I = 0x7f150a98
+
+.field public static final gds_network_title_invalid_request:I = 0x7f150a99
+
+.field public static final gds_network_title_request_failed:I = 0x7f150a9a
+
+.field public static final gds_network_title_request_timed_out:I = 0x7f150a9b
+
+.field public static final gds_network_title_request_unprocessed:I = 0x7f150a9c
+
+.field public static final gds_network_title_select_resource:I = 0x7f150a9d
+
+.field public static final gds_network_title_service_unavailable:I = 0x7f150a9e
+
+.field public static final generate_otp_endpoint_v1:I = 0x7f150aa0
+
+.field public static final generate_qr_error_message:I = 0x7f150aa4
+
+.field public static final generic_error_no_device_credential:I = 0x7f150aa7
+
+.field public static final generic_error_no_keyguard:I = 0x7f150aa8
+
+.field public static final generic_error_user_canceled:I = 0x7f150aa9
+
+.field public static final get_fully_verified:I = 0x7f150ab4
+
+.field public static final get_help:I = 0x7f150ab6
+
+.field public static final gfund_maintenance_header:I = 0x7f150ac7
+
+.field public static final gfund_maintenance_message:I = 0x7f150ac8
+
+.field public static final ggives:I = 0x7f150acb
+
+.field public static final ggives_account_to_activate:I = 0x7f150acd
+
+.field public static final ggives_activate_this_option:I = 0x7f150acf
+
+.field public static final ggives_available_for_installment:I = 0x7f150af4
+
+.field public static final ggives_available_loan:I = 0x7f150af6
+
+.field public static final ggives_available_zero_percent_interest:I = 0x7f150afa
+
+.field public static final ggives_dashboard_activate_ggives_message:I = 0x7f150b0f
+
+.field public static final ggives_dashboard_activate_ggives_title:I = 0x7f150b10
+
+.field public static final ggives_dashboard_my_loans_message:I = 0x7f150b12
+
+.field public static final ggives_dashboard_my_loans_title:I = 0x7f150b13
+
+.field public static final ggives_dashboard_paano_gamitin_shop_category_message:I = 0x7f150b14
+
+.field public static final ggives_dashboard_paano_gamitin_shop_category_message_locked:I = 0x7f150b15
+
+.field public static final ggives_dashboard_shop_category_message:I = 0x7f150b16
+
+.field public static final ggives_dashboard_shop_category_title:I = 0x7f150b17
+
+.field public static final ggives_learn_more:I = 0x7f150b79
+
+.field public static final ggives_management_breakdown_message:I = 0x7f150b98
+
+.field public static final ggives_management_breakdown_title:I = 0x7f150b99
+
+.field public static final ggives_management_ggives_documents_message:I = 0x7f150b9f
+
+.field public static final ggives_management_ggives_documents_title:I = 0x7f150ba0
+
+.field public static final ggives_management_payment_schedule_message:I = 0x7f150ba8
+
+.field public static final ggives_management_payment_schedule_title:I = 0x7f150ba9
+
+.field public static final ggives_management_top_message:I = 0x7f150bad
+
+.field public static final ggives_management_top_title:I = 0x7f150bae
+
+.field public static final ggives_management_transaction_message:I = 0x7f150baf
+
+.field public static final ggives_management_transaction_title:I = 0x7f150bb0
+
+.field public static final ggives_management_view_charges_breakdown:I = 0x7f150bb2
+
+.field public static final ggives_okay:I = 0x7f150bc1
+
+.field public static final ggives_payment_showcase_enter_amount_message:I = 0x7f150bfa
+
+.field public static final ggives_payment_showcase_enter_amount_title:I = 0x7f150bfb
+
+.field public static final ggives_payment_showcase_full_payment_message:I = 0x7f150bfc
+
+.field public static final ggives_payment_showcase_full_payment_title:I = 0x7f150bfd
+
+.field public static final ggives_payment_showcase_half_payment_message:I = 0x7f150bfe
+
+.field public static final ggives_payment_showcase_half_payment_title:I = 0x7f150bff
+
+.field public static final ggives_payment_showcase_payment_options_message:I = 0x7f150c00
+
+.field public static final ggives_payment_showcase_payment_options_title:I = 0x7f150c01
+
+.field public static final ggives_payment_showcase_subtitle:I = 0x7f150c02
+
+.field public static final ggives_payment_showcase_title:I = 0x7f150c03
+
+.field public static final ggives_payment_showcase_title_enter_amount:I = 0x7f150c04
+
+.field public static final ggives_payment_showcase_title_pay_half:I = 0x7f150c05
+
+.field public static final ggives_payment_start_message:I = 0x7f150c06
+
+.field public static final ggives_payment_start_title:I = 0x7f150c07
+
+.field public static final ginsure:I = 0x7f150c6c
+
+.field public static final ginvest:I = 0x7f150c74
+
+.field public static final gloan:I = 0x7f150c7a
+
+.field public static final go_back_to_dashboard:I = 0x7f150cc9
+
+.field public static final go_to_login:I = 0x7f150cd3
+
+.field public static final google_pay:I = 0x7f150cdd
+
+.field public static final griver_about:I = 0x7f150ce1
+
+.field public static final griver_access_bluetooth:I = 0x7f150ce2
+
+.field public static final griver_access_microphone:I = 0x7f150ce3
+
+.field public static final griver_access_your_album:I = 0x7f150ce4
+
+.field public static final griver_access_your_album_and_camera:I = 0x7f150ce5
+
+.field public static final griver_access_your_camera:I = 0x7f150ce6
+
+.field public static final griver_access_your_contact:I = 0x7f150ce7
+
+.field public static final griver_access_your_current_location:I = 0x7f150ce8
+
+.field public static final griver_add_contact:I = 0x7f150ce9
+
+.field public static final griver_add_favorites:I = 0x7f150cea
+
+.field public static final griver_add_favority:I = 0x7f150ceb
+
+.field public static final griver_album:I = 0x7f150cec
+
+.field public static final griver_all:I = 0x7f150ced
+
+.field public static final griver_allow:I = 0x7f150cee
+
+.field public static final griver_allow_this_app_to:I = 0x7f150cef
+
+.field public static final griver_app_id_exception:I = 0x7f150cf0
+
+.field public static final griver_app_not_exist:I = 0x7f150cf1
+
+.field public static final griver_app_removed:I = 0x7f150cf2
+
+.field public static final griver_app_suspended:I = 0x7f150cf3
+
+.field public static final griver_audio_recording:I = 0x7f150cf4
+
+.field public static final griver_auth_keep_no_ask:I = 0x7f150cf5
+
+.field public static final griver_back:I = 0x7f150cf6
+
+.field public static final griver_bar_back_to_home:I = 0x7f150cf7
+
+.field public static final griver_bluetooth:I = 0x7f150cf8
+
+.field public static final griver_camera:I = 0x7f150cf9
+
+.field public static final griver_camera_lower:I = 0x7f150cfa
+
+.field public static final griver_cancel:I = 0x7f150cfb
+
+.field public static final griver_close:I = 0x7f150cfc
+
+.field public static final griver_completed:I = 0x7f150cfd
+
+.field public static final griver_confirm:I = 0x7f150cfe
+
+.field public static final griver_contact:I = 0x7f150cff
+
+.field public static final griver_contact_lower:I = 0x7f150d00
+
+.field public static final griver_core_create_page_failed:I = 0x7f150d01
+
+.field public static final griver_core_location_need_permission:I = 0x7f150d02
+
+.field public static final griver_core_prompt_message_placeholder:I = 0x7f150d03
+
+.field public static final griver_core_share_request_fail:I = 0x7f150d04
+
+.field public static final griver_default_error_page_app_load_failed:I = 0x7f150d05
+
+.field public static final griver_default_error_page_app_not_exist:I = 0x7f150d06
+
+.field public static final griver_default_error_page_app_removed:I = 0x7f150d07
+
+.field public static final griver_default_error_page_mp_load_failed:I = 0x7f150d08
+
+.field public static final griver_default_error_page_mp_not_exist:I = 0x7f150d09
+
+.field public static final griver_default_error_page_mp_removed:I = 0x7f150d0a
+
+.field public static final griver_default_error_page_no_permission:I = 0x7f150d0b
+
+.field public static final griver_default_error_page_page_not_allowed:I = 0x7f150d0c
+
+.field public static final griver_device_go_to_permission_settings_to_enable:I = 0x7f150d0d
+
+.field public static final griver_dont_allow:I = 0x7f150d0e
+
+.field public static final griver_doodle:I = 0x7f150d0f
+
+.field public static final griver_enable:I = 0x7f150d10
+
+.field public static final griver_favorited:I = 0x7f150d11
+
+.field public static final griver_favority_max:I = 0x7f150d12
+
+.field public static final griver_feedback:I = 0x7f150d13
+
+.field public static final griver_file_name_pattern:I = 0x7f150d14
+
+.field public static final griver_go_back:I = 0x7f150d15
+
+.field public static final griver_go_to_enable_permission:I = 0x7f150d16
+
+.field public static final griver_h5_add_contact_create:I = 0x7f150d17
+
+.field public static final griver_h5_add_contact_update:I = 0x7f150d18
+
+.field public static final griver_h5_error_message_failed_to_open_this_page:I = 0x7f150d19
+
+.field public static final griver_h5_error_message_network_connection:I = 0x7f150d1a
+
+.field public static final griver_h5_error_message_not_network_connected_to_internet:I = 0x7f150d1b
+
+.field public static final griver_h5_error_message_please_refresh_later:I = 0x7f150d1c
+
+.field public static final griver_h5_error_message_unknown_error:I = 0x7f150d1d
+
+.field public static final griver_h5_error_title:I = 0x7f150d1e
+
+.field public static final griver_hint:I = 0x7f150d1f
+
+.field public static final griver_home:I = 0x7f150d20
+
+.field public static final griver_iconfont_add:I = 0x7f150d21
+
+.field public static final griver_iconfont_add_user:I = 0x7f150d22
+
+.field public static final griver_iconfont_back:I = 0x7f150d23
+
+.field public static final griver_iconfont_cancel:I = 0x7f150d24
+
+.field public static final griver_iconfont_search:I = 0x7f150d25
+
+.field public static final griver_iconfont_user_setting:I = 0x7f150d26
+
+.field public static final griver_iconfont_voice:I = 0x7f150d27
+
+.field public static final griver_image_empty_tips:I = 0x7f150d28
+
+.field public static final griver_image_flashlight_closed:I = 0x7f150d29
+
+.field public static final griver_image_flashlight_opend:I = 0x7f150d2a
+
+.field public static final griver_image_iconfont_back:I = 0x7f150d2b
+
+.field public static final griver_image_max_message:I = 0x7f150d2c
+
+.field public static final griver_image_no_photo:I = 0x7f150d2d
+
+.field public static final griver_image_permisson_rationale:I = 0x7f150d2e
+
+.field public static final griver_image_preview:I = 0x7f150d2f
+
+.field public static final griver_image_record_again:I = 0x7f150d30
+
+.field public static final griver_image_record_video:I = 0x7f150d31
+
+.field public static final griver_image_save_to_phone:I = 0x7f150d32
+
+.field public static final griver_image_select:I = 0x7f150d33
+
+.field public static final griver_image_select_photo_count:I = 0x7f150d34
+
+.field public static final griver_image_select_photo_from_album:I = 0x7f150d35
+
+.field public static final griver_image_show_origin:I = 0x7f150d36
+
+.field public static final griver_image_take_picture:I = 0x7f150d37
+
+.field public static final griver_image_this_month:I = 0x7f150d38
+
+.field public static final griver_image_tips_unable_to_flashlight:I = 0x7f150d39
+
+.field public static final griver_image_unit_pic:I = 0x7f150d3a
+
+.field public static final griver_image_use_camera:I = 0x7f150d3b
+
+.field public static final griver_image_use_photo:I = 0x7f150d3c
+
+.field public static final griver_images:I = 0x7f150d3d
+
+.field public static final griver_lack_read_external_perission:I = 0x7f150d3e
+
+.field public static final griver_loading:I = 0x7f150d3f
+
+.field public static final griver_loading_progress_text:I = 0x7f150d40
+
+.field public static final griver_location:I = 0x7f150d41
+
+.field public static final griver_location_lower:I = 0x7f150d42
+
+.field public static final griver_location_service:I = 0x7f150d43
+
+.field public static final griver_map_choose_location:I = 0x7f150d44
+
+.field public static final griver_map_minutes:I = 0x7f150d45
+
+.field public static final griver_map_poiselect_searching:I = 0x7f150d46
+
+.field public static final griver_menu_mini_bluetooth:I = 0x7f150d47
+
+.field public static final griver_menu_mini_location:I = 0x7f150d48
+
+.field public static final griver_menu_mini_record:I = 0x7f150d49
+
+.field public static final griver_microphone:I = 0x7f150d4a
+
+.field public static final griver_microphone_lower:I = 0x7f150d4b
+
+.field public static final griver_more:I = 0x7f150d4c
+
+.field public static final griver_no_album_permission_tip:I = 0x7f150d4d
+
+.field public static final griver_no_camera_permission_tip:I = 0x7f150d4e
+
+.field public static final griver_no_permission_used:I = 0x7f150d4f
+
+.field public static final griver_not_favorited:I = 0x7f150d50
+
+.field public static final griver_notification:I = 0x7f150d51
+
+.field public static final griver_ok:I = 0x7f150d52
+
+.field public static final griver_open_document:I = 0x7f150d53
+
+.field public static final griver_open_file_with:I = 0x7f150d54
+
+.field public static final griver_open_setting_intro:I = 0x7f150d55
+
+.field public static final griver_open_settings:I = 0x7f150d56
+
+.field public static final griver_open_specific_permission:I = 0x7f150d57
+
+.field public static final griver_origin:I = 0x7f150d58
+
+.field public static final griver_please_select:I = 0x7f150d59
+
+.field public static final griver_prepare_app_failed:I = 0x7f150d5a
+
+.field public static final griver_prepare_app_failed_error_code:I = 0x7f150d5b
+
+.field public static final griver_prepare_app_failed_inspection_not_integrated:I = 0x7f150d5c
+
+.field public static final griver_prepare_app_name_default:I = 0x7f150d5d
+
+.field public static final griver_prepare_download_failed:I = 0x7f150d5e
+
+.field public static final griver_prepare_dynamic_resource_load_failed:I = 0x7f150d5f
+
+.field public static final griver_prepare_no_app_info:I = 0x7f150d60
+
+.field public static final griver_prepare_timeout:I = 0x7f150d61
+
+.field public static final griver_prepare_unknown_error:I = 0x7f150d62
+
+.field public static final griver_prepare_unzip_failed:I = 0x7f150d63
+
+.field public static final griver_process_h5_permession:I = 0x7f150d64
+
+.field public static final griver_process_h5_permession_allow:I = 0x7f150d65
+
+.field public static final griver_process_h5_permession_do_not_allow:I = 0x7f150d66
+
+.field public static final griver_rating_out_of:I = 0x7f150d67
+
+.field public static final griver_rating_to_be_rated:I = 0x7f150d68
+
+.field public static final griver_remove_favorites:I = 0x7f150d69
+
+.field public static final griver_removed_from_favourite:I = 0x7f150d6a
+
+.field public static final griver_reopen:I = 0x7f150d6b
+
+.field public static final griver_selected:I = 0x7f150d6c
+
+.field public static final griver_setting:I = 0x7f150d6d
+
+.field public static final griver_settings:I = 0x7f150d6e
+
+.field public static final griver_share:I = 0x7f150d6f
+
+.field public static final griver_share_item_copy_link:I = 0x7f150d70
+
+.field public static final griver_share_item_copy_link_been_copied:I = 0x7f150d71
+
+.field public static final griver_share_item_message:I = 0x7f150d72
+
+.field public static final griver_share_item_more:I = 0x7f150d73
+
+.field public static final griver_storage:I = 0x7f150d74
+
+.field public static final griver_storage_lower:I = 0x7f150d75
+
+.field public static final griver_str_failed_by_downgrade:I = 0x7f150d76
+
+.field public static final griver_subscribe:I = 0x7f150d77
+
+.field public static final griver_sure_string:I = 0x7f150d78
+
+.field public static final griver_tips_string:I = 0x7f150d79
+
+.field public static final griver_titile:I = 0x7f150d7a
+
+.field public static final griver_title_bar_close_icon_font_unicode:I = 0x7f150d7b
+
+.field public static final griver_title_bar_favorite_icon_font_unicode:I = 0x7f150d7c
+
+.field public static final griver_title_bar_more_icon_font_unicode:I = 0x7f150d7d
+
+.field public static final griver_ui_bar_back_to_home:I = 0x7f150d7e
+
+.field public static final griver_ui_loading_reload:I = 0x7f150d7f
+
+.field public static final griver_ui_menu_item_about:I = 0x7f150d80
+
+.field public static final griver_ui_menu_item_add_to_desktop:I = 0x7f150d81
+
+.field public static final griver_ui_menu_item_add_to_home:I = 0x7f150d82
+
+.field public static final griver_ui_menu_item_back_to_home:I = 0x7f150d83
+
+.field public static final griver_ui_menu_item_complaint:I = 0x7f150d84
+
+.field public static final griver_ui_menu_item_debug:I = 0x7f150d85
+
+.field public static final griver_ui_menu_item_default:I = 0x7f150d86
+
+.field public static final griver_ui_menu_item_favorite_icon_font_unicode:I = 0x7f150d87
+
+.field public static final griver_ui_menu_item_message:I = 0x7f150d88
+
+.field public static final griver_ui_menu_item_official_feedback:I = 0x7f150d89
+
+.field public static final griver_ui_menu_item_performance:I = 0x7f150d8a
+
+.field public static final griver_ui_menu_item_share:I = 0x7f150d8b
+
+.field public static final griver_ui_menu_mini_about_icon:I = 0x7f150d8c
+
+.field public static final griver_ui_menu_my_favorite_tiny_app:I = 0x7f150d8d
+
+.field public static final griver_ui_more_recent_app_back_to_tiny_home:I = 0x7f150d8e
+
+.field public static final griver_ui_setting_app_name:I = 0x7f150d8f
+
+.field public static final griver_ui_tiny_menu_arrow_icon_font:I = 0x7f150d90
+
+.field public static final griver_ui_title_bar_unfavorite_icon_font_unicode:I = 0x7f150d91
+
+.field public static final griver_unable_to_open_file_desc:I = 0x7f150d92
+
+.field public static final griver_unselected:I = 0x7f150d93
+
+.field public static final griver_userinfo:I = 0x7f150d94
+
+.field public static final grow_funds:I = 0x7f150d9a
+
+.field public static final gsave:I = 0x7f150d9b
+
+.field public static final gsave_ad_unit:I = 0x7f150d9d
+
+.field public static final gsave_downtime_header:I = 0x7f150db7
+
+.field public static final gsave_downtime_message:I = 0x7f150db8
+
+.field public static final gsave_otp_text1:I = 0x7f150dcc
+
+.field public static final gsave_text_agreement:I = 0x7f150ddd
+
+.field public static final gsave_text_agreement_reg:I = 0x7f150dde
+
+.field public static final gsave_tnc_url:I = 0x7f150ddf
+
+.field public static final gsave_under_maintenance_header:I = 0x7f150de0
+
+.field public static final gsave_under_maintenance_message:I = 0x7f150de1
+
+.field public static final gscore_basics:I = 0x7f150de8
+
+.field public static final gscore_question1:I = 0x7f150de9
+
+.field public static final gscore_question2:I = 0x7f150dea
+
+.field public static final gstocks_maintenance_header:I = 0x7f150e02
+
+.field public static final gstocks_maintenance_message:I = 0x7f150e03
+
+.field public static final guide_key_buy_load_msg:I = 0x7f150eaf
+
+.field public static final guide_key_buy_load_title:I = 0x7f150eb0
+
+.field public static final guide_key_cash_in_msg:I = 0x7f150eb1
+
+.field public static final guide_key_cash_in_title:I = 0x7f150eb2
+
+.field public static final guide_key_feature_msg:I = 0x7f150eb3
+
+.field public static final guide_key_feature_title:I = 0x7f150eb4
+
+.field public static final guide_key_globe_one_guide_1_msg:I = 0x7f150eb5
+
+.field public static final guide_key_globe_one_guide_1_title:I = 0x7f150eb6
+
+.field public static final guide_key_globe_one_guide_3_msg:I = 0x7f150eb7
+
+.field public static final guide_key_globe_one_guide_3_title:I = 0x7f150eb8
+
+.field public static final guide_key_globe_one_guide_4_msg:I = 0x7f150eb9
+
+.field public static final guide_key_globe_one_guide_4_title:I = 0x7f150eba
+
+.field public static final guide_key_globe_one_postpaid_guide_2_msg:I = 0x7f150ebb
+
+.field public static final guide_key_globe_one_postpaid_guide_2_title:I = 0x7f150ebc
+
+.field public static final guide_key_globe_one_prepaid_guide_2_msg:I = 0x7f150ebd
+
+.field public static final guide_key_globe_one_prepaid_guide_2_title:I = 0x7f150ebe
+
+.field public static final guide_key_gsave_1_title:I = 0x7f150ebf
+
+.field public static final guide_key_gsave_2_msg:I = 0x7f150ec0
+
+.field public static final guide_key_gsave_2_title:I = 0x7f150ec1
+
+.field public static final guide_key_gsave_3_msg:I = 0x7f150ec2
+
+.field public static final guide_key_gsave_3_title:I = 0x7f150ec3
+
+.field public static final guide_key_gsave_exist_3_title:I = 0x7f150ec4
+
+.field public static final guide_key_gsave_message_1_msg:I = 0x7f150ec5
+
+.field public static final guide_key_insurance_market_1_title:I = 0x7f150ec6
+
+.field public static final guide_key_insurance_market_2_title:I = 0x7f150ec7
+
+.field public static final guide_key_insurance_market_3_title:I = 0x7f150ec8
+
+.field public static final guide_key_insurance_marketplace_1_msg:I = 0x7f150ec9
+
+.field public static final guide_key_insurance_marketplace_2_msg:I = 0x7f150eca
+
+.field public static final guide_key_insurance_marketplace_3_msg:I = 0x7f150ecb
+
+.field public static final guide_key_lets_go:I = 0x7f150ecc
+
+.field public static final guide_key_ready_start:I = 0x7f150ecd
+
+.field public static final guide_key_tap_continue:I = 0x7f150ece
+
+.field public static final guide_message_amount:I = 0x7f150ecf
+
+.field public static final guide_message_cash_out_via_qr:I = 0x7f150ed0
+
+.field public static final guide_message_cash_out_via_qr_input:I = 0x7f150ed1
+
+.field public static final guide_message_cash_out_via_qr_receipt:I = 0x7f150ed2
+
+.field public static final guide_message_contacts:I = 0x7f150ed4
+
+.field public static final guide_message_express_send:I = 0x7f150ed5
+
+.field public static final guide_message_express_send_amount:I = 0x7f150ed6
+
+.field public static final guide_message_express_send_message:I = 0x7f150ed7
+
+.field public static final guide_message_gcash_padala:I = 0x7f150ed8
+
+.field public static final guide_message_gcash_qr:I = 0x7f150ed9
+
+.field public static final guide_message_generate_qr:I = 0x7f150eda
+
+.field public static final guide_message_kkb:I = 0x7f150edb
+
+.field public static final guide_message_once_read:I = 0x7f150edc
+
+.field public static final guide_message_padala_message:I = 0x7f150edd
+
+.field public static final guide_message_padala_service_fee:I = 0x7f150ede
+
+.field public static final guide_message_padala_urls:I = 0x7f150edf
+
+.field public static final guide_message_public_user_id:I = 0x7f150ee0
+
+.field public static final guide_message_qr_amount:I = 0x7f150ee1
+
+.field public static final guide_message_qr_nickname:I = 0x7f150ee2
+
+.field public static final guide_message_qr_save_for_later:I = 0x7f150ee3
+
+.field public static final guide_message_quick_access_qr:I = 0x7f150ee4
+
+.field public static final guide_message_recent_contacts:I = 0x7f150ee5
+
+.field public static final guide_message_recipient_full_name:I = 0x7f150ee6
+
+.field public static final guide_message_recipient_go:I = 0x7f150ee7
+
+.field public static final guide_message_recipient_local:I = 0x7f150ee8
+
+.field public static final guide_message_request_money:I = 0x7f150ee9
+
+.field public static final guide_message_s2m_message:I = 0x7f150eea
+
+.field public static final guide_message_s2m_recipient:I = 0x7f150eeb
+
+.field public static final guide_message_s2m_split_type:I = 0x7f150eec
+
+.field public static final guide_message_see_your_newest_message:I = 0x7f150eed
+
+.field public static final guide_message_send_gift:I = 0x7f150eee
+
+.field public static final guide_message_send_to:I = 0x7f150eef
+
+.field public static final guide_message_swac:I = 0x7f150ef0
+
+.field public static final guide_message_tap_on_this_button:I = 0x7f150ef1
+
+.field public static final guide_message_you_can_find_your_most_recent_messages:I = 0x7f150ef3
+
+.field public static final guide_title_amount:I = 0x7f150f04
+
+.field public static final guide_title_cash_out_via_qr:I = 0x7f150f05
+
+.field public static final guide_title_cash_out_via_qr_input:I = 0x7f150f06
+
+.field public static final guide_title_cash_out_via_qr_receipt:I = 0x7f150f07
+
+.field public static final guide_title_contacts:I = 0x7f150f08
+
+.field public static final guide_title_express_send:I = 0x7f150f0a
+
+.field public static final guide_title_express_send_amount:I = 0x7f150f0b
+
+.field public static final guide_title_express_send_message:I = 0x7f150f0c
+
+.field public static final guide_title_gcash_padala:I = 0x7f150f0d
+
+.field public static final guide_title_gcash_qr:I = 0x7f150f0e
+
+.field public static final guide_title_generate_qr:I = 0x7f150f0f
+
+.field public static final guide_title_gloan_active_loan_list_message:I = 0x7f150f10
+
+.field public static final guide_title_gloan_active_loan_list_title:I = 0x7f150f11
+
+.field public static final guide_title_gloan_amount_due_message:I = 0x7f150f12
+
+.field public static final guide_title_gloan_amount_due_title:I = 0x7f150f13
+
+.field public static final guide_title_gloan_breakdown_amount_due_message:I = 0x7f150f14
+
+.field public static final guide_title_gloan_breakdown_amount_due_title:I = 0x7f150f15
+
+.field public static final guide_title_gloan_limit_message:I = 0x7f150f16
+
+.field public static final guide_title_gloan_limit_title:I = 0x7f150f17
+
+.field public static final guide_title_gloan_loan_documents:I = 0x7f150f18
+
+.field public static final guide_title_gloan_loan_documents_message:I = 0x7f150f19
+
+.field public static final guide_title_gloan_payment_schedule:I = 0x7f150f1a
+
+.field public static final guide_title_gloan_payment_schedule_message:I = 0x7f150f1b
+
+.field public static final guide_title_gloan_transaction_history:I = 0x7f150f1c
+
+.field public static final guide_title_gloan_transaction_history_message:I = 0x7f150f1d
+
+.field public static final guide_title_kkb:I = 0x7f150f1e
+
+.field public static final guide_title_no_previous_message:I = 0x7f150f1f
+
+.field public static final guide_title_padala_message:I = 0x7f150f20
+
+.field public static final guide_title_padala_service_fee:I = 0x7f150f21
+
+.field public static final guide_title_padala_urls:I = 0x7f150f22
+
+.field public static final guide_title_public_user_id:I = 0x7f150f23
+
+.field public static final guide_title_qr_amount:I = 0x7f150f24
+
+.field public static final guide_title_qr_nickname:I = 0x7f150f25
+
+.field public static final guide_title_qr_save_for_later:I = 0x7f150f26
+
+.field public static final guide_title_quick_access_qr:I = 0x7f150f27
+
+.field public static final guide_title_recent_contacts:I = 0x7f150f28
+
+.field public static final guide_title_recipient_full_name:I = 0x7f150f29
+
+.field public static final guide_title_recipient_go:I = 0x7f150f2a
+
+.field public static final guide_title_recipient_local:I = 0x7f150f2b
+
+.field public static final guide_title_request_money:I = 0x7f150f2c
+
+.field public static final guide_title_s2m_message:I = 0x7f150f2e
+
+.field public static final guide_title_s2m_recipient:I = 0x7f150f2f
+
+.field public static final guide_title_s2m_split_type:I = 0x7f150f30
+
+.field public static final guide_title_send_gift:I = 0x7f150f31
+
+.field public static final guide_title_send_to:I = 0x7f150f32
+
+.field public static final guide_title_swac:I = 0x7f150f33
+
+.field public static final guide_title_want_more_info:I = 0x7f150f34
+
+.field public static final h5_add_contact_create:I = 0x7f150f3d
+
+.field public static final h5_add_contact_update:I = 0x7f150f3e
+
+.field public static final h5_add_contact_wechat:I = 0x7f150f3f
+
+.field public static final h5_backward:I = 0x7f150f40
+
+.field public static final h5_close:I = 0x7f150f41
+
+.field public static final h5_download_warn:I = 0x7f150f42
+
+.field public static final h5_download_warn_not_wifi:I = 0x7f150f43
+
+.field public static final h5_download_warn_title:I = 0x7f150f44
+
+.field public static final h5_help:I = 0x7f150f45
+
+.field public static final h5_install_warn:I = 0x7f150f46
+
+.field public static final h5_loading_failed:I = 0x7f150f47
+
+.field public static final h5_menu_refresh:I = 0x7f150f48
+
+.field public static final h5_network_check:I = 0x7f150f49
+
+.field public static final h5_network_check_apn:I = 0x7f150f4a
+
+.field public static final h5_network_check_disabled:I = 0x7f150f4b
+
+.field public static final h5_network_check_disabling:I = 0x7f150f4c
+
+.field public static final h5_network_check_dns:I = 0x7f150f4d
+
+.field public static final h5_network_check_enabled:I = 0x7f150f4e
+
+.field public static final h5_network_check_enabling:I = 0x7f150f4f
+
+.field public static final h5_network_check_errorcode:I = 0x7f150f50
+
+.field public static final h5_network_check_fail:I = 0x7f150f51
+
+.field public static final h5_network_check_gate:I = 0x7f150f52
+
+.field public static final h5_network_check_ip:I = 0x7f150f53
+
+.field public static final h5_network_check_reason:I = 0x7f150f54
+
+.field public static final h5_network_check_state:I = 0x7f150f55
+
+.field public static final h5_network_check_unknow:I = 0x7f150f56
+
+.field public static final h5_network_check_url:I = 0x7f150f57
+
+.field public static final h5_network_check_wifi:I = 0x7f150f58
+
+.field public static final h5_scan:I = 0x7f150f59
+
+.field public static final h5_unknown_error:I = 0x7f150f5a
+
+.field public static final h5_url_error:I = 0x7f150f5b
+
+.field public static final header:I = 0x7f150f60
+
+.field public static final header_0001:I = 0x7f150f61
+
+.field public static final header_0002:I = 0x7f150f62
+
+.field public static final header_0003:I = 0x7f150f63
+
+.field public static final header_0004:I = 0x7f150f64
+
+.field public static final header_0035:I = 0x7f150f65
+
+.field public static final header_oops:I = 0x7f150f70
+
+.field public static final header_title_0001:I = 0x7f150f72
+
+.field public static final heapDeviceTypeIdentifier:I = 0x7f150f79
+
+.field public static final help_center_message:I = 0x7f150f82
+
+.field public static final help_center_message1:I = 0x7f150f83
+
+.field public static final help_center_message2:I = 0x7f150f84
+
+.field public static final help_center_message3:I = 0x7f150f85
+
+.field public static final help_center_message4:I = 0x7f150f86
+
+.field public static final help_center_message5:I = 0x7f150f87
+
+.field public static final help_center_title:I = 0x7f150f88
+
+.field public static final help_center_title1:I = 0x7f150f89
+
+.field public static final help_center_title2:I = 0x7f150f8a
+
+.field public static final help_center_title3:I = 0x7f150f8b
+
+.field public static final help_center_title4:I = 0x7f150f8c
+
+.field public static final help_center_title5:I = 0x7f150f8d
+
+.field public static final help_center_unlocking:I = 0x7f150f8e
+
+.field public static final help_center_unlocking_num:I = 0x7f150f8f
+
+.field public static final here_s_how_nstep_1:I = 0x7f150f91
+
+.field public static final hide_bottom_view_on_scroll_behavior:I = 0x7f150f93
+
+.field public static final hint_001:I = 0x7f150f95
+
+.field public static final hint_enter_name_or_number:I = 0x7f150fa2
+
+.field public static final hms_apk_not_installed_hints:I = 0x7f150fc9
+
+.field public static final hms_bindfaildlg_message:I = 0x7f150fca
+
+.field public static final hms_bindfaildlg_title:I = 0x7f150fcb
+
+.field public static final hms_confirm:I = 0x7f150fcc
+
+.field public static final hms_is_spoof:I = 0x7f150fcd
+
+.field public static final hms_push_channel:I = 0x7f150fce
+
+.field public static final hms_spoof_hints:I = 0x7f150fcf
+
+.field public static final host_splashscreen:I = 0x7f150fd2
+
+.field public static final i_agree:I = 0x7f150fe7
+
+.field public static final i_get_emails_too_frequently:I = 0x7f150feb
+
+.field public static final i_get_texts_too_frequently:I = 0x7f150fec
+
+.field public static final ia_ad_identifier:I = 0x7f150ff1
+
+.field public static final ia_skip_rewarded_dialog_close_button:I = 0x7f150ff2
+
+.field public static final ia_skip_rewarded_dialog_keep_watching:I = 0x7f150ff3
+
+.field public static final ia_skip_rewarded_dialog_sub_title:I = 0x7f150ff4
+
+.field public static final ia_skip_rewarded_dialog_title:I = 0x7f150ff5
+
+.field public static final ia_str_video_error:I = 0x7f150ff6
+
+.field public static final ia_video_app_info_text:I = 0x7f150ff7
+
+.field public static final ia_video_before_skip_format:I = 0x7f150ff8
+
+.field public static final ia_video_install_now_text:I = 0x7f150ff9
+
+.field public static final ia_video_instant_install_text:I = 0x7f150ffa
+
+.field public static final ia_video_skip_text:I = 0x7f150ffb
+
+.field public static final iap_f2fpay_mediator_code_refresh_fialure:I = 0x7f150ffc
+
+.field public static final iap_f2fpay_mediator_code_refresh_tip:I = 0x7f150ffd
+
+.field public static final icon_content_description:I = 0x7f151001
+
+.field public static final identifier_hiad_str_2:I = 0x7f151004
+
+.field public static final identifier_hiad_str_3:I = 0x7f151005
+
+.field public static final in_progress:I = 0x7f15100e
+
+.field public static final increase_gscore:I = 0x7f151011
+
+.field public static final increase_gscore_description:I = 0x7f151012
+
+.field public static final increased_to:I = 0x7f151013
+
+.field public static final indeterminate:I = 0x7f151014
+
+.field public static final info:I = 0x7f15101e
+
+.field public static final install:I = 0x7f15102b
+
+.field public static final insurance_made_easy_guide_description:I = 0x7f151042
+
+.field public static final insurance_made_easy_guide_header:I = 0x7f151043
+
+.field public static final inter_set_pwd_needed:I = 0x7f151049
+
+.field public static final inter_uitools_cancel:I = 0x7f15104a
+
+.field public static final inter_uitools_ok:I = 0x7f15104b
+
+.field public static final inter_uitools_submitting:I = 0x7f15104c
+
+.field public static final interest_percentage:I = 0x7f151056
+
+.field public static final internation_agree_to_consent:I = 0x7f151059
+
+.field public static final internation_learn_more_about_consent:I = 0x7f15105a
+
+.field public static final international_transfer_review_consent:I = 0x7f15105b
+
+.field public static final invalid_new_pin:I = 0x7f151064
+
+.field public static final invalid_pin_3rd_attempt:I = 0x7f151065
+
+.field public static final invalid_pin_attempt_title:I = 0x7f151066
+
+.field public static final invalid_png_image_transaction_content:I = 0x7f151067
+
+.field public static final invalid_regex:I = 0x7f151068
+
+.field public static final invalid_verify_pin:I = 0x7f15106a
+
+.field public static final invest_through:I = 0x7f15106d
+
+.field public static final invitation_sent_message:I = 0x7f151073
+
+.field public static final invitation_sent_title:I = 0x7f151074
+
+.field public static final item_view_role_description:I = 0x7f15107e
+
+.field public static final keep_using_account:I = 0x7f15107f
+
+.field public static final keyboard_alipay:I = 0x7f151082
+
+.field public static final keyboard_more_abc:I = 0x7f151083
+
+.field public static final keyboard_more_num:I = 0x7f151084
+
+.field public static final keyboard_ok:I = 0x7f151085
+
+.field public static final keyboard_space:I = 0x7f151086
+
+.field public static final kitkat_below_legion_header:I = 0x7f151087
+
+.field public static final kitkat_below_legion_msg:I = 0x7f151088
+
+.field public static final kitkat_below_msg:I = 0x7f151089
+
+.field public static final known_staff:I = 0x7f15108c
+
+.field public static final kyc_basic_dialog_btn_action:I = 0x7f151091
+
+.field public static final kyc_basic_dialog_btn_dismiss:I = 0x7f151092
+
+.field public static final kyc_basic_dialog_message_body:I = 0x7f151093
+
+.field public static final kyc_basic_dialog_title:I = 0x7f151094
+
+.field public static final kyc_dialog_header:I = 0x7f15109b
+
+.field public static final kyc_dialog_message:I = 0x7f15109c
+
+.field public static final kyc_error_message:I = 0x7f15109e
+
+.field public static final kyc_logo_content_desc:I = 0x7f1510a2
+
+.field public static final label_ad_identifier:I = 0x7f1510aa
+
+.field public static final label_amount_optional:I = 0x7f1510ba
+
+.field public static final label_amount_to_cashin:I = 0x7f1510bd
+
+.field public static final label_authorization_in_progress:I = 0x7f1510c1
+
+.field public static final label_btn_done:I = 0x7f1510df
+
+.field public static final label_btn_later:I = 0x7f1510e0
+
+.field public static final label_btn_ok:I = 0x7f1510e1
+
+.field public static final label_btn_okay:I = 0x7f1510e2
+
+.field public static final label_choose_day_of_the_month:I = 0x7f1510f1
+
+.field public static final label_convenience_fee:I = 0x7f151106
+
+.field public static final label_download:I = 0x7f15110c
+
+.field public static final label_enter_amount:I = 0x7f151117
+
+.field public static final label_error_expected_amount:I = 0x7f15111c
+
+.field public static final label_error_min_amount:I = 0x7f15111d
+
+.field public static final label_error_select_purpose:I = 0x7f15111f
+
+.field public static final label_fx_rate:I = 0x7f151132
+
+.field public static final label_go_back:I = 0x7f151141
+
+.field public static final label_inbox_ad_identifier:I = 0x7f15115c
+
+.field public static final label_my_linked_accounts:I = 0x7f15117f
+
+.field public static final label_nickname_optional:I = 0x7f151184
+
+.field public static final label_powered_by_messenger:I = 0x7f1511a8
+
+.field public static final label_select_country:I = 0x7f1511e9
+
+.field public static final label_select_purpose:I = 0x7f1511ea
+
+.field public static final label_share:I = 0x7f1511f8
+
+.field public static final label_total_withdrawal:I = 0x7f151209
+
+.field public static final label_try_again:I = 0x7f151210
+
+.field public static final label_us_virtual_account:I = 0x7f151219
+
+.field public static final label_zero:I = 0x7f151249
+
+.field public static final later:I = 0x7f151251
+
+.field public static final lbl_Banks:I = 0x7f151259
+
+.field public static final lbl_account_recovery:I = 0x7f151263
+
+.field public static final lbl_add_link_bank_accounts:I = 0x7f151266
+
+.field public static final lbl_all_set:I = 0x7f15126f
+
+.field public static final lbl_all_transactions_are_in_ph_date_amp_time_gmt_8:I = 0x7f151270
+
+.field public static final lbl_amount_hint:I = 0x7f151272
+
+.field public static final lbl_are_your_ready:I = 0x7f151273
+
+.field public static final lbl_back_to_login:I = 0x7f151276
+
+.field public static final lbl_bank_account_linking:I = 0x7f151277
+
+.field public static final lbl_cash_in_loading_message:I = 0x7f151289
+
+.field public static final lbl_coming_soon:I = 0x7f151295
+
+.field public static final lbl_copied_to_clipboard:I = 0x7f1512a4
+
+.field public static final lbl_debit_pull_cash_in:I = 0x7f1512b1
+
+.field public static final lbl_default_bank:I = 0x7f1512b2
+
+.field public static final lbl_delete_account:I = 0x7f1512b4
+
+.field public static final lbl_do_it_later_v3:I = 0x7f1512c2
+
+.field public static final lbl_edit_name_bday:I = 0x7f1512c9
+
+.field public static final lbl_error_cash_in_content:I = 0x7f1512db
+
+.field public static final lbl_error_cash_in_title:I = 0x7f1512dc
+
+.field public static final lbl_error_linking_content:I = 0x7f1512e0
+
+.field public static final lbl_error_linking_title:I = 0x7f1512e1
+
+.field public static final lbl_error_redirection_title:I = 0x7f1512e3
+
+.field public static final lbl_error_retrieved_title:I = 0x7f1512e4
+
+.field public static final lbl_footer_fee_dpa:I = 0x7f1512f1
+
+.field public static final lbl_gcash_basic_register:I = 0x7f151300
+
+.field public static final lbl_gcash_basic_registration:I = 0x7f151301
+
+.field public static final lbl_gcash_exclusive:I = 0x7f151302
+
+.field public static final lbl_gcash_jr_application_is_processed:I = 0x7f151303
+
+.field public static final lbl_gcash_jr_application_is_processed_desc:I = 0x7f151304
+
+.field public static final lbl_gcash_jr_duration:I = 0x7f151305
+
+.field public static final lbl_gcash_jr_fix_sla:I = 0x7f151306
+
+.field public static final lbl_get_ready_to_take_a_photo:I = 0x7f151313
+
+.field public static final lbl_go_cashless_now:I = 0x7f15131c
+
+.field public static final lbl_gscore:I = 0x7f151322
+
+.field public static final lbl_hang_in_there:I = 0x7f151327
+
+.field public static final lbl_hello:I = 0x7f15132a
+
+.field public static final lbl_help_center:I = 0x7f15132b
+
+.field public static final lbl_keep_your_account_secure_by_enabling_nbiometrics_you_can_use_fingerprint_or_face_id_to_nquickly_and_safely_log_in:I = 0x7f15133b
+
+.field public static final lbl_kyc_v3_message_body:I = 0x7f15133c
+
+.field public static final lbl_kyc_v3_message_title:I = 0x7f15133d
+
+.field public static final lbl_linked_accounts:I = 0x7f15134f
+
+.field public static final lbl_linked_accounts_header:I = 0x7f151350
+
+.field public static final lbl_linking_message:I = 0x7f151351
+
+.field public static final lbl_linking_ofi_web_error:I = 0x7f151352
+
+.field public static final lbl_linking_title:I = 0x7f151353
+
+.field public static final lbl_linking_title_bar:I = 0x7f151354
+
+.field public static final lbl_loading_message:I = 0x7f151355
+
+.field public static final lbl_make_sure_your_selfie:I = 0x7f15135d
+
+.field public static final lbl_mega_deals:I = 0x7f151363
+
+.field public static final lbl_message_an_error_occurred_during_OTP_validation:I = 0x7f151364
+
+.field public static final lbl_my_bank_name:I = 0x7f151370
+
+.field public static final lbl_next:I = 0x7f151378
+
+.field public static final lbl_no_linked_accounts:I = 0x7f151379
+
+.field public static final lbl_okay:I = 0x7f15137f
+
+.field public static final lbl_please_switch_your_wifi_or_data_connection_and_try_again:I = 0x7f151398
+
+.field public static final lbl_powered_by:I = 0x7f15139b
+
+.field public static final lbl_processing_cash_in_title:I = 0x7f1513a7
+
+.field public static final lbl_processing_linking_content:I = 0x7f1513a8
+
+.field public static final lbl_processing_linking_title:I = 0x7f1513a9
+
+.field public static final lbl_reference_no:I = 0x7f1513bd
+
+.field public static final lbl_remaining_monthly_cash_in_limit:I = 0x7f1513d2
+
+.field public static final lbl_remove_obstruction:I = 0x7f1513d6
+
+.field public static final lbl_retry:I = 0x7f1513eb
+
+.field public static final lbl_risk_reject_btn_proceed:I = 0x7f1513ed
+
+.field public static final lbl_risk_reject_message:I = 0x7f1513ee
+
+.field public static final lbl_risk_reject_title:I = 0x7f1513ef
+
+.field public static final lbl_scan_face:I = 0x7f1513f1
+
+.field public static final lbl_search:I = 0x7f1513f3
+
+.field public static final lbl_select_bank:I = 0x7f1513f7
+
+.field public static final lbl_setup_biometrics_feature:I = 0x7f151410
+
+.field public static final lbl_setup_biometrics_to_enable:I = 0x7f151411
+
+.field public static final lbl_show_less:I = 0x7f151412
+
+.field public static final lbl_show_more:I = 0x7f151413
+
+.field public static final lbl_success_cash_in_message:I = 0x7f15141a
+
+.field public static final lbl_success_cash_in_title:I = 0x7f15141b
+
+.field public static final lbl_success_linking_content:I = 0x7f15141c
+
+.field public static final lbl_success_linking_title:I = 0x7f15141d
+
+.field public static final lbl_successfully_enabled_biometrics:I = 0x7f151420
+
+.field public static final lbl_take_a_selfie:I = 0x7f151424
+
+.field public static final lbl_the_safest_way_to_log_in:I = 0x7f15142c
+
+.field public static final lbl_title_failed_authentication_attempt:I = 0x7f151430
+
+.field public static final lbl_tourist_wallet_verify_prompt_message_merchant:I = 0x7f151434
+
+.field public static final lbl_unlink_failed_message:I = 0x7f151440
+
+.field public static final lbl_unlink_failed_title:I = 0x7f151441
+
+.field public static final lbl_unlink_message:I = 0x7f151442
+
+.field public static final lbl_unlink_success_message:I = 0x7f151443
+
+.field public static final lbl_unlink_success_title:I = 0x7f151444
+
+.field public static final lbl_unlink_title:I = 0x7f151445
+
+.field public static final lbl_verify_with_face_recognition:I = 0x7f151450
+
+.field public static final lbl_verify_your_identity:I = 0x7f151452
+
+.field public static final lbl_you_ll_love_this:I = 0x7f151477
+
+.field public static final lbl_your_facial_information:I = 0x7f15147b
+
+.field public static final learn_more:I = 0x7f151486
+
+.field public static final learninghub_maintenance_header:I = 0x7f15148e
+
+.field public static final learninghub_maintenance_message:I = 0x7f15148f
+
+.field public static final let_us_know_why_you_want_to_opt_out:I = 0x7f151499
+
+.field public static final library_zxingandroidembedded_author:I = 0x7f15149d
+
+.field public static final library_zxingandroidembedded_authorWebsite:I = 0x7f15149e
+
+.field public static final library_zxingandroidembedded_isOpenSource:I = 0x7f15149f
+
+.field public static final library_zxingandroidembedded_libraryDescription:I = 0x7f1514a0
+
+.field public static final library_zxingandroidembedded_libraryName:I = 0x7f1514a1
+
+.field public static final library_zxingandroidembedded_libraryVersion:I = 0x7f1514a2
+
+.field public static final library_zxingandroidembedded_libraryWebsite:I = 0x7f1514a3
+
+.field public static final library_zxingandroidembedded_licenseId:I = 0x7f1514a4
+
+.field public static final library_zxingandroidembedded_repositoryLink:I = 0x7f1514a5
+
+.field public static final limit_100k_error:I = 0x7f1514a7
+
+.field public static final link_now:I = 0x7f1514b8
+
+.field public static final linked_device_msg:I = 0x7f1514c0
+
+.field public static final load_favourite_emptylist_text:I = 0x7f1514cf
+
+.field public static final loading:I = 0x7f1514d2
+
+.field public static final location_permission_needed:I = 0x7f151584
+
+.field public static final lock_gcash_account:I = 0x7f151586
+
+.field public static final lock_your_gcash_account:I = 0x7f151588
+
+.field public static final locking_your_account_instantly:I = 0x7f151589
+
+.field public static final login_check_mpin_message:I = 0x7f151590
+
+.field public static final login_check_mpin_message_legion:I = 0x7f151591
+
+.field public static final login_error_account_message:I = 0x7f151592
+
+.field public static final login_max_attempt_message:I = 0x7f151593
+
+.field public static final login_max_attempt_message_legion:I = 0x7f151594
+
+.field public static final lstocks_maintenance_header:I = 0x7f1515a0
+
+.field public static final lstocks_maintenance_message:I = 0x7f1515a1
+
+.field public static final m3_exceed_max_badge_text_suffix:I = 0x7f1515a3
+
+.field public static final m3_loading_indicator_content_description:I = 0x7f1515a4
+
+.field public static final m3_overflow_linear_layout_button_content_description:I = 0x7f1515a5
+
+.field public static final m3_overflow_linear_layout_button_tooltip_text:I = 0x7f1515a6
+
+.field public static final m3_ref_typeface_brand_medium:I = 0x7f1515a7
+
+.field public static final m3_ref_typeface_brand_regular:I = 0x7f1515a8
+
+.field public static final m3_ref_typeface_plain_medium:I = 0x7f1515a9
+
+.field public static final m3_ref_typeface_plain_regular:I = 0x7f1515aa
+
+.field public static final m3_sys_motion_easing_emphasized:I = 0x7f1515ab
+
+.field public static final m3_sys_motion_easing_emphasized_accelerate:I = 0x7f1515ac
+
+.field public static final m3_sys_motion_easing_emphasized_decelerate:I = 0x7f1515ad
+
+.field public static final m3_sys_motion_easing_emphasized_path_data:I = 0x7f1515ae
+
+.field public static final m3_sys_motion_easing_legacy:I = 0x7f1515af
+
+.field public static final m3_sys_motion_easing_legacy_accelerate:I = 0x7f1515b0
+
+.field public static final m3_sys_motion_easing_legacy_decelerate:I = 0x7f1515b1
+
+.field public static final m3_sys_motion_easing_linear:I = 0x7f1515b2
+
+.field public static final m3_sys_motion_easing_standard:I = 0x7f1515b3
+
+.field public static final m3_sys_motion_easing_standard_accelerate:I = 0x7f1515b4
+
+.field public static final m3_sys_motion_easing_standard_decelerate:I = 0x7f1515b5
+
+.field public static final m3c_bottom_sheet_collapse_description:I = 0x7f1515b6
+
+.field public static final m3c_bottom_sheet_dismiss_description:I = 0x7f1515b7
+
+.field public static final m3c_bottom_sheet_drag_handle_description:I = 0x7f1515b8
+
+.field public static final m3c_bottom_sheet_expand_description:I = 0x7f1515b9
+
+.field public static final m3c_bottom_sheet_pane_title:I = 0x7f1515ba
+
+.field public static final m3c_date_input_headline:I = 0x7f1515bb
+
+.field public static final m3c_date_input_headline_description:I = 0x7f1515bc
+
+.field public static final m3c_date_input_invalid_for_pattern:I = 0x7f1515bd
+
+.field public static final m3c_date_input_invalid_not_allowed:I = 0x7f1515be
+
+.field public static final m3c_date_input_invalid_year_range:I = 0x7f1515bf
+
+.field public static final m3c_date_input_label:I = 0x7f1515c0
+
+.field public static final m3c_date_input_no_input_description:I = 0x7f1515c1
+
+.field public static final m3c_date_input_title:I = 0x7f1515c2
+
+.field public static final m3c_date_picker_headline:I = 0x7f1515c3
+
+.field public static final m3c_date_picker_headline_description:I = 0x7f1515c4
+
+.field public static final m3c_date_picker_navigate_to_year_description:I = 0x7f1515c5
+
+.field public static final m3c_date_picker_no_selection_description:I = 0x7f1515c6
+
+.field public static final m3c_date_picker_scroll_to_earlier_years:I = 0x7f1515c7
+
+.field public static final m3c_date_picker_scroll_to_later_years:I = 0x7f1515c8
+
+.field public static final m3c_date_picker_switch_to_calendar_mode:I = 0x7f1515c9
+
+.field public static final m3c_date_picker_switch_to_day_selection:I = 0x7f1515ca
+
+.field public static final m3c_date_picker_switch_to_input_mode:I = 0x7f1515cb
+
+.field public static final m3c_date_picker_switch_to_next_month:I = 0x7f1515cc
+
+.field public static final m3c_date_picker_switch_to_previous_month:I = 0x7f1515cd
+
+.field public static final m3c_date_picker_switch_to_year_selection:I = 0x7f1515ce
+
+.field public static final m3c_date_picker_title:I = 0x7f1515cf
+
+.field public static final m3c_date_picker_today_description:I = 0x7f1515d0
+
+.field public static final m3c_date_picker_year_picker_pane_title:I = 0x7f1515d1
+
+.field public static final m3c_date_range_input_invalid_range_input:I = 0x7f1515d2
+
+.field public static final m3c_date_range_input_title:I = 0x7f1515d3
+
+.field public static final m3c_date_range_picker_day_in_range:I = 0x7f1515d4
+
+.field public static final m3c_date_range_picker_end_headline:I = 0x7f1515d5
+
+.field public static final m3c_date_range_picker_scroll_to_next_month:I = 0x7f1515d6
+
+.field public static final m3c_date_range_picker_scroll_to_previous_month:I = 0x7f1515d7
+
+.field public static final m3c_date_range_picker_start_headline:I = 0x7f1515d8
+
+.field public static final m3c_date_range_picker_title:I = 0x7f1515d9
+
+.field public static final m3c_dialog:I = 0x7f1515da
+
+.field public static final m3c_dropdown_menu_collapsed:I = 0x7f1515db
+
+.field public static final m3c_dropdown_menu_expanded:I = 0x7f1515dc
+
+.field public static final m3c_dropdown_menu_toggle:I = 0x7f1515dd
+
+.field public static final m3c_floating_toolbar_collapse:I = 0x7f1515de
+
+.field public static final m3c_floating_toolbar_expand:I = 0x7f1515df
+
+.field public static final m3c_search_bar_search:I = 0x7f1515e0
+
+.field public static final m3c_snackbar_dismiss:I = 0x7f1515e1
+
+.field public static final m3c_snackbar_pane_title:I = 0x7f1515e2
+
+.field public static final m3c_suggestions_available:I = 0x7f1515e3
+
+.field public static final m3c_time_input_dialog_title:I = 0x7f1515e4
+
+.field public static final m3c_time_picker_am:I = 0x7f1515e5
+
+.field public static final m3c_time_picker_dialog_title:I = 0x7f1515e6
+
+.field public static final m3c_time_picker_hour:I = 0x7f1515e7
+
+.field public static final m3c_time_picker_hour_24h_suffix:I = 0x7f1515e8
+
+.field public static final m3c_time_picker_hour_selection:I = 0x7f1515e9
+
+.field public static final m3c_time_picker_hour_suffix:I = 0x7f1515ea
+
+.field public static final m3c_time_picker_hour_text_field:I = 0x7f1515eb
+
+.field public static final m3c_time_picker_minute:I = 0x7f1515ec
+
+.field public static final m3c_time_picker_minute_selection:I = 0x7f1515ed
+
+.field public static final m3c_time_picker_minute_suffix:I = 0x7f1515ee
+
+.field public static final m3c_time_picker_minute_text_field:I = 0x7f1515ef
+
+.field public static final m3c_time_picker_period_toggle_description:I = 0x7f1515f0
+
+.field public static final m3c_time_picker_pm:I = 0x7f1515f1
+
+.field public static final m3c_time_picker_toggle_keyboard:I = 0x7f1515f2
+
+.field public static final m3c_time_picker_toggle_touch:I = 0x7f1515f3
+
+.field public static final m3c_tooltip_long_press_label:I = 0x7f1515f4
+
+.field public static final m3c_tooltip_pane_description:I = 0x7f1515f5
+
+.field public static final m3c_wide_navigation_rail_close_rail:I = 0x7f1515f6
+
+.field public static final m3c_wide_navigation_rail_pane_title:I = 0x7f1515f7
+
+.field public static final mSplashData_setAdClickText:I = 0x7f1515f8
+
+.field public static final mSplashData_setAppInfo:I = 0x7f1515f9
+
+.field public static final mSplashData_setCountDownText:I = 0x7f1515fa
+
+.field public static final mSplashData_setLogoImage:I = 0x7f1515fb
+
+.field public static final mSplashData_setLogoText:I = 0x7f1515fc
+
+.field public static final mSplashData_setNoticeImage:I = 0x7f1515fd
+
+.field public static final madness_limit_title:I = 0x7f151600
+
+.field public static final main_big_frame_msg_default:I = 0x7f151605
+
+.field public static final main_big_frame_msg_default_back:I = 0x7f151606
+
+.field public static final main_big_frame_msg_default_front:I = 0x7f151607
+
+.field public static final main_message_default:I = 0x7f151608
+
+.field public static final main_message_default_back:I = 0x7f151609
+
+.field public static final main_message_default_front:I = 0x7f15160a
+
+.field public static final maintain_healthy_balance:I = 0x7f15160b
+
+.field public static final maintenance_image_description:I = 0x7f15160c
+
+.field public static final maintenance_ongoing:I = 0x7f15160f
+
+.field public static final malformed_json_exception_msg:I = 0x7f151614
+
+.field public static final material_clock_display_divider:I = 0x7f151641
+
+.field public static final material_clock_toggle_content_description:I = 0x7f151642
+
+.field public static final material_hour_24h_suffix:I = 0x7f151643
+
+.field public static final material_hour_selection:I = 0x7f151644
+
+.field public static final material_hour_suffix:I = 0x7f151645
+
+.field public static final material_minute_selection:I = 0x7f151646
+
+.field public static final material_minute_suffix:I = 0x7f151647
+
+.field public static final material_motion_easing_accelerated:I = 0x7f151648
+
+.field public static final material_motion_easing_decelerated:I = 0x7f151649
+
+.field public static final material_motion_easing_emphasized:I = 0x7f15164a
+
+.field public static final material_motion_easing_linear:I = 0x7f15164b
+
+.field public static final material_motion_easing_standard:I = 0x7f15164c
+
+.field public static final material_slider_range_end:I = 0x7f15164d
+
+.field public static final material_slider_range_start:I = 0x7f15164e
+
+.field public static final material_slider_value:I = 0x7f15164f
+
+.field public static final material_timepicker_am:I = 0x7f151650
+
+.field public static final material_timepicker_clock_mode_description:I = 0x7f151651
+
+.field public static final material_timepicker_clock_mode_tooltip:I = 0x7f151652
+
+.field public static final material_timepicker_hour:I = 0x7f151653
+
+.field public static final material_timepicker_hour_error:I = 0x7f151654
+
+.field public static final material_timepicker_hour_error_24h:I = 0x7f151655
+
+.field public static final material_timepicker_minute:I = 0x7f151656
+
+.field public static final material_timepicker_minute_error:I = 0x7f151657
+
+.field public static final material_timepicker_pm:I = 0x7f151658
+
+.field public static final material_timepicker_select_time:I = 0x7f151659
+
+.field public static final material_timepicker_text_input_mode_description:I = 0x7f15165a
+
+.field public static final material_timepicker_text_input_mode_tooltip:I = 0x7f15165b
+
+.field public static final mbridge_cm_feedback_btn_text:I = 0x7f151673
+
+.field public static final mbridge_cm_feedback_dialog_close_close:I = 0x7f151674
+
+.field public static final mbridge_cm_feedback_dialog_close_submit:I = 0x7f151675
+
+.field public static final mbridge_cm_feedback_dialog_content_fraud:I = 0x7f151676
+
+.field public static final mbridge_cm_feedback_dialog_content_misleading:I = 0x7f151677
+
+.field public static final mbridge_cm_feedback_dialog_content_not_play:I = 0x7f151678
+
+.field public static final mbridge_cm_feedback_dialog_content_other:I = 0x7f151679
+
+.field public static final mbridge_cm_feedback_dialog_content_por_violence:I = 0x7f15167a
+
+.field public static final mbridge_cm_feedback_dialog_content_sound_problems:I = 0x7f15167b
+
+.field public static final mbridge_cm_feedback_dialog_privacy_des:I = 0x7f15167c
+
+.field public static final mbridge_cm_feedback_dialog_submit_notice:I = 0x7f15167d
+
+.field public static final mbridge_cm_feedback_dialog_title:I = 0x7f15167e
+
+.field public static final mbridge_download_notify_cancel:I = 0x7f15167f
+
+.field public static final mbridge_download_notify_continue:I = 0x7f151680
+
+.field public static final mbridge_download_notify_download_failed:I = 0x7f151681
+
+.field public static final mbridge_download_notify_download_finish_to_install:I = 0x7f151682
+
+.field public static final mbridge_download_notify_download_interrupt:I = 0x7f151683
+
+.field public static final mbridge_download_notify_downloading:I = 0x7f151684
+
+.field public static final mbridge_download_notify_ins:I = 0x7f151685
+
+.field public static final mbridge_download_notify_ins_progress_des:I = 0x7f151686
+
+.field public static final mbridge_download_notify_network_error:I = 0x7f151687
+
+.field public static final mbridge_download_notify_open:I = 0x7f151688
+
+.field public static final mbridge_download_notify_open_progress_des:I = 0x7f151689
+
+.field public static final mbridge_download_notify_pause:I = 0x7f15168a
+
+.field public static final mbridge_download_notify_prefix_download:I = 0x7f15168b
+
+.field public static final mbridge_download_notify_prefix_pause:I = 0x7f15168c
+
+.field public static final mbridge_download_notify_start_download:I = 0x7f15168d
+
+.field public static final mbridge_download_notify_update_finish_to_install:I = 0x7f15168e
+
+.field public static final mbridge_download_notify_update_package:I = 0x7f15168f
+
+.field public static final mbridge_reward_appdesc:I = 0x7f151690
+
+.field public static final mbridge_reward_apptitle:I = 0x7f151691
+
+.field public static final mbridge_reward_clickable_cta_btntext:I = 0x7f151692
+
+.field public static final mbridge_reward_endcard_ad:I = 0x7f151697
+
+.field public static final mbridge_reward_endcard_vast_notice:I = 0x7f151698
+
+.field public static final mbridge_reward_heat_count_unit:I = 0x7f151699
+
+.field public static final mbridge_reward_install:I = 0x7f15169a
+
+.field public static final mbridge_reward_video_view_reward_time_complete:I = 0x7f15169b
+
+.field public static final mbridge_reward_video_view_reward_time_left:I = 0x7f15169c
+
+.field public static final mbridge_reward_video_view_reward_time_left_skip_time:I = 0x7f15169d
+
+.field public static final mbridge_reward_viewed_text_str:I = 0x7f15169e
+
+.field public static final mbridge_splash_count_time_can_skip:I = 0x7f15169f
+
+.field public static final mbridge_splash_count_time_can_skip_not:I = 0x7f1516a0
+
+.field public static final mbridge_splash_count_time_can_skip_s:I = 0x7f1516a1
+
+.field public static final message_0001:I = 0x7f1516a7
+
+.field public static final message_0002:I = 0x7f1516a8
+
+.field public static final message_0003:I = 0x7f1516a9
+
+.field public static final message_0004:I = 0x7f1516aa
+
+.field public static final message_0005:I = 0x7f1516ab
+
+.field public static final message_0006:I = 0x7f1516ac
+
+.field public static final message_0007:I = 0x7f1516ad
+
+.field public static final message_0008:I = 0x7f1516ae
+
+.field public static final message_00081:I = 0x7f1516af
+
+.field public static final message_0009:I = 0x7f1516b0
+
+.field public static final message_0010:I = 0x7f1516b1
+
+.field public static final message_0011:I = 0x7f1516b2
+
+.field public static final message_0012:I = 0x7f1516b3
+
+.field public static final message_0013:I = 0x7f1516b4
+
+.field public static final message_0014:I = 0x7f1516b5
+
+.field public static final message_0015:I = 0x7f1516b6
+
+.field public static final message_0016:I = 0x7f1516b7
+
+.field public static final message_0017:I = 0x7f1516b8
+
+.field public static final message_0018:I = 0x7f1516b9
+
+.field public static final message_0019:I = 0x7f1516ba
+
+.field public static final message_0020:I = 0x7f1516bb
+
+.field public static final message_0021:I = 0x7f1516bc
+
+.field public static final message_0022:I = 0x7f1516bd
+
+.field public static final message_0023:I = 0x7f1516be
+
+.field public static final message_0024:I = 0x7f1516bf
+
+.field public static final message_0025:I = 0x7f1516c0
+
+.field public static final message_0026:I = 0x7f1516c1
+
+.field public static final message_0028:I = 0x7f1516c2
+
+.field public static final message_0029:I = 0x7f1516c3
+
+.field public static final message_0030:I = 0x7f1516c4
+
+.field public static final message_0031:I = 0x7f1516c5
+
+.field public static final message_0032:I = 0x7f1516c6
+
+.field public static final message_0033:I = 0x7f1516c7
+
+.field public static final message_0034:I = 0x7f1516c8
+
+.field public static final message_background_location_request:I = 0x7f1516cd
+
+.field public static final message_optin_network:I = 0x7f151709
+
+.field public static final message_paypal_need_kyc:I = 0x7f151714
+
+.field public static final message_submit_ticket:I = 0x7f151726
+
+.field public static final message_success_remittance:I = 0x7f151728
+
+.field public static final message_success_remittance_title:I = 0x7f151729
+
+.field public static final message_troubleshoot:I = 0x7f151736
+
+.field public static final micro_app_not_found_tip_message:I = 0x7f151743
+
+.field public static final micro_app_not_found_tip_title:I = 0x7f151744
+
+.field public static final mini_page_next:I = 0x7f15175f
+
+.field public static final mini_str_null:I = 0x7f151760
+
+.field public static final minimum_of_php_for_buy:I = 0x7f151762
+
+.field public static final moloco_sponsored:I = 0x7f151768
+
+.field public static final more_benefits:I = 0x7f15176c
+
+.field public static final msg_activating:I = 0x7f151778
+
+.field public static final msg_added_to_google_wallet:I = 0x7f151779
+
+.field public static final msg_change_method:I = 0x7f151787
+
+.field public static final msg_check_back_later:I = 0x7f151788
+
+.field public static final msg_face_verification_failed:I = 0x7f15179a
+
+.field public static final msg_hold_your_phone:I = 0x7f1517a9
+
+.field public static final msg_learn_more:I = 0x7f1517ad
+
+.field public static final msg_location_permission:I = 0x7f1517ae
+
+.field public static final msg_powered_by:I = 0x7f1517c6
+
+.field public static final msg_sorry_we_cant_match_your_face:I = 0x7f1517d8
+
+.field public static final msg_tap_on_learn_more:I = 0x7f1517dd
+
+.field public static final msg_tap_to_pay_success:I = 0x7f1517e4
+
+.field public static final msg_tourist_location_permission:I = 0x7f1517e7
+
+.field public static final msg_unlock_account_with_other_authentication_methods:I = 0x7f1517ee
+
+.field public static final msp_secure_key_and:I = 0x7f1517f5
+
+.field public static final msp_secure_key_apostrophe:I = 0x7f1517f6
+
+.field public static final msp_secure_key_ask:I = 0x7f1517f7
+
+.field public static final msp_secure_key_at:I = 0x7f1517f8
+
+.field public static final msp_secure_key_backslash:I = 0x7f1517f9
+
+.field public static final msp_secure_key_colon:I = 0x7f1517fa
+
+.field public static final msp_secure_key_comma:I = 0x7f1517fb
+
+.field public static final msp_secure_key_divide:I = 0x7f1517fc
+
+.field public static final msp_secure_key_dollar:I = 0x7f1517fd
+
+.field public static final msp_secure_key_dot:I = 0x7f1517fe
+
+.field public static final msp_secure_key_equal:I = 0x7f1517ff
+
+.field public static final msp_secure_key_exclamation_point:I = 0x7f151800
+
+.field public static final msp_secure_key_hat:I = 0x7f151801
+
+.field public static final msp_secure_key_left_brace:I = 0x7f151802
+
+.field public static final msp_secure_key_left_bracket:I = 0x7f151803
+
+.field public static final msp_secure_key_left_square:I = 0x7f151804
+
+.field public static final msp_secure_key_less:I = 0x7f151805
+
+.field public static final msp_secure_key_minus:I = 0x7f151806
+
+.field public static final msp_secure_key_money:I = 0x7f151807
+
+.field public static final msp_secure_key_more:I = 0x7f151808
+
+.field public static final msp_secure_key_percent:I = 0x7f151809
+
+.field public static final msp_secure_key_plus:I = 0x7f15180a
+
+.field public static final msp_secure_key_quotedouble:I = 0x7f15180b
+
+.field public static final msp_secure_key_quotesingle:I = 0x7f15180c
+
+.field public static final msp_secure_key_right_brace:I = 0x7f15180d
+
+.field public static final msp_secure_key_right_bracket:I = 0x7f15180e
+
+.field public static final msp_secure_key_right_square:I = 0x7f15180f
+
+.field public static final msp_secure_key_semiconlon:I = 0x7f151810
+
+.field public static final msp_secure_key_sharp:I = 0x7f151811
+
+.field public static final msp_secure_key_slash:I = 0x7f151812
+
+.field public static final msp_secure_key_star:I = 0x7f151813
+
+.field public static final msp_secure_key_tilde:I = 0x7f151814
+
+.field public static final msp_secure_key_underscore:I = 0x7f151815
+
+.field public static final msp_secure_key_vertical:I = 0x7f151816
+
+.field public static final msp_secure_keyboard_already_del:I = 0x7f151817
+
+.field public static final msp_secure_keyboard_compelete:I = 0x7f151818
+
+.field public static final msp_secure_keyboard_del:I = 0x7f151819
+
+.field public static final msp_secure_keyboard_shift:I = 0x7f15181a
+
+.field public static final msp_secure_keyboard_space:I = 0x7f15181b
+
+.field public static final msp_secure_keyboard_type_digital_sign:I = 0x7f15181c
+
+.field public static final msp_secure_keyboard_type_lowercase_letter:I = 0x7f15181d
+
+.field public static final msp_secure_keyboard_type_special_sign:I = 0x7f15181e
+
+.field public static final msp_secure_keyboard_type_uppercase_letter:I = 0x7f15181f
+
+.field public static final mtrl_badge_numberless_content_description:I = 0x7f151820
+
+.field public static final mtrl_button_collapsed_content_description:I = 0x7f151821
+
+.field public static final mtrl_button_expanded_content_description:I = 0x7f151822
+
+.field public static final mtrl_button_overflow_icon_content_description:I = 0x7f151823
+
+.field public static final mtrl_button_snackbar_close_content_description:I = 0x7f151824
+
+.field public static final mtrl_checkbox_button_icon_path_checked:I = 0x7f151825
+
+.field public static final mtrl_checkbox_button_icon_path_group_name:I = 0x7f151826
+
+.field public static final mtrl_checkbox_button_icon_path_indeterminate:I = 0x7f151827
+
+.field public static final mtrl_checkbox_button_icon_path_name:I = 0x7f151828
+
+.field public static final mtrl_checkbox_button_path_checked:I = 0x7f151829
+
+.field public static final mtrl_checkbox_button_path_group_name:I = 0x7f15182a
+
+.field public static final mtrl_checkbox_button_path_name:I = 0x7f15182b
+
+.field public static final mtrl_checkbox_button_path_unchecked:I = 0x7f15182c
+
+.field public static final mtrl_checkbox_state_description_checked:I = 0x7f15182d
+
+.field public static final mtrl_checkbox_state_description_indeterminate:I = 0x7f15182e
+
+.field public static final mtrl_checkbox_state_description_unchecked:I = 0x7f15182f
+
+.field public static final mtrl_chip_close_icon_content_description:I = 0x7f151830
+
+.field public static final mtrl_exceed_max_badge_number_content_description:I = 0x7f151831
+
+.field public static final mtrl_exceed_max_badge_number_suffix:I = 0x7f151832
+
+.field public static final mtrl_picker_a11y_next_month:I = 0x7f151833
+
+.field public static final mtrl_picker_a11y_prev_month:I = 0x7f151834
+
+.field public static final mtrl_picker_announce_current_range_selection:I = 0x7f151835
+
+.field public static final mtrl_picker_announce_current_selection:I = 0x7f151836
+
+.field public static final mtrl_picker_announce_current_selection_none:I = 0x7f151837
+
+.field public static final mtrl_picker_cancel:I = 0x7f151838
+
+.field public static final mtrl_picker_confirm:I = 0x7f151839
+
+.field public static final mtrl_picker_date_header_selected:I = 0x7f15183a
+
+.field public static final mtrl_picker_date_header_title:I = 0x7f15183b
+
+.field public static final mtrl_picker_date_header_unselected:I = 0x7f15183c
+
+.field public static final mtrl_picker_day_of_week_column_header:I = 0x7f15183d
+
+.field public static final mtrl_picker_end_date_description:I = 0x7f15183e
+
+.field public static final mtrl_picker_invalid_format:I = 0x7f15183f
+
+.field public static final mtrl_picker_invalid_format_example:I = 0x7f151840
+
+.field public static final mtrl_picker_invalid_format_use:I = 0x7f151841
+
+.field public static final mtrl_picker_invalid_range:I = 0x7f151842
+
+.field public static final mtrl_picker_navigate_to_current_year_description:I = 0x7f151843
+
+.field public static final mtrl_picker_navigate_to_year_description:I = 0x7f151844
+
+.field public static final mtrl_picker_next_month_tooltip:I = 0x7f151845
+
+.field public static final mtrl_picker_out_of_range:I = 0x7f151846
+
+.field public static final mtrl_picker_pane_title_calendar_view:I = 0x7f151847
+
+.field public static final mtrl_picker_pane_title_year_view:I = 0x7f151848
+
+.field public static final mtrl_picker_prev_month_tooltip:I = 0x7f151849
+
+.field public static final mtrl_picker_range_header_only_end_selected:I = 0x7f15184a
+
+.field public static final mtrl_picker_range_header_only_start_selected:I = 0x7f15184b
+
+.field public static final mtrl_picker_range_header_selected:I = 0x7f15184c
+
+.field public static final mtrl_picker_range_header_title:I = 0x7f15184d
+
+.field public static final mtrl_picker_range_header_unselected:I = 0x7f15184e
+
+.field public static final mtrl_picker_save:I = 0x7f15184f
+
+.field public static final mtrl_picker_start_date_description:I = 0x7f151850
+
+.field public static final mtrl_picker_text_input_date_hint:I = 0x7f151851
+
+.field public static final mtrl_picker_text_input_date_range_end_hint:I = 0x7f151852
+
+.field public static final mtrl_picker_text_input_date_range_start_hint:I = 0x7f151853
+
+.field public static final mtrl_picker_text_input_day_abbr:I = 0x7f151854
+
+.field public static final mtrl_picker_text_input_month_abbr:I = 0x7f151855
+
+.field public static final mtrl_picker_text_input_year_abbr:I = 0x7f151856
+
+.field public static final mtrl_picker_today_description:I = 0x7f151857
+
+.field public static final mtrl_picker_toggle_to_calendar_input_mode:I = 0x7f151858
+
+.field public static final mtrl_picker_toggle_to_calendar_input_mode_tooltip:I = 0x7f151859
+
+.field public static final mtrl_picker_toggle_to_day_selection:I = 0x7f15185a
+
+.field public static final mtrl_picker_toggle_to_text_input_mode:I = 0x7f15185b
+
+.field public static final mtrl_picker_toggle_to_text_input_mode_tooltip:I = 0x7f15185c
+
+.field public static final mtrl_picker_toggle_to_year_selection:I = 0x7f15185d
+
+.field public static final mtrl_switch_thumb_group_name:I = 0x7f15185e
+
+.field public static final mtrl_switch_thumb_path_checked:I = 0x7f15185f
+
+.field public static final mtrl_switch_thumb_path_morphing:I = 0x7f151860
+
+.field public static final mtrl_switch_thumb_path_name:I = 0x7f151861
+
+.field public static final mtrl_switch_thumb_path_pressed:I = 0x7f151862
+
+.field public static final mtrl_switch_thumb_path_unchecked:I = 0x7f151863
+
+.field public static final mtrl_switch_track_decoration_path:I = 0x7f151864
+
+.field public static final mtrl_switch_track_path:I = 0x7f151865
+
+.field public static final mtrl_timepicker_cancel:I = 0x7f151866
+
+.field public static final mtrl_timepicker_confirm:I = 0x7f151867
+
+.field public static final my_qr_codes_guide_message:I = 0x7f151874
+
+.field public static final my_qr_codes_guide_title:I = 0x7f151875
+
+.field public static final nationality:I = 0x7f151883
+
+.field public static final native_body:I = 0x7f151884
+
+.field public static final native_headline:I = 0x7f151885
+
+.field public static final native_media_view:I = 0x7f151886
+
+.field public static final nav_rail_collapsed_a11y_label:I = 0x7f15188a
+
+.field public static final nav_rail_expanded_a11y_label:I = 0x7f15188b
+
+.field public static final navigation_drawer_close:I = 0x7f15188c
+
+.field public static final navigation_drawer_open:I = 0x7f15188d
+
+.field public static final navigation_menu:I = 0x7f15188e
+
+.field public static final network_error_exit:I = 0x7f151896
+
+.field public static final network_error_msg:I = 0x7f151897
+
+.field public static final network_error_retry:I = 0x7f151898
+
+.field public static final network_error_title:I = 0x7f151899
+
+.field public static final never_share_otp:I = 0x7f15189a
+
+.field public static final new_pin_not_match:I = 0x7f15189f
+
+.field public static final next:I = 0x7f1518a6
+
+.field public static final next_btn_content_description:I = 0x7f1518a7
+
+.field public static final nft_maintenance_header:I = 0x7f1518bb
+
+.field public static final nft_maintenance_message:I = 0x7f1518bc
+
+.field public static final nine_digit_ref_num:I = 0x7f1518ca
+
+.field public static final no:I = 0x7f1518cb
+
+.field public static final no_controller:I = 0x7f1518cf
+
+.field public static final no_don_t_lock_my_account:I = 0x7f1518d0
+
+.field public static final no_fragment:I = 0x7f1518d2
+
+.field public static final no_messages_to_show:I = 0x7f1518d6
+
+.field public static final non_verified_tag_body:I = 0x7f1518f0
+
+.field public static final non_verified_tag_header:I = 0x7f1518f1
+
+.field public static final non_whitelisted_header:I = 0x7f1518f2
+
+.field public static final non_whitelisted_message:I = 0x7f1518f3
+
+.field public static final not_enough_space:I = 0x7f1518f8
+
+.field public static final not_selected:I = 0x7f1518f9
+
+.field public static final not_set:I = 0x7f1518fa
+
+.field public static final notification_ssl_error:I = 0x7f151900
+
+.field public static final notifications_permission_confirm:I = 0x7f151901
+
+.field public static final notifications_permission_decline:I = 0x7f151902
+
+.field public static final notifications_permission_title:I = 0x7f151903
+
+.field public static final null_transaction_content:I = 0x7f151904
+
+.field public static final obscure_window_alert_message:I = 0x7f151906
+
+.field public static final obscure_window_alert_title:I = 0x7f151907
+
+.field public static final obscure_window_positive_button:I = 0x7f151908
+
+.field public static final offline_dialog_image_description:I = 0x7f15190f
+
+.field public static final offline_dialog_text:I = 0x7f151910
+
+.field public static final offline_notification_title:I = 0x7f151911
+
+.field public static final offline_notification_title_with_advertiser:I = 0x7f151912
+
+.field public static final offline_opt_in_confirm:I = 0x7f151913
+
+.field public static final offline_opt_in_decline:I = 0x7f151914
+
+.field public static final offline_opt_in_message:I = 0x7f151915
+
+.field public static final offline_opt_in_title:I = 0x7f151916
+
+.field public static final ofi_callback_host:I = 0x7f151917
+
+.field public static final ofi_callback_path:I = 0x7f151918
+
+.field public static final ok:I = 0x7f151919
+
+.field public static final ok_optin_network:I = 0x7f15191c
+
+.field public static final old_active_essi_sub_title:I = 0x7f15191e
+
+.field public static final on_attempt_failed:I = 0x7f15192a
+
+.field public static final oops:I = 0x7f15193e
+
+.field public static final ootp_enroll_failed:I = 0x7f15193f
+
+.field public static final ootp_verify_failed:I = 0x7f151940
+
+.field public static final operate_fail:I = 0x7f151943
+
+.field public static final operate_success:I = 0x7f151944
+
+.field public static final operate_warn:I = 0x7f151945
+
+.field public static final os_operation_cancelled:I = 0x7f15194f
+
+.field public static final others:I = 0x7f151953
+
+.field public static final otp_error_message:I = 0x7f151962
+
+.field public static final otp_info_message:I = 0x7f151963
+
+.field public static final otp_info_title:I = 0x7f151964
+
+.field public static final otp_sms_body:I = 0x7f151966
+
+.field public static final otp_sms_origin:I = 0x7f151967
+
+.field public static final page_could_not:I = 0x7f15197b
+
+.field public static final passcode_authenticate_exception_message:I = 0x7f151987
+
+.field public static final passcode_confirm:I = 0x7f151988
+
+.field public static final passcode_description:I = 0x7f151989
+
+.field public static final passcode_empty:I = 0x7f15198a
+
+.field public static final passcode_enroll:I = 0x7f15198b
+
+.field public static final passcode_enroll_complete:I = 0x7f15198c
+
+.field public static final passcode_enroll_failed:I = 0x7f15198d
+
+.field public static final passcode_enter:I = 0x7f15198e
+
+.field public static final passcode_invalid:I = 0x7f15198f
+
+.field public static final passcode_match_failed:I = 0x7f151990
+
+.field public static final passcode_mismatch:I = 0x7f151991
+
+.field public static final passcode_not_allowed:I = 0x7f151992
+
+.field public static final passcode_not_enough_variety:I = 0x7f151993
+
+.field public static final passcode_reenrol_confirm:I = 0x7f151994
+
+.field public static final passcode_reenrol_description:I = 0x7f151995
+
+.field public static final passcode_server_validation_data_create_failed:I = 0x7f151996
+
+.field public static final passcode_store_exception_message:I = 0x7f151997
+
+.field public static final passcode_title:I = 0x7f151998
+
+.field public static final passcode_too_long:I = 0x7f151999
+
+.field public static final passcode_too_short:I = 0x7f15199a
+
+.field public static final passcode_too_weak:I = 0x7f15199b
+
+.field public static final passcode_verify:I = 0x7f15199c
+
+.field public static final passcode_verify_complete:I = 0x7f15199d
+
+.field public static final passcode_verify_failed:I = 0x7f15199e
+
+.field public static final passcode_verify_title:I = 0x7f15199f
+
+.field public static final passcode_verify_warning:I = 0x7f1519a0
+
+.field public static final password_toggle_content_description:I = 0x7f1519a3
+
+.field public static final path_password_eye:I = 0x7f1519a5
+
+.field public static final path_password_eye_mask_strike_through:I = 0x7f1519a6
+
+.field public static final path_password_eye_mask_visible:I = 0x7f1519a7
+
+.field public static final path_password_strike_through:I = 0x7f1519a8
+
+.field public static final pattern_authenticate_exception_message:I = 0x7f1519a9
+
+.field public static final pattern_empty:I = 0x7f1519aa
+
+.field public static final pattern_enroll_complete:I = 0x7f1519ab
+
+.field public static final pattern_enroll_failed:I = 0x7f1519ac
+
+.field public static final pattern_enroll_invalid_value:I = 0x7f1519ad
+
+.field public static final pattern_enroll_less_than_min:I = 0x7f1519ae
+
+.field public static final pattern_enroll_more_than_max:I = 0x7f1519af
+
+.field public static final pattern_enroll_user_cancelled:I = 0x7f1519b0
+
+.field public static final pattern_enroll_weak_pattern:I = 0x7f1519b1
+
+.field public static final pattern_info:I = 0x7f1519b2
+
+.field public static final pattern_match_failed:I = 0x7f1519b3
+
+.field public static final pattern_reenetry_invalid:I = 0x7f1519b4
+
+.field public static final pattern_reentry:I = 0x7f1519b5
+
+.field public static final pattern_store_exception_message:I = 0x7f1519b6
+
+.field public static final pattern_title:I = 0x7f1519b7
+
+.field public static final pattern_validate_exception:I = 0x7f1519b8
+
+.field public static final pattern_verify_complete:I = 0x7f1519b9
+
+.field public static final pattern_verify_failed:I = 0x7f1519ba
+
+.field public static final pattern_verify_user_cancelled:I = 0x7f1519bb
+
+.field public static final pattern_verify_user_timeout:I = 0x7f1519bc
+
+.field public static final pattern_verify_warning:I = 0x7f1519bd
+
+.field public static final pay_amount:I = 0x7f1519bf
+
+.field public static final pay_dues_on_time:I = 0x7f1519c7
+
+.field public static final pay_for_puchases:I = 0x7f1519c8
+
+.field public static final pay_online:I = 0x7f1519cc
+
+.field public static final pay_online_with_gcash_desc1:I = 0x7f1519cd
+
+.field public static final pay_online_with_gcash_desc2:I = 0x7f1519ce
+
+.field public static final pay_online_with_gcash_desc3:I = 0x7f1519cf
+
+.field public static final paynamics_about_url:I = 0x7f1519ee
+
+.field public static final paynamics_about_wvtitle_cashin:I = 0x7f1519ef
+
+.field public static final paynamics_about_wvtitle_enroll:I = 0x7f1519f0
+
+.field public static final paynamics_btmsht_about:I = 0x7f1519f1
+
+.field public static final paynamics_btmsht_faq:I = 0x7f1519f2
+
+.field public static final paynamics_btmsht_report:I = 0x7f1519f3
+
+.field public static final paynamics_faq_url:I = 0x7f1519f4
+
+.field public static final paynamics_faq_wvtitle:I = 0x7f1519f5
+
+.field public static final paynamics_report_title_cashin:I = 0x7f1519f6
+
+.field public static final paynamics_report_title_enrollment:I = 0x7f1519f7
+
+.field public static final paypal_risk_reject_message:I = 0x7f1519f8
+
+.field public static final permission_needed:I = 0x7f151a11
+
+.field public static final phone_biometric_information_has_changed:I = 0x7f151a1a
+
+.field public static final php_payment:I = 0x7f151a27
+
+.field public static final pickerview_cancel:I = 0x7f151a29
+
+.field public static final pickerview_submit:I = 0x7f151a2a
+
+.field public static final pin_find_pass:I = 0x7f151a2b
+
+.field public static final pin_system_busy_error:I = 0x7f151a2c
+
+.field public static final places_autocomplete_clear_button:I = 0x7f151a2e
+
+.field public static final places_autocomplete_label:I = 0x7f151a2f
+
+.field public static final places_autocomplete_no_results_for_query:I = 0x7f151a30
+
+.field public static final places_autocomplete_search_hint:I = 0x7f151a31
+
+.field public static final places_cancel:I = 0x7f151a32
+
+.field public static final places_powered_by_google:I = 0x7f151a33
+
+.field public static final places_search_error:I = 0x7f151a34
+
+.field public static final places_try_again:I = 0x7f151a35
+
+.field public static final please_go_to_your:I = 0x7f151a38
+
+.field public static final please_login_and_try_again:I = 0x7f151a3b
+
+.field public static final please_make_sure_all_personal_information_are_correct_before_proceeding_with_your_application:I = 0x7f151a3d
+
+.field public static final please_restart_the_app_and_try_again:I = 0x7f151a3f
+
+.field public static final please_review_to_ensure_that_the_details_are_correct_before_you_proceed:I = 0x7f151a41
+
+.field public static final please_type_your_reason_here:I = 0x7f151a47
+
+.field public static final power_by:I = 0x7f151a4b
+
+.field public static final powered_by:I = 0x7f151a4c
+
+.field public static final preference_copied:I = 0x7f151a67
+
+.field public static final prepare_for_rainy_day:I = 0x7f151a69
+
+.field public static final prev_btn_content_description:I = 0x7f151a6b
+
+.field public static final primary_device_msg:I = 0x7f151a71
+
+.field public static final proceed_to_partner:I = 0x7f151a7c
+
+.field public static final process_with_gigi:I = 0x7f151a7e
+
+.field public static final promo_page_txt:I = 0x7f151a8a
+
+.field public static final protect_yourself_family:I = 0x7f151a8e
+
+.field public static final psa_national_id_authentication:I = 0x7f151a93
+
+.field public static final pt_big_image_alt:I = 0x7f151a94
+
+.field public static final push_cat_body:I = 0x7f151a9b
+
+.field public static final push_cat_head:I = 0x7f151a9c
+
+.field public static final qr_ad_unit:I = 0x7f151aa0
+
+.field public static final qr_camera_permission_denied:I = 0x7f151aa1
+
+.field public static final qr_camera_start_failure:I = 0x7f151aa2
+
+.field public static final qr_code_empty:I = 0x7f151aa3
+
+.field public static final qr_code_instructions:I = 0x7f151aa4
+
+.field public static final qr_reader_message_1:I = 0x7f151aa6
+
+.field public static final qr_reader_message_2:I = 0x7f151aa7
+
+.field public static final qr_reader_message_3:I = 0x7f151aa8
+
+.field public static final qr_reader_title_1:I = 0x7f151aa9
+
+.field public static final qr_reader_title_2:I = 0x7f151aaa
+
+.field public static final qr_reader_title_3:I = 0x7f151aab
+
+.field public static final quick_links:I = 0x7f151aae
+
+.field public static final range_end:I = 0x7f151ab3
+
+.field public static final range_start:I = 0x7f151ab4
+
+.field public static final rating_star_1:I = 0x7f151ab5
+
+.field public static final rating_star_2:I = 0x7f151ab6
+
+.field public static final rating_star_3:I = 0x7f151ab7
+
+.field public static final rating_star_4:I = 0x7f151ab8
+
+.field public static final rating_star_5:I = 0x7f151ab9
+
+.field public static final re_authenticate_message:I = 0x7f151aba
+
+.field public static final receipt_done_title:I = 0x7f151acb
+
+.field public static final receipt_save:I = 0x7f151acd
+
+.field public static final receipt_save_title:I = 0x7f151ace
+
+.field public static final redirect:I = 0x7f151add
+
+.field public static final ref_no:I = 0x7f151ae3
+
+.field public static final referral_code_confirm_message_placeholder:I = 0x7f151ae7
+
+.field public static final referral_get_refferal_money:I = 0x7f151aea
+
+.field public static final referral_promo:I = 0x7f151aec
+
+.field public static final referral_recipient_name_place_holder:I = 0x7f151aed
+
+.field public static final reg_your_sim_to:I = 0x7f151af0
+
+.field public static final reg_your_sim_to_instruction:I = 0x7f151af1
+
+.field public static final regex_restriction_error:I = 0x7f151af2
+
+.field public static final registration_birthdate_epera:I = 0x7f151afa
+
+.field public static final registration_contact_number_epera:I = 0x7f151afb
+
+.field public static final registration_email_address_epera:I = 0x7f151afc
+
+.field public static final registration_first_name_epera:I = 0x7f151b0a
+
+.field public static final registration_referral_text:I = 0x7f151b0d
+
+.field public static final registration_review_title:I = 0x7f151b10
+
+.field public static final registration_summary_desc_epera:I = 0x7f151b3f
+
+.field public static final registration_summary_footer_desc_epera:I = 0x7f151b41
+
+.field public static final registration_summary_title_epera:I = 0x7f151b45
+
+.field public static final registration_user_address_epera:I = 0x7f151b46
+
+.field public static final registration_user_id_number_epera:I = 0x7f151b47
+
+.field public static final registration_user_nationality_epera:I = 0x7f151b48
+
+.field public static final registration_user_valid_id_epera:I = 0x7f151b49
+
+.field public static final remind_me_later:I = 0x7f151b60
+
+.field public static final remittance_header:I = 0x7f151b64
+
+.field public static final remittance_risk_reject_message:I = 0x7f151b65
+
+.field public static final remote_debug_exit:I = 0x7f151b66
+
+.field public static final request_payments_maintenance_header:I = 0x7f151b77
+
+.field public static final request_payments_maintenance_message:I = 0x7f151b78
+
+.field public static final request_permission_decline:I = 0x7f151b7a
+
+.field public static final request_permission_location_body:I = 0x7f151b7b
+
+.field public static final request_permission_ok:I = 0x7f151b7c
+
+.field public static final request_permission_title:I = 0x7f151b7d
+
+.field public static final request_transaction_history:I = 0x7f151b80
+
+.field public static final resend:I = 0x7f151b84
+
+.field public static final retries_remaining:I = 0x7f151b8e
+
+.field public static final retry_remaining:I = 0x7f151b90
+
+.field public static final review_your_personal_information:I = 0x7f151b99
+
+.field public static final risk_dialog_message:I = 0x7f151ba3
+
+.field public static final risk_reject_description_text:I = 0x7f151bad
+
+.field public static final risk_reject_get_help:I = 0x7f151bae
+
+.field public static final risk_reject_go_back_to_dashboard:I = 0x7f151baf
+
+.field public static final risk_reject_unable_to_process_loan:I = 0x7f151bb2
+
+.field public static final s1:I = 0x7f151bb7
+
+.field public static final s2:I = 0x7f151bb8
+
+.field public static final s3:I = 0x7f151bbb
+
+.field public static final s4:I = 0x7f151bbc
+
+.field public static final s5:I = 0x7f151bbd
+
+.field public static final s6:I = 0x7f151bbe
+
+.field public static final s7:I = 0x7f151bbf
+
+.field public static final safepay_fp_cancel:I = 0x7f151bc8
+
+.field public static final safepay_fp_open:I = 0x7f151bc9
+
+.field public static final safepay_fp_retry_tips:I = 0x7f151bca
+
+.field public static final safepay_fp_to_pwd:I = 0x7f151bcb
+
+.field public static final safepay_fp_to_pwd_pay:I = 0x7f151bcc
+
+.field public static final safepay_fp_val_failed:I = 0x7f151bcd
+
+.field public static final safepay_fp_val_ok:I = 0x7f151bce
+
+.field public static final safepay_fp_validate_too_often:I = 0x7f151bcf
+
+.field public static final safepay_fp_validating:I = 0x7f151bd0
+
+.field public static final safepay_fp_verify:I = 0x7f151bd1
+
+.field public static final safepay_str_null:I = 0x7f151bd2
+
+.field public static final safepay_wear_bt_shutdown:I = 0x7f151bd3
+
+.field public static final safepay_wear_bt_timeout:I = 0x7f151bd4
+
+.field public static final safepay_wear_verify_failed:I = 0x7f151bd5
+
+.field public static final safepay_wear_verify_success:I = 0x7f151bd6
+
+.field public static final safepay_wear_verifying:I = 0x7f151bd7
+
+.field public static final scan_hint_btn_got:I = 0x7f151bf6
+
+.field public static final scheme:I = 0x7f151bfd
+
+.field public static final scroll_to_bottom:I = 0x7f151bfe
+
+.field public static final scroll_to_top:I = 0x7f151bff
+
+.field public static final search_bar_and_ad_banner_guide_description:I = 0x7f151c00
+
+.field public static final search_bar_and_ad_banner_guide_header:I = 0x7f151c01
+
+.field public static final search_menu_title:I = 0x7f151c04
+
+.field public static final searchbar_scrolling_view_behavior:I = 0x7f151c07
+
+.field public static final searchview_clear_text_content_description:I = 0x7f151c08
+
+.field public static final searchview_navigation_content_description:I = 0x7f151c09
+
+.field public static final secondary_device_msg:I = 0x7f151c0c
+
+.field public static final security_choose_question:I = 0x7f151c14
+
+.field public static final security_enter_answer:I = 0x7f151c15
+
+.field public static final see_manage_linked:I = 0x7f151c18
+
+.field public static final seedbox_authentication:I = 0x7f151c1c
+
+.field public static final seedbox_processing:I = 0x7f151c1e
+
+.field public static final seedbox_processing_time:I = 0x7f151c1f
+
+.field public static final seedbox_processing_time_for_sell:I = 0x7f151c20
+
+.field public static final seedbox_prodapplication:I = 0x7f151c21
+
+.field public static final seedbox_subscription_confirm:I = 0x7f151c22
+
+.field public static final select_option_label:I = 0x7f151c26
+
+.field public static final select_option_label_custom:I = 0x7f151c27
+
+.field public static final select_option_label_funds:I = 0x7f151c28
+
+.field public static final selected:I = 0x7f151c29
+
+.field public static final send_invite_text_button:I = 0x7f151c4e
+
+.field public static final send_money_optional_message_hint:I = 0x7f151c53
+
+.field public static final send_money_protect:I = 0x7f151c54
+
+.field public static final send_money_protect_amount:I = 0x7f151c55
+
+.field public static final server_capture_terminate_processing_failed:I = 0x7f151c6a
+
+.field public static final server_user_auth_processing_failed:I = 0x7f151c6b
+
+.field public static final service_unavailable:I = 0x7f151c70
+
+.field public static final session_header_err_body:I = 0x7f151c71
+
+.field public static final session_header_err_title:I = 0x7f151c72
+
+.field public static final set_security_confirm:I = 0x7f151c79
+
+.field public static final set_security_next:I = 0x7f151c7a
+
+.field public static final set_success:I = 0x7f151c7b
+
+.field public static final settle_bills_on_time:I = 0x7f151c7d
+
+.field public static final share_app_scheme:I = 0x7f151c7f
+
+.field public static final share_referral_code_mesage_placeholder:I = 0x7f151c81
+
+.field public static final side_sheet_accessibility_pane_title:I = 0x7f151c8a
+
+.field public static final side_sheet_behavior:I = 0x7f151c8b
+
+.field public static final signature_time_out:I = 0x7f151c8f
+
+.field public static final silent_complete:I = 0x7f151c90
+
+.field public static final silent_failed:I = 0x7f151c91
+
+.field public static final silent_verify:I = 0x7f151c92
+
+.field public static final skip_for_now:I = 0x7f151c94
+
+.field public static final snackbar_pane_title:I = 0x7f151cd4
+
+.field public static final special_char_error_msg:I = 0x7f151cdd
+
+.field public static final sq_same_answer:I = 0x7f151cdf
+
+.field public static final sq_success_second_title1:I = 0x7f151ce0
+
+.field public static final sq_success_second_title2:I = 0x7f151ce1
+
+.field public static final sq_success_tip:I = 0x7f151ce2
+
+.field public static final sq_success_title:I = 0x7f151ce3
+
+.field public static final sso_back_to_login:I = 0x7f151ce5
+
+.field public static final sso_button_text:I = 0x7f151ce6
+
+.field public static final sso_consent_review_my_information:I = 0x7f151ce7
+
+.field public static final sso_consent_tnc:I = 0x7f151ce8
+
+.field public static final sso_expired_header_title:I = 0x7f151ce9
+
+.field public static final sso_expired_message_title:I = 0x7f151cea
+
+.field public static final sso_gaming_privacy:I = 0x7f151ceb
+
+.field public static final sso_gaming_tnc:I = 0x7f151cec
+
+.field public static final sso_gcash_will_never_ask_for_your_mpin:I = 0x7f151ced
+
+.field public static final sso_ineligible_title:I = 0x7f151cee
+
+.field public static final sso_learn_more:I = 0x7f151cef
+
+.field public static final sso_partner_information_label_placeholder:I = 0x7f151cf0
+
+.field public static final sso_redirection_message:I = 0x7f151cf1
+
+.field public static final sso_redirection_timer_message:I = 0x7f151cf2
+
+.field public static final sso_redirection_timer_message_qr:I = 0x7f151cf3
+
+.field public static final sso_service_unavailable:I = 0x7f151cf4
+
+.field public static final startdownload:I = 0x7f151d02
+
+.field public static final state_empty:I = 0x7f151d05
+
+.field public static final state_off:I = 0x7f151d06
+
+.field public static final state_on:I = 0x7f151d07
+
+.field public static final status_bar_notification_info_overflow:I = 0x7f151d08
+
+.field public static final status_due_msg_def:I = 0x7f151d09
+
+.field public static final status_due_title_def:I = 0x7f151d0a
+
+.field public static final subject_to_evaluation_text:I = 0x7f151d21
+
+.field public static final submit:I = 0x7f151d23
+
+.field public static final success_withdraw_description:I = 0x7f151d35
+
+.field public static final success_withdraw_header:I = 0x7f151d36
+
+.field public static final successful_login:I = 0x7f151d37
+
+.field public static final summary_collapsed_preference_list:I = 0x7f151d3c
+
+.field public static final switch_role:I = 0x7f151d43
+
+.field public static final system_busy_error:I = 0x7f151d44
+
+.field public static final system_error_got_it:I = 0x7f151d45
+
+.field public static final system_error_msg:I = 0x7f151d46
+
+.field public static final system_error_title:I = 0x7f151d47
+
+.field public static final tab:I = 0x7f151d48
+
+.field public static final tag_ofi_logo:I = 0x7f151d4b
+
+.field public static final tagmanager_preview_dialog_button:I = 0x7f151d4c
+
+.field public static final tagmanager_preview_dialog_message:I = 0x7f151d4d
+
+.field public static final tagmanager_preview_dialog_title:I = 0x7f151d4e
+
+.field public static final tap_here_to_learn_more:I = 0x7f151d53
+
+.field public static final template_percent:I = 0x7f151d61
+
+.field public static final ten_digit_ref_num:I = 0x7f151d62
+
+.field public static final terms_conditions:I = 0x7f151d6a
+
+.field public static final text_0001:I = 0x7f151d75
+
+.field public static final text_0002:I = 0x7f151d76
+
+.field public static final text_0003:I = 0x7f151d77
+
+.field public static final text_0004:I = 0x7f151d78
+
+.field public static final text_0005:I = 0x7f151d79
+
+.field public static final text_0006:I = 0x7f151d7a
+
+.field public static final text_0007:I = 0x7f151d7b
+
+.field public static final text_0008:I = 0x7f151d7c
+
+.field public static final text_0009:I = 0x7f151d7d
+
+.field public static final text_0010:I = 0x7f151d7e
+
+.field public static final text_0011:I = 0x7f151d7f
+
+.field public static final text_0012:I = 0x7f151d80
+
+.field public static final text_0013:I = 0x7f151d81
+
+.field public static final text_0014:I = 0x7f151d82
+
+.field public static final text_0015:I = 0x7f151d83
+
+.field public static final text_0016:I = 0x7f151d84
+
+.field public static final text_0017:I = 0x7f151d85
+
+.field public static final text_0018:I = 0x7f151d86
+
+.field public static final text_0019:I = 0x7f151d87
+
+.field public static final text_0020:I = 0x7f151d88
+
+.field public static final text_0022:I = 0x7f151d89
+
+.field public static final text_0023:I = 0x7f151d8a
+
+.field public static final text_0024:I = 0x7f151d8b
+
+.field public static final text_0025:I = 0x7f151d8c
+
+.field public static final text_0026:I = 0x7f151d8d
+
+.field public static final text_0027:I = 0x7f151d8e
+
+.field public static final text_0028:I = 0x7f151d8f
+
+.field public static final text_0029:I = 0x7f151d90
+
+.field public static final text_0030:I = 0x7f151d91
+
+.field public static final text_0031:I = 0x7f151d92
+
+.field public static final text_0032:I = 0x7f151d93
+
+.field public static final text_0033:I = 0x7f151d94
+
+.field public static final text_0034:I = 0x7f151d95
+
+.field public static final text_0035:I = 0x7f151d96
+
+.field public static final text_0036:I = 0x7f151d97
+
+.field public static final text_0038:I = 0x7f151d98
+
+.field public static final text_0039:I = 0x7f151d99
+
+.field public static final text_placeholder_referral_code:I = 0x7f151dd2
+
+.field public static final text_referral_code_title:I = 0x7f151dd4
+
+.field public static final text_referral_header:I = 0x7f151dd5
+
+.field public static final text_referral_message:I = 0x7f151dd6
+
+.field public static final the_authentication_code_is_already_expired:I = 0x7f151df8
+
+.field public static final the_content_isn_t_relevant_to_me:I = 0x7f151df9
+
+.field public static final theme_title:I = 0x7f151dfc
+
+.field public static final theme_title_back:I = 0x7f151dfd
+
+.field public static final there_s_life_out_there_nnot_in_your_transaction_history_though_nthere_s_definitely_nothing_here:I = 0x7f151dfe
+
+.field public static final tiny_Privacy_Protection_Notification_for_Users:I = 0x7f151e05
+
+.field public static final tiny_Privacy_before_click_agree:I = 0x7f151e06
+
+.field public static final tiny_Privacy_before_service:I = 0x7f151e07
+
+.field public static final tiny_Privacy_before_use:I = 0x7f151e08
+
+.field public static final tiny_apologize_for_the_delay:I = 0x7f151e09
+
+.field public static final tiny_being_init_authorization_panel:I = 0x7f151e0a
+
+.field public static final tiny_choose_photo_permission:I = 0x7f151e0b
+
+.field public static final tiny_nfc_service_name:I = 0x7f151e0c
+
+.field public static final tiny_privacy_policy:I = 0x7f151e0d
+
+.field public static final tiny_remote_debug_break_point_release:I = 0x7f151e0e
+
+.field public static final tiny_remote_debug_connect_interrupt:I = 0x7f151e0f
+
+.field public static final tiny_remote_debug_connected:I = 0x7f151e10
+
+.field public static final tiny_remote_debug_connecting:I = 0x7f151e11
+
+.field public static final tiny_remote_debug_disconnected:I = 0x7f151e12
+
+.field public static final tiny_remote_debug_exit_cancel:I = 0x7f151e13
+
+.field public static final tiny_remote_debug_exit_confirm:I = 0x7f151e14
+
+.field public static final tiny_remote_debug_exit_dialog_title:I = 0x7f151e15
+
+.field public static final tiny_remote_debug_hit_break_point:I = 0x7f151e16
+
+.field public static final tiny_remote_debug_no_network:I = 0x7f151e17
+
+.field public static final tiny_request_bluetooth_permission:I = 0x7f151e18
+
+.field public static final tiny_request_calendar_permission:I = 0x7f151e19
+
+.field public static final tiny_request_camera_permission:I = 0x7f151e1a
+
+.field public static final tiny_request_carrier_permission:I = 0x7f151e1b
+
+.field public static final tiny_request_clipboard_permission:I = 0x7f151e1c
+
+.field public static final tiny_request_contact_permission:I = 0x7f151e1d
+
+.field public static final tiny_request_file_permission:I = 0x7f151e1e
+
+.field public static final tiny_request_fuzzy_location_permission:I = 0x7f151e1f
+
+.field public static final tiny_request_location_permission:I = 0x7f151e20
+
+.field public static final tiny_request_record_permission:I = 0x7f151e21
+
+.field public static final tiny_save_photo_permission:I = 0x7f151e22
+
+.field public static final tiny_server_busy_error:I = 0x7f151e23
+
+.field public static final tiny_trace_debug_connect_interrupt:I = 0x7f151e24
+
+.field public static final tiny_trace_debug_connected:I = 0x7f151e25
+
+.field public static final tiny_trace_debug_connecting:I = 0x7f151e26
+
+.field public static final tiny_trace_debug_disconnected:I = 0x7f151e27
+
+.field public static final tiny_trace_debug_experience_connect_interrupt:I = 0x7f151e28
+
+.field public static final tiny_trace_debug_experience_connected:I = 0x7f151e29
+
+.field public static final tiny_trace_debug_experience_disconnected:I = 0x7f151e2a
+
+.field public static final tiny_trace_debug_network_connect_interrupt:I = 0x7f151e2b
+
+.field public static final tiny_trace_debug_network_connected:I = 0x7f151e2c
+
+.field public static final tiny_trace_debug_network_disconnected:I = 0x7f151e2d
+
+.field public static final tiny_user_cancel_authorization:I = 0x7f151e2e
+
+.field public static final title:I = 0x7f151e2f
+
+.field public static final title_amount:I = 0x7f151e39
+
+.field public static final title_back:I = 0x7f151e3d
+
+.field public static final title_bar_white:I = 0x7f151e3f
+
+.field public static final title_contact_access:I = 0x7f151e55
+
+.field public static final title_credit_debit_cards:I = 0x7f151e57
+
+.field public static final title_enable_biometrics:I = 0x7f151e5e
+
+.field public static final title_excess_usage_fee:I = 0x7f151e69
+
+.field public static final title_learn_more_tap_and_go:I = 0x7f151e87
+
+.field public static final title_message:I = 0x7f151e8b
+
+.field public static final title_mywebdynamicfeature:I = 0x7f151e8e
+
+.field public static final title_optin_network:I = 0x7f151e9a
+
+.field public static final title_payment_processing:I = 0x7f151ea0
+
+.field public static final title_permission_needed:I = 0x7f151eaa
+
+.field public static final title_referral_selected_contact:I = 0x7f151eb8
+
+.field public static final title_send_to:I = 0x7f151ec5
+
+.field public static final title_share:I = 0x7f151eca
+
+.field public static final title_share_using:I = 0x7f151ecb
+
+.field public static final title_sub_credit_debit_cards:I = 0x7f151ed9
+
+.field public static final title_tap_to_pay_is_activated:I = 0x7f151ee2
+
+.field public static final title_verify_your_account:I = 0x7f151efe
+
+.field public static final title_your_internet_connection_setting_doesn_t_seem_right:I = 0x7f151f05
+
+.field public static final to_update_your_personal_information:I = 0x7f151f14
+
+.field public static final tooltip_description:I = 0x7f151f1c
+
+.field public static final tooltip_label:I = 0x7f151f1d
+
+.field public static final total_amount:I = 0x7f151f1f
+
+.field public static final total_amount_due_pay:I = 0x7f151f21
+
+.field public static final total_amount_to_pay:I = 0x7f151f22
+
+.field public static final total_security:I = 0x7f151f30
+
+.field public static final total_security_num:I = 0x7f151f31
+
+.field public static final total_used_credit_limit_pay:I = 0x7f151f33
+
+.field public static final trace_debug_exit:I = 0x7f151f3a
+
+.field public static final transaction_history_details_dialog:I = 0x7f151f41
+
+.field public static final transaction_text:I = 0x7f151f43
+
+.field public static final transactions_as_of:I = 0x7f151f44
+
+.field public static final try_again:I = 0x7f151f49
+
+.field public static final tt_00_00:I = 0x7f151f4b
+
+.field public static final tt_ad_close_text:I = 0x7f151f4c
+
+.field public static final tt_ad_data_error:I = 0x7f151f4d
+
+.field public static final tt_ad_is_closed:I = 0x7f151f4e
+
+.field public static final tt_ad_logo_txt:I = 0x7f151f4f
+
+.field public static final tt_add_bad_reason:I = 0x7f151f50
+
+.field public static final tt_adslot_empty:I = 0x7f151f51
+
+.field public static final tt_adslot_id_error:I = 0x7f151f52
+
+.field public static final tt_adslot_size_empty:I = 0x7f151f53
+
+.field public static final tt_app_empty:I = 0x7f151f55
+
+.field public static final tt_bad:I = 0x7f151f59
+
+.field public static final tt_banner_ad_load_image_error:I = 0x7f151f5a
+
+.field public static final tt_choose_language:I = 0x7f151f5c
+
+.field public static final tt_comment_num:I = 0x7f151f5d
+
+.field public static final tt_content_type:I = 0x7f151f5e
+
+.field public static final tt_count_down_view:I = 0x7f151f64
+
+.field public static final tt_dislike_header_tv_back:I = 0x7f151f65
+
+.field public static final tt_dislike_header_tv_title:I = 0x7f151f66
+
+.field public static final tt_display_error:I = 0x7f151f67
+
+.field public static final tt_done:I = 0x7f151f68
+
+.field public static final tt_error_access_method_pass:I = 0x7f151f69
+
+.field public static final tt_error_ad_able_false_msg:I = 0x7f151f6a
+
+.field public static final tt_error_ad_type:I = 0x7f151f6b
+
+.field public static final tt_error_adtype_differ:I = 0x7f151f6c
+
+.field public static final tt_error_apk_sign_check_error:I = 0x7f151f6d
+
+.field public static final tt_error_bidding_type:I = 0x7f151f6e
+
+.field public static final tt_error_code_adcount_error:I = 0x7f151f6f
+
+.field public static final tt_error_code_click_event_error:I = 0x7f151f70
+
+.field public static final tt_error_device_ip:I = 0x7f151f71
+
+.field public static final tt_error_empty_content:I = 0x7f151f72
+
+.field public static final tt_error_image_size:I = 0x7f151f73
+
+.field public static final tt_error_interstitial_version:I = 0x7f151f74
+
+.field public static final tt_error_media_id:I = 0x7f151f75
+
+.field public static final tt_error_media_type:I = 0x7f151f76
+
+.field public static final tt_error_new_register_limit:I = 0x7f151f77
+
+.field public static final tt_error_origin_ad_error:I = 0x7f151f78
+
+.field public static final tt_error_package_name:I = 0x7f151f79
+
+.field public static final tt_error_redirect:I = 0x7f151f7a
+
+.field public static final tt_error_request_invalid:I = 0x7f151f7b
+
+.field public static final tt_error_slot_id_app_id_differ:I = 0x7f151f7c
+
+.field public static final tt_error_splash_ad_type:I = 0x7f151f7d
+
+.field public static final tt_error_union_os_error:I = 0x7f151f7e
+
+.field public static final tt_error_union_sdk_too_old:I = 0x7f151f7f
+
+.field public static final tt_error_unknow:I = 0x7f151f80
+
+.field public static final tt_error_update_version:I = 0x7f151f81
+
+.field public static final tt_error_verify_reward:I = 0x7f151f82
+
+.field public static final tt_feedback_experience_text:I = 0x7f151f83
+
+.field public static final tt_feedback_submit_text:I = 0x7f151f84
+
+.field public static final tt_feedback_thank_text:I = 0x7f151f85
+
+.field public static final tt_feel_hint:I = 0x7f151f86
+
+.field public static final tt_frequent_call_erroe:I = 0x7f151f87
+
+.field public static final tt_full_screen_skip_tx:I = 0x7f151f88
+
+.field public static final tt_good:I = 0x7f151f89
+
+.field public static final tt_init_setting_config_not_complete:I = 0x7f151f96
+
+.field public static final tt_insert_ad_load_image_error:I = 0x7f151f97
+
+.field public static final tt_lack_android_manifest_configuration:I = 0x7f151f98
+
+.field public static final tt_like_this_ad:I = 0x7f151f99
+
+.field public static final tt_list_end_tip:I = 0x7f151f9a
+
+.field public static final tt_load_creative_icon_error:I = 0x7f151f9b
+
+.field public static final tt_load_creative_icon_response_error:I = 0x7f151f9c
+
+.field public static final tt_loading_language:I = 0x7f151f9d
+
+.field public static final tt_loading_more:I = 0x7f151f9e
+
+.field public static final tt_logo_cn:I = 0x7f151f9f
+
+.field public static final tt_logo_en:I = 0x7f151fa0
+
+.field public static final tt_msgPlayable:I = 0x7f151fa9
+
+.field public static final tt_multiple_ad_indicator:I = 0x7f151faa
+
+.field public static final tt_multiple_playable_next_ad_tips:I = 0x7f151fab
+
+.field public static final tt_multiple_playable_wait_tips:I = 0x7f151fac
+
+.field public static final tt_negtiveBtnBtnText:I = 0x7f151fad
+
+.field public static final tt_negtive_txt:I = 0x7f151fae
+
+.field public static final tt_net_error:I = 0x7f151faf
+
+.field public static final tt_no_ad:I = 0x7f151fb0
+
+.field public static final tt_no_ad_parse:I = 0x7f151fb1
+
+.field public static final tt_no_network:I = 0x7f151fb2
+
+.field public static final tt_not_bad:I = 0x7f151fb3
+
+.field public static final tt_other_reason:I = 0x7f151fb4
+
+.field public static final tt_parse_fail:I = 0x7f151fb5
+
+.field public static final tt_postiveBtnText:I = 0x7f151fb6
+
+.field public static final tt_postiveBtnTextPlayable:I = 0x7f151fb7
+
+.field public static final tt_postive_txt:I = 0x7f151fb8
+
+.field public static final tt_privacy_title:I = 0x7f151fbb
+
+.field public static final tt_reder_ad_load_timeout:I = 0x7f151fbc
+
+.field public static final tt_render_diff_template_invalid:I = 0x7f151fbd
+
+.field public static final tt_render_fail_meta_invalid:I = 0x7f151fbe
+
+.field public static final tt_render_fail_template_parse_error:I = 0x7f151fbf
+
+.field public static final tt_render_fail_timeout:I = 0x7f151fc0
+
+.field public static final tt_render_fail_unknown:I = 0x7f151fc1
+
+.field public static final tt_render_main_template_invalid:I = 0x7f151fc2
+
+.field public static final tt_render_render_parse_error:I = 0x7f151fc3
+
+.field public static final tt_report_this_ad:I = 0x7f151fc4
+
+.field public static final tt_request_body_error:I = 0x7f151fc5
+
+.field public static final tt_request_pb_error:I = 0x7f151fc6
+
+.field public static final tt_reward_feedback:I = 0x7f151fc7
+
+.field public static final tt_reward_full_skip:I = 0x7f151fc8
+
+.field public static final tt_reward_msg:I = 0x7f151fc9
+
+.field public static final tt_reward_screen_skip_tx:I = 0x7f151fca
+
+.field public static final tt_ror_code_show_event_error:I = 0x7f151fcb
+
+.field public static final tt_select_reason:I = 0x7f151fcc
+
+.field public static final tt_skip_ad_time_text:I = 0x7f151fcd
+
+.field public static final tt_slide_up_3d:I = 0x7f151fce
+
+.field public static final tt_splash_ad_load_image_error:I = 0x7f151fcf
+
+.field public static final tt_splash_brush_mask_hint:I = 0x7f151fd0
+
+.field public static final tt_splash_brush_mask_title:I = 0x7f151fd1
+
+.field public static final tt_splash_cache_expired_error:I = 0x7f151fd2
+
+.field public static final tt_splash_cache_parse_error:I = 0x7f151fd3
+
+.field public static final tt_splash_default_click_shake:I = 0x7f151fd4
+
+.field public static final tt_splash_not_have_cache_error:I = 0x7f151fd5
+
+.field public static final tt_splash_rock_text:I = 0x7f151fd6
+
+.field public static final tt_splash_rock_top_text:I = 0x7f151fd7
+
+.field public static final tt_splash_wriggle_text:I = 0x7f151fd8
+
+.field public static final tt_splash_wriggle_top_text:I = 0x7f151fd9
+
+.field public static final tt_splash_wriggle_top_text_style_17:I = 0x7f151fda
+
+.field public static final tt_suggestion_commit:I = 0x7f151fdb
+
+.field public static final tt_sys_error:I = 0x7f151fdc
+
+.field public static final tt_template_load_fail:I = 0x7f151fdd
+
+.field public static final tt_text_privacy_app_version:I = 0x7f151fde
+
+.field public static final tt_text_privacy_development:I = 0x7f151fdf
+
+.field public static final tt_try_now:I = 0x7f151fe0
+
+.field public static final tt_video_bytesize:I = 0x7f151fe1
+
+.field public static final tt_video_dial_phone:I = 0x7f151fe2
+
+.field public static final tt_video_download_apk:I = 0x7f151fe3
+
+.field public static final tt_video_mobile_go_detail:I = 0x7f151fe4
+
+.field public static final tt_video_retry_des_txt:I = 0x7f151fe5
+
+.field public static final tt_video_without_wifi_tips:I = 0x7f151fe6
+
+.field public static final tt_wap_empty:I = 0x7f151fe7
+
+.field public static final tt_web_title_default:I = 0x7f151fe8
+
+.field public static final tv_active_essi_header:I = 0x7f151fea
+
+.field public static final twelve_digit_ref_num:I = 0x7f151fec
+
+.field public static final uaf_error_ados_compatibility:I = 0x7f151ff7
+
+.field public static final uaf_error_app_can_be_debugged:I = 0x7f151ff8
+
+.field public static final uaf_error_app_running_in_an_emulator:I = 0x7f151ff9
+
+.field public static final uaf_error_authenticator_access_denied:I = 0x7f151ffa
+
+.field public static final uaf_error_authenticator_not_supported_on_server:I = 0x7f151ffb
+
+.field public static final uaf_error_backup_authenticator_chosen:I = 0x7f151ffc
+
+.field public static final uaf_error_cancellation_requested:I = 0x7f151ffd
+
+.field public static final uaf_error_client_not_found:I = 0x7f151ffe
+
+.field public static final uaf_error_device_compromised:I = 0x7f151fff
+
+.field public static final uaf_error_device_rooted:I = 0x7f152000
+
+.field public static final uaf_error_enrol_failed:I = 0x7f152001
+
+.field public static final uaf_error_insecure_transport:I = 0x7f152002
+
+.field public static final uaf_error_insufficient_authenticator_resources:I = 0x7f152003
+
+.field public static final uaf_error_invalid_transaction_content:I = 0x7f152004
+
+.field public static final uaf_error_invalid_user_account_chosen:I = 0x7f152005
+
+.field public static final uaf_error_key_disappeared_permanently:I = 0x7f152006
+
+.field public static final uaf_error_license_expired:I = 0x7f152007
+
+.field public static final uaf_error_license_no_authenticators:I = 0x7f152008
+
+.field public static final uaf_error_license_not_verified:I = 0x7f152009
+
+.field public static final uaf_error_no_suitable_authenticator:I = 0x7f15200a
+
+.field public static final uaf_error_none:I = 0x7f15200b
+
+.field public static final uaf_error_pending_keys_removed:I = 0x7f15200c
+
+.field public static final uaf_error_process_already_started:I = 0x7f15200d
+
+.field public static final uaf_error_protocol:I = 0x7f15200e
+
+.field public static final uaf_error_sdk_already_initialized:I = 0x7f15200f
+
+.field public static final uaf_error_sdk_initializing:I = 0x7f152010
+
+.field public static final uaf_error_sdk_not_initialized:I = 0x7f152011
+
+.field public static final uaf_error_signature_failure:I = 0x7f152012
+
+.field public static final uaf_error_unexpected:I = 0x7f152013
+
+.field public static final uaf_error_unsupported_version:I = 0x7f152014
+
+.field public static final uaf_error_untrusted_facet_id:I = 0x7f152015
+
+.field public static final uaf_error_user_cancelled:I = 0x7f152016
+
+.field public static final uaf_error_user_locked_on_server:I = 0x7f152017
+
+.field public static final uaf_error_user_lockout:I = 0x7f152018
+
+.field public static final uaf_error_user_not_authenticated:I = 0x7f152019
+
+.field public static final uaf_error_user_not_enrolled:I = 0x7f15201a
+
+.field public static final uaf_error_user_not_responsive:I = 0x7f15201b
+
+.field public static final uaf_error_verification_attempt_failed:I = 0x7f15201c
+
+.field public static final uaf_error_verification_failed:I = 0x7f15201d
+
+.field public static final uaf_error_wait_user_action:I = 0x7f15201e
+
+.field public static final ui_activity_unexpected_cancel:I = 0x7f15201f
+
+.field public static final unexpected_authenticator_state:I = 0x7f152028
+
+.field public static final unhandled_transaction_content_type:I = 0x7f152029
+
+.field public static final union_bank_cashin_ad_unit:I = 0x7f15202a
+
+.field public static final union_bank_linking_ad_unit:I = 0x7f15202b
+
+.field public static final unionbank_input_amount_place_holder_text:I = 0x7f15202c
+
+.field public static final unity_plugin_version:I = 0x7f152031
+
+.field public static final unpaid_amount_that_you_have_borrowed_pay:I = 0x7f152040
+
+.field public static final unsuccessful_change_pin:I = 0x7f152041
+
+.field public static final update_gcredit:I = 0x7f152043
+
+.field public static final update_now:I = 0x7f152044
+
+.field public static final url_scheme_host:I = 0x7f152060
+
+.field public static final use_only:I = 0x7f152067
+
+.field public static final user_id_guide_message:I = 0x7f15206c
+
+.field public static final user_id_guide_title:I = 0x7f15206d
+
+.field public static final user_profile:I = 0x7f15206f
+
+.field public static final using_your_gcash:I = 0x7f152071
+
+.field public static final v7_preference_off:I = 0x7f152072
+
+.field public static final v7_preference_on:I = 0x7f152073
+
+.field public static final valid_until_title:I = 0x7f152076
+
+.field public static final verification:I = 0x7f15207a
+
+.field public static final verification_error_occurred:I = 0x7f15207b
+
+.field public static final verify_international_bank_cashin:I = 0x7f152080
+
+.field public static final verify_now:I = 0x7f152081
+
+.field public static final verify_remittance_header:I = 0x7f152082
+
+.field public static final verify_remittance_message:I = 0x7f152083
+
+.field public static final verify_security_next:I = 0x7f152084
+
+.field public static final verify_security_submit:I = 0x7f152085
+
+.field public static final verify_success:I = 0x7f152086
+
+.field public static final verify_transaction:I = 0x7f152087
+
+.field public static final walk_me_borrow_money_description:I = 0x7f1520a5
+
+.field public static final walk_me_borrow_money_heading:I = 0x7f1520a6
+
+.field public static final walk_me_description_allFunds_bottomsheet:I = 0x7f1520a7
+
+.field public static final walk_me_description_balance_guide:I = 0x7f1520a8
+
+.field public static final walk_me_description_bills_guide:I = 0x7f1520a9
+
+.field public static final walk_me_description_borrow_guide:I = 0x7f1520aa
+
+.field public static final walk_me_description_borrow_popup:I = 0x7f1520ab
+
+.field public static final walk_me_description_coming_soon_guide:I = 0x7f1520ac
+
+.field public static final walk_me_description_deals_guide:I = 0x7f1520ad
+
+.field public static final walk_me_description_favorite_guide:I = 0x7f1520ae
+
+.field public static final walk_me_description_gfunds_bottomsheet_bottomsheet:I = 0x7f1520af
+
+.field public static final walk_me_description_ginvest:I = 0x7f1520b0
+
+.field public static final walk_me_description_ginvest_bottomsheet:I = 0x7f1520b1
+
+.field public static final walk_me_description_grow_guide:I = 0x7f1520b2
+
+.field public static final walk_me_description_load_guide:I = 0x7f1520b3
+
+.field public static final walk_me_description_qr_guide:I = 0x7f1520b4
+
+.field public static final walk_me_description_send_guide:I = 0x7f1520b5
+
+.field public static final walk_me_description_transfer_guide:I = 0x7f1520b6
+
+.field public static final walk_me_description_view_all_dashboard_gfunds:I = 0x7f1520b7
+
+.field public static final walk_me_description_view_all_guide:I = 0x7f1520b8
+
+.field public static final walk_me_gscore_basics_description:I = 0x7f1520b9
+
+.field public static final walk_me_gscore_basics_heading:I = 0x7f1520ba
+
+.field public static final walk_me_gscore_quick_links_description:I = 0x7f1520bb
+
+.field public static final walk_me_gscore_quick_links_heading:I = 0x7f1520bc
+
+.field public static final walk_me_gshare_learn_guide_description:I = 0x7f1520bd
+
+.field public static final walk_me_gshare_learn_guide_title:I = 0x7f1520be
+
+.field public static final walk_me_gshare_manage_guide_description:I = 0x7f1520bf
+
+.field public static final walk_me_gshare_manage_guide_title:I = 0x7f1520c0
+
+.field public static final walk_me_gshare_task_guide_description:I = 0x7f1520c1
+
+.field public static final walk_me_gshare_task_guide_title:I = 0x7f1520c2
+
+.field public static final walk_me_increase_gscore_description:I = 0x7f1520c3
+
+.field public static final walk_me_increase_gscore_heading:I = 0x7f1520c4
+
+.field public static final walk_me_more_benfits_description:I = 0x7f1520c5
+
+.field public static final walk_me_more_benfits_heading:I = 0x7f1520c6
+
+.field public static final walk_me_this_is_your_gscore:I = 0x7f1520c7
+
+.field public static final walk_me_this_is_your_gscore_description:I = 0x7f1520c8
+
+.field public static final walk_me_title_allFunds_bottomsheet:I = 0x7f1520c9
+
+.field public static final walk_me_title_balance_guide:I = 0x7f1520ca
+
+.field public static final walk_me_title_bills_guide:I = 0x7f1520cb
+
+.field public static final walk_me_title_borrow_guide:I = 0x7f1520cc
+
+.field public static final walk_me_title_borrow_popup:I = 0x7f1520cd
+
+.field public static final walk_me_title_coming_soon_guide:I = 0x7f1520ce
+
+.field public static final walk_me_title_deals_guide:I = 0x7f1520cf
+
+.field public static final walk_me_title_favorite_guide:I = 0x7f1520d0
+
+.field public static final walk_me_title_gfunds_bottomsheet:I = 0x7f1520d1
+
+.field public static final walk_me_title_ginvest:I = 0x7f1520d2
+
+.field public static final walk_me_title_ginvest_bottomsheet:I = 0x7f1520d3
+
+.field public static final walk_me_title_grow_guide:I = 0x7f1520d4
+
+.field public static final walk_me_title_load_guide:I = 0x7f1520d5
+
+.field public static final walk_me_title_qr_guide:I = 0x7f1520d6
+
+.field public static final walk_me_title_send_guide:I = 0x7f1520d7
+
+.field public static final walk_me_title_transfer_guide:I = 0x7f1520d8
+
+.field public static final walk_me_title_view_all_dashboard_gfunds:I = 0x7f1520d9
+
+.field public static final walk_me_title_view_all_guide:I = 0x7f1520da
+
+.field public static final watermark_label_prefix:I = 0x7f1520e7
+
+.field public static final we_cant_process_your_request:I = 0x7f1520ea
+
+.field public static final we_ll_send_an_otp_to_your_device_to_confirm_that_you_re_enabling_biometrics:I = 0x7f1520ec
+
+.field public static final weak_pin:I = 0x7f1520f1
+
+.field public static final were_switching_to_a_secure_and_reliable_otp_authentication:I = 0x7f152101
+
+.field public static final what_is_gscore:I = 0x7f152103
+
+.field public static final what_is_gscore_description:I = 0x7f152104
+
+.field public static final whetherdownload:I = 0x7f15210b
+
+.field public static final wifidownload:I = 0x7f15210c
+
+.field public static final yes:I = 0x7f152111
+
+.field public static final yes_lock_my_account:I = 0x7f152112
+
+.field public static final you_are_about_to_pay:I = 0x7f152116
+
+.field public static final you_are_about_to_send:I = 0x7f152118
+
+.field public static final you_can_opt_to_pay_for_your_total_used_credit_limit_now_to_avoid_more_interest_charges_on_your_next_billing_cycle_pay:I = 0x7f15211e
+
+.field public static final you_have_entered_an_incorrect_authentication_code_nplease_try_again:I = 0x7f152120
+
+.field public static final you_have_maxed_out_authentication_attempts:I = 0x7f152121
+
+.field public static final you_ve_probed_deep_nenough_to_find_this:I = 0x7f15212d
+
+.field public static final your_account_is_now_securely_locked:I = 0x7f152137
+
+.field public static final your_authentication_code_has_been_suspended:I = 0x7f152138
+
+.field public static final your_ggives_limit:I = 0x7f15213f
+
+.field public static final your_gscore:I = 0x7f152141
+
+.field public static final your_latest_transaction_s_reflect_in_real_time:I = 0x7f152147
+
+.field public static final your_registration_is_successful_now_you_are_able_to_use_gcredit:I = 0x7f15214c
+
+.field public static final zdoc_auto_scanning:I = 0x7f152154
+
+.field public static final zdoc_blur_msg:I = 0x7f152155
+
+.field public static final zdoc_blur_title:I = 0x7f152156
+
+.field public static final zdoc_camera_permission_msg:I = 0x7f152157
+
+.field public static final zdoc_camera_permission_not_allow:I = 0x7f152158
+
+.field public static final zdoc_camera_permission_settings:I = 0x7f152159
+
+.field public static final zdoc_camera_permission_title:I = 0x7f15215a
+
+.field public static final zdoc_capture:I = 0x7f15215b
+
+.field public static final zdoc_capture_00000000000_1:I = 0x7f15215c
+
+.field public static final zdoc_capture_00000000000_2:I = 0x7f15215d
+
+.field public static final zdoc_capture_00000001003_1:I = 0x7f15215e
+
+.field public static final zdoc_capture_00000002001_1:I = 0x7f15215f
+
+.field public static final zdoc_capture_00000002001_2:I = 0x7f152160
+
+.field public static final zdoc_capture_00440000002_1:I = 0x7f152161
+
+.field public static final zdoc_capture_00440000002_2:I = 0x7f152162
+
+.field public static final zdoc_capture_00600000001_1:I = 0x7f152163
+
+.field public static final zdoc_capture_00600000001_2:I = 0x7f152164
+
+.field public static final zdoc_capture_00600000004_1:I = 0x7f152165
+
+.field public static final zdoc_capture_00600000004_2:I = 0x7f152166
+
+.field public static final zdoc_capture_00620000001_1:I = 0x7f152167
+
+.field public static final zdoc_capture_00630000001_1:I = 0x7f152168
+
+.field public static final zdoc_capture_00630000002_1:I = 0x7f152169
+
+.field public static final zdoc_capture_00630000004_1:I = 0x7f15216a
+
+.field public static final zdoc_capture_00630000016_1:I = 0x7f15216b
+
+.field public static final zdoc_capture_00630000017_1:I = 0x7f15216c
+
+.field public static final zdoc_capture_00630000017_2:I = 0x7f15216d
+
+.field public static final zdoc_capture_00630000020_1:I = 0x7f15216e
+
+.field public static final zdoc_capture_00630000022_1:I = 0x7f15216f
+
+.field public static final zdoc_capture_00630000024_1:I = 0x7f152170
+
+.field public static final zdoc_capture_00630000028_1:I = 0x7f152171
+
+.field public static final zdoc_capture_00630000031_1:I = 0x7f152172
+
+.field public static final zdoc_capture_00630000031_2:I = 0x7f152173
+
+.field public static final zdoc_capture_00630000032_1:I = 0x7f152174
+
+.field public static final zdoc_capture_00630000032_2:I = 0x7f152175
+
+.field public static final zdoc_capture_00630000033_1:I = 0x7f152176
+
+.field public static final zdoc_capture_00630000033_2:I = 0x7f152177
+
+.field public static final zdoc_capture_00650000001_1:I = 0x7f152178
+
+.field public static final zdoc_capture_00650000001_2:I = 0x7f152179
+
+.field public static final zdoc_capture_00650000002_1:I = 0x7f15217a
+
+.field public static final zdoc_capture_00650000002_2:I = 0x7f15217b
+
+.field public static final zdoc_capture_00660000001_1:I = 0x7f15217c
+
+.field public static final zdoc_capture_00660000001_2:I = 0x7f15217d
+
+.field public static final zdoc_capture_00810000001_1:I = 0x7f15217e
+
+.field public static final zdoc_capture_00860000001_1:I = 0x7f15217f
+
+.field public static final zdoc_capture_00860000001_2:I = 0x7f152180
+
+.field public static final zdoc_capture_00860000006_1:I = 0x7f152181
+
+.field public static final zdoc_capture_00860000006_2:I = 0x7f152182
+
+.field public static final zdoc_capture_00860000007_1:I = 0x7f152183
+
+.field public static final zdoc_capture_00860000007_2:I = 0x7f152184
+
+.field public static final zdoc_capture_00860000011_1:I = 0x7f152185
+
+.field public static final zdoc_capture_08520000001_1:I = 0x7f152186
+
+.field public static final zdoc_capture_08520000002_1:I = 0x7f152187
+
+.field public static final zdoc_capture_08520000008_1:I = 0x7f152188
+
+.field public static final zdoc_capture_08520000008_2:I = 0x7f152189
+
+.field public static final zdoc_capture_08530000001_1:I = 0x7f15218a
+
+.field public static final zdoc_capture_08530000001_2:I = 0x7f15218b
+
+.field public static final zdoc_capture_08530000004_1:I = 0x7f15218c
+
+.field public static final zdoc_capture_08530000004_2:I = 0x7f15218d
+
+.field public static final zdoc_capture_08860000001_1:I = 0x7f15218e
+
+.field public static final zdoc_capture_09710000001_1:I = 0x7f15218f
+
+.field public static final zdoc_capture_09710000001_2:I = 0x7f152190
+
+.field public static final zdoc_confirm:I = 0x7f152191
+
+.field public static final zdoc_confirm_00000000000_1:I = 0x7f152192
+
+.field public static final zdoc_confirm_00000000000_2:I = 0x7f152193
+
+.field public static final zdoc_confirm_00000001003_1:I = 0x7f152194
+
+.field public static final zdoc_confirm_00000002001_1:I = 0x7f152195
+
+.field public static final zdoc_confirm_00000002001_2:I = 0x7f152196
+
+.field public static final zdoc_confirm_00440000002_1:I = 0x7f152197
+
+.field public static final zdoc_confirm_00440000002_2:I = 0x7f152198
+
+.field public static final zdoc_confirm_00600000001_1:I = 0x7f152199
+
+.field public static final zdoc_confirm_00600000001_2:I = 0x7f15219a
+
+.field public static final zdoc_confirm_00600000004_1:I = 0x7f15219b
+
+.field public static final zdoc_confirm_00600000004_2:I = 0x7f15219c
+
+.field public static final zdoc_confirm_00620000001_1:I = 0x7f15219d
+
+.field public static final zdoc_confirm_00630000001_1:I = 0x7f15219e
+
+.field public static final zdoc_confirm_00630000002_1:I = 0x7f15219f
+
+.field public static final zdoc_confirm_00630000004_1:I = 0x7f1521a0
+
+.field public static final zdoc_confirm_00630000016_1:I = 0x7f1521a1
+
+.field public static final zdoc_confirm_00630000017_1:I = 0x7f1521a2
+
+.field public static final zdoc_confirm_00630000017_2:I = 0x7f1521a3
+
+.field public static final zdoc_confirm_00630000020_1:I = 0x7f1521a4
+
+.field public static final zdoc_confirm_00630000022_1:I = 0x7f1521a5
+
+.field public static final zdoc_confirm_00630000024_1:I = 0x7f1521a6
+
+.field public static final zdoc_confirm_00630000028_1:I = 0x7f1521a7
+
+.field public static final zdoc_confirm_00630000031_1:I = 0x7f1521a8
+
+.field public static final zdoc_confirm_00630000031_2:I = 0x7f1521a9
+
+.field public static final zdoc_confirm_00630000032_1:I = 0x7f1521aa
+
+.field public static final zdoc_confirm_00630000032_2:I = 0x7f1521ab
+
+.field public static final zdoc_confirm_00630000033_1:I = 0x7f1521ac
+
+.field public static final zdoc_confirm_00630000033_2:I = 0x7f1521ad
+
+.field public static final zdoc_confirm_00650000001_1:I = 0x7f1521ae
+
+.field public static final zdoc_confirm_00650000001_2:I = 0x7f1521af
+
+.field public static final zdoc_confirm_00650000002_1:I = 0x7f1521b0
+
+.field public static final zdoc_confirm_00650000002_2:I = 0x7f1521b1
+
+.field public static final zdoc_confirm_00660000001_1:I = 0x7f1521b2
+
+.field public static final zdoc_confirm_00660000001_2:I = 0x7f1521b3
+
+.field public static final zdoc_confirm_00810000001_1:I = 0x7f1521b4
+
+.field public static final zdoc_confirm_00860000001_1:I = 0x7f1521b5
+
+.field public static final zdoc_confirm_00860000001_2:I = 0x7f1521b6
+
+.field public static final zdoc_confirm_00860000006_1:I = 0x7f1521b7
+
+.field public static final zdoc_confirm_00860000006_2:I = 0x7f1521b8
+
+.field public static final zdoc_confirm_00860000007_1:I = 0x7f1521b9
+
+.field public static final zdoc_confirm_00860000007_2:I = 0x7f1521ba
+
+.field public static final zdoc_confirm_00860000011_1:I = 0x7f1521bb
+
+.field public static final zdoc_confirm_08520000001_1:I = 0x7f1521bc
+
+.field public static final zdoc_confirm_08520000002_1:I = 0x7f1521bd
+
+.field public static final zdoc_confirm_08520000008_1:I = 0x7f1521be
+
+.field public static final zdoc_confirm_08520000008_2:I = 0x7f1521bf
+
+.field public static final zdoc_confirm_08530000001_1:I = 0x7f1521c0
+
+.field public static final zdoc_confirm_08530000001_2:I = 0x7f1521c1
+
+.field public static final zdoc_confirm_08530000004_1:I = 0x7f1521c2
+
+.field public static final zdoc_confirm_08530000004_2:I = 0x7f1521c3
+
+.field public static final zdoc_confirm_08860000001_1:I = 0x7f1521c4
+
+.field public static final zdoc_confirm_09710000001_1:I = 0x7f1521c5
+
+.field public static final zdoc_confirm_09710000001_2:I = 0x7f1521c6
+
+.field public static final zdoc_cover_detected_msg:I = 0x7f1521c7
+
+.field public static final zdoc_cover_detected_title:I = 0x7f1521c8
+
+.field public static final zdoc_dialog_close:I = 0x7f1521c9
+
+.field public static final zdoc_dialog_retry:I = 0x7f1521ca
+
+.field public static final zdoc_expired_document_msg:I = 0x7f1521cb
+
+.field public static final zdoc_expired_document_title:I = 0x7f1521cc
+
+.field public static final zdoc_exposure_msg:I = 0x7f1521cd
+
+.field public static final zdoc_exposure_title:I = 0x7f1521ce
+
+.field public static final zdoc_hint_x:I = 0x7f1521cf
+
+.field public static final zdoc_hint_x_more:I = 0x7f1521d0
+
+.field public static final zdoc_hint_y:I = 0x7f1521d1
+
+.field public static final zdoc_hint_y_more:I = 0x7f1521d2
+
+.field public static final zdoc_id_is_tilted_msg:I = 0x7f1521d3
+
+.field public static final zdoc_id_is_tilted_title:I = 0x7f1521d4
+
+.field public static final zdoc_id_punched_msg:I = 0x7f1521d5
+
+.field public static final zdoc_id_punched_title:I = 0x7f1521d6
+
+.field public static final zdoc_imperfect_msg:I = 0x7f1521d7
+
+.field public static final zdoc_imperfect_title:I = 0x7f1521d8
+
+.field public static final zdoc_incorrect_id_page_msg:I = 0x7f1521d9
+
+.field public static final zdoc_incorrect_id_page_title:I = 0x7f1521da
+
+.field public static final zdoc_key_area_damaged_msg:I = 0x7f1521db
+
+.field public static final zdoc_key_area_damaged_title:I = 0x7f1521dc
+
+.field public static final zdoc_key_area_laser_obstruction_msg:I = 0x7f1521dd
+
+.field public static final zdoc_key_area_laser_obstruction_title:I = 0x7f1521de
+
+.field public static final zdoc_key_area_light_obstruction_msg:I = 0x7f1521df
+
+.field public static final zdoc_key_area_light_obstruction_title:I = 0x7f1521e0
+
+.field public static final zdoc_msg_abrasion:I = 0x7f1521e1
+
+.field public static final zdoc_msg_blur:I = 0x7f1521e2
+
+.field public static final zdoc_msg_integrity:I = 0x7f1521e3
+
+.field public static final zdoc_msg_no_card:I = 0x7f1521e4
+
+.field public static final zdoc_msg_no_card_00000000000_1:I = 0x7f1521e5
+
+.field public static final zdoc_msg_no_card_00000000000_2:I = 0x7f1521e6
+
+.field public static final zdoc_msg_no_card_00000001003_1:I = 0x7f1521e7
+
+.field public static final zdoc_msg_no_card_00000002001_1:I = 0x7f1521e8
+
+.field public static final zdoc_msg_no_card_00000002001_2:I = 0x7f1521e9
+
+.field public static final zdoc_msg_no_card_00440000002_1:I = 0x7f1521ea
+
+.field public static final zdoc_msg_no_card_00440000002_2:I = 0x7f1521eb
+
+.field public static final zdoc_msg_no_card_00600000001_1:I = 0x7f1521ec
+
+.field public static final zdoc_msg_no_card_00600000001_2:I = 0x7f1521ed
+
+.field public static final zdoc_msg_no_card_00600000004_1:I = 0x7f1521ee
+
+.field public static final zdoc_msg_no_card_00600000004_2:I = 0x7f1521ef
+
+.field public static final zdoc_msg_no_card_00620000001_1:I = 0x7f1521f0
+
+.field public static final zdoc_msg_no_card_00630000001_1:I = 0x7f1521f1
+
+.field public static final zdoc_msg_no_card_00630000002_1:I = 0x7f1521f2
+
+.field public static final zdoc_msg_no_card_00630000004_1:I = 0x7f1521f3
+
+.field public static final zdoc_msg_no_card_00630000016_1:I = 0x7f1521f4
+
+.field public static final zdoc_msg_no_card_00630000017_1:I = 0x7f1521f5
+
+.field public static final zdoc_msg_no_card_00630000017_2:I = 0x7f1521f6
+
+.field public static final zdoc_msg_no_card_00630000020_1:I = 0x7f1521f7
+
+.field public static final zdoc_msg_no_card_00630000022_1:I = 0x7f1521f8
+
+.field public static final zdoc_msg_no_card_00630000024_1:I = 0x7f1521f9
+
+.field public static final zdoc_msg_no_card_00630000028_1:I = 0x7f1521fa
+
+.field public static final zdoc_msg_no_card_00630000031_1:I = 0x7f1521fb
+
+.field public static final zdoc_msg_no_card_00630000031_2:I = 0x7f1521fc
+
+.field public static final zdoc_msg_no_card_00630000032_1:I = 0x7f1521fd
+
+.field public static final zdoc_msg_no_card_00630000032_2:I = 0x7f1521fe
+
+.field public static final zdoc_msg_no_card_00630000033_1:I = 0x7f1521ff
+
+.field public static final zdoc_msg_no_card_00630000033_2:I = 0x7f152200
+
+.field public static final zdoc_msg_no_card_00650000001_1:I = 0x7f152201
+
+.field public static final zdoc_msg_no_card_00650000001_2:I = 0x7f152202
+
+.field public static final zdoc_msg_no_card_00650000002_1:I = 0x7f152203
+
+.field public static final zdoc_msg_no_card_00650000002_2:I = 0x7f152204
+
+.field public static final zdoc_msg_no_card_00660000001_1:I = 0x7f152205
+
+.field public static final zdoc_msg_no_card_00660000001_2:I = 0x7f152206
+
+.field public static final zdoc_msg_no_card_00810000001_1:I = 0x7f152207
+
+.field public static final zdoc_msg_no_card_00860000001_1:I = 0x7f152208
+
+.field public static final zdoc_msg_no_card_00860000001_2:I = 0x7f152209
+
+.field public static final zdoc_msg_no_card_00860000006_1:I = 0x7f15220a
+
+.field public static final zdoc_msg_no_card_00860000006_2:I = 0x7f15220b
+
+.field public static final zdoc_msg_no_card_00860000007_1:I = 0x7f15220c
+
+.field public static final zdoc_msg_no_card_00860000007_2:I = 0x7f15220d
+
+.field public static final zdoc_msg_no_card_00860000011_1:I = 0x7f15220e
+
+.field public static final zdoc_msg_no_card_08520000001_1:I = 0x7f15220f
+
+.field public static final zdoc_msg_no_card_08520000002_1:I = 0x7f152210
+
+.field public static final zdoc_msg_no_card_08520000008_1:I = 0x7f152211
+
+.field public static final zdoc_msg_no_card_08520000008_2:I = 0x7f152212
+
+.field public static final zdoc_msg_no_card_08530000001_1:I = 0x7f152213
+
+.field public static final zdoc_msg_no_card_08530000001_2:I = 0x7f152214
+
+.field public static final zdoc_msg_no_card_08530000004_1:I = 0x7f152215
+
+.field public static final zdoc_msg_no_card_08530000004_2:I = 0x7f152216
+
+.field public static final zdoc_msg_no_card_08860000001_1:I = 0x7f152217
+
+.field public static final zdoc_msg_no_card_09710000001_1:I = 0x7f152218
+
+.field public static final zdoc_msg_no_card_09710000001_2:I = 0x7f152219
+
+.field public static final zdoc_msg_occlusion:I = 0x7f15221a
+
+.field public static final zdoc_msg_reflection:I = 0x7f15221b
+
+.field public static final zdoc_msg_shadow:I = 0x7f15221c
+
+.field public static final zdoc_msg_stack_time:I = 0x7f15221d
+
+.field public static final zdoc_msg_switch_passport_completed:I = 0x7f15221e
+
+.field public static final zdoc_msg_switch_passport_mode:I = 0x7f15221f
+
+.field public static final zdoc_msg_tilting:I = 0x7f152220
+
+.field public static final zdoc_msg_too_bright:I = 0x7f152221
+
+.field public static final zdoc_msg_too_close:I = 0x7f152222
+
+.field public static final zdoc_msg_too_dark:I = 0x7f152223
+
+.field public static final zdoc_msg_too_far:I = 0x7f152224
+
+.field public static final zdoc_msg_wrong_card_00000000000_1:I = 0x7f152225
+
+.field public static final zdoc_msg_wrong_card_00000000000_2:I = 0x7f152226
+
+.field public static final zdoc_msg_wrong_card_00000001003_1:I = 0x7f152227
+
+.field public static final zdoc_msg_wrong_card_00000002001_1:I = 0x7f152228
+
+.field public static final zdoc_msg_wrong_card_00000002001_2:I = 0x7f152229
+
+.field public static final zdoc_msg_wrong_card_00440000002_1:I = 0x7f15222a
+
+.field public static final zdoc_msg_wrong_card_00440000002_2:I = 0x7f15222b
+
+.field public static final zdoc_msg_wrong_card_00600000001_1:I = 0x7f15222c
+
+.field public static final zdoc_msg_wrong_card_00600000001_2:I = 0x7f15222d
+
+.field public static final zdoc_msg_wrong_card_00600000004_1:I = 0x7f15222e
+
+.field public static final zdoc_msg_wrong_card_00600000004_2:I = 0x7f15222f
+
+.field public static final zdoc_msg_wrong_card_00620000001_1:I = 0x7f152230
+
+.field public static final zdoc_msg_wrong_card_00630000001_1:I = 0x7f152231
+
+.field public static final zdoc_msg_wrong_card_00630000002_1:I = 0x7f152232
+
+.field public static final zdoc_msg_wrong_card_00630000004_1:I = 0x7f152233
+
+.field public static final zdoc_msg_wrong_card_00630000016_1:I = 0x7f152234
+
+.field public static final zdoc_msg_wrong_card_00630000017_1:I = 0x7f152235
+
+.field public static final zdoc_msg_wrong_card_00630000017_2:I = 0x7f152236
+
+.field public static final zdoc_msg_wrong_card_00630000020_1:I = 0x7f152237
+
+.field public static final zdoc_msg_wrong_card_00630000022_1:I = 0x7f152238
+
+.field public static final zdoc_msg_wrong_card_00630000024_1:I = 0x7f152239
+
+.field public static final zdoc_msg_wrong_card_00630000028_1:I = 0x7f15223a
+
+.field public static final zdoc_msg_wrong_card_00630000031_1:I = 0x7f15223b
+
+.field public static final zdoc_msg_wrong_card_00630000031_2:I = 0x7f15223c
+
+.field public static final zdoc_msg_wrong_card_00630000032_1:I = 0x7f15223d
+
+.field public static final zdoc_msg_wrong_card_00630000032_2:I = 0x7f15223e
+
+.field public static final zdoc_msg_wrong_card_00630000033_1:I = 0x7f15223f
+
+.field public static final zdoc_msg_wrong_card_00630000033_2:I = 0x7f152240
+
+.field public static final zdoc_msg_wrong_card_00650000001_1:I = 0x7f152241
+
+.field public static final zdoc_msg_wrong_card_00650000001_2:I = 0x7f152242
+
+.field public static final zdoc_msg_wrong_card_00650000002_1:I = 0x7f152243
+
+.field public static final zdoc_msg_wrong_card_00650000002_2:I = 0x7f152244
+
+.field public static final zdoc_msg_wrong_card_00660000001_1:I = 0x7f152245
+
+.field public static final zdoc_msg_wrong_card_00660000001_2:I = 0x7f152246
+
+.field public static final zdoc_msg_wrong_card_00810000001_1:I = 0x7f152247
+
+.field public static final zdoc_msg_wrong_card_00840000002_1:I = 0x7f152248
+
+.field public static final zdoc_msg_wrong_card_00860000001_1:I = 0x7f152249
+
+.field public static final zdoc_msg_wrong_card_00860000001_2:I = 0x7f15224a
+
+.field public static final zdoc_msg_wrong_card_00860000006_1:I = 0x7f15224b
+
+.field public static final zdoc_msg_wrong_card_00860000006_2:I = 0x7f15224c
+
+.field public static final zdoc_msg_wrong_card_00860000007_1:I = 0x7f15224d
+
+.field public static final zdoc_msg_wrong_card_00860000007_2:I = 0x7f15224e
+
+.field public static final zdoc_msg_wrong_card_00860000011_1:I = 0x7f15224f
+
+.field public static final zdoc_msg_wrong_card_08520000001_1:I = 0x7f152250
+
+.field public static final zdoc_msg_wrong_card_08520000002_1:I = 0x7f152251
+
+.field public static final zdoc_msg_wrong_card_08520000008_1:I = 0x7f152252
+
+.field public static final zdoc_msg_wrong_card_08520000008_2:I = 0x7f152253
+
+.field public static final zdoc_msg_wrong_card_08530000001_1:I = 0x7f152254
+
+.field public static final zdoc_msg_wrong_card_08530000001_2:I = 0x7f152255
+
+.field public static final zdoc_msg_wrong_card_08530000004_1:I = 0x7f152256
+
+.field public static final zdoc_msg_wrong_card_08530000004_2:I = 0x7f152257
+
+.field public static final zdoc_msg_wrong_card_08550000001_1:I = 0x7f152258
+
+.field public static final zdoc_msg_wrong_card_08860000001_1:I = 0x7f152259
+
+.field public static final zdoc_msg_wrong_card_09710000001_1:I = 0x7f15225a
+
+.field public static final zdoc_msg_wrong_card_09710000001_2:I = 0x7f15225b
+
+.field public static final zdoc_multiple_id_detected_msg:I = 0x7f15225c
+
+.field public static final zdoc_multiple_id_detected_title:I = 0x7f15225d
+
+.field public static final zdoc_no_document_msg:I = 0x7f15225e
+
+.field public static final zdoc_no_document_title:I = 0x7f15225f
+
+.field public static final zdoc_no_signature_detected_msg:I = 0x7f152260
+
+.field public static final zdoc_no_signature_detected_title:I = 0x7f152261
+
+.field public static final zdoc_noface_msg:I = 0x7f152262
+
+.field public static final zdoc_noface_title:I = 0x7f152263
+
+.field public static final zdoc_obstruction_msg:I = 0x7f152264
+
+.field public static final zdoc_obstruction_title:I = 0x7f152265
+
+.field public static final zdoc_paper_frame_tips_08520000008_1:I = 0x7f152266
+
+.field public static final zdoc_paper_frame_tips_08520000008_2:I = 0x7f152267
+
+.field public static final zdoc_paper_frame_tips_08530000004_1:I = 0x7f152268
+
+.field public static final zdoc_paper_frame_tips_08530000004_2:I = 0x7f152269
+
+.field public static final zdoc_passport_half_frame_tips_00000001003_1:I = 0x7f15226a
+
+.field public static final zdoc_passport_half_frame_tips_00630000028_1:I = 0x7f15226b
+
+.field public static final zdoc_passport_half_frame_tips_00630000031_1:I = 0x7f15226c
+
+.field public static final zdoc_passport_half_frame_tips_00630000031_2:I = 0x7f15226d
+
+.field public static final zdoc_passport_half_frame_tips_00630000032_1:I = 0x7f15226e
+
+.field public static final zdoc_passport_half_frame_tips_00630000032_2:I = 0x7f15226f
+
+.field public static final zdoc_processing:I = 0x7f152270
+
+.field public static final zdoc_retry:I = 0x7f152271
+
+.field public static final zdoc_retry_max_got_it:I = 0x7f152272
+
+.field public static final zdoc_retry_max_msg:I = 0x7f152273
+
+.field public static final zdoc_retry_max_title:I = 0x7f152274
+
+.field public static final zdoc_scan_confirm_detail:I = 0x7f152275
+
+.field public static final zdoc_scan_hold:I = 0x7f152276
+
+.field public static final zdoc_scan_light_hold:I = 0x7f152277
+
+.field public static final zdoc_scan_rotation_left:I = 0x7f152278
+
+.field public static final zdoc_scan_rotation_up:I = 0x7f152279
+
+.field public static final zdoc_scan_task_finish:I = 0x7f15227a
+
+.field public static final zdoc_scan_tips_detail:I = 0x7f15227b
+
+.field public static final zdoc_scan_tips_detail_lr:I = 0x7f15227c
+
+.field public static final zdoc_scan_tips_detail_ud:I = 0x7f15227d
+
+.field public static final zdoc_scan_vertical_take:I = 0x7f15227e
+
+.field public static final zdoc_standard_frame_tips_00000000000_1:I = 0x7f15227f
+
+.field public static final zdoc_standard_frame_tips_00000000000_2:I = 0x7f152280
+
+.field public static final zdoc_standard_frame_tips_00000002001_1:I = 0x7f152281
+
+.field public static final zdoc_standard_frame_tips_00000002001_2:I = 0x7f152282
+
+.field public static final zdoc_standard_frame_tips_00440000002_1:I = 0x7f152283
+
+.field public static final zdoc_standard_frame_tips_00440000002_2:I = 0x7f152284
+
+.field public static final zdoc_standard_frame_tips_00600000001_1:I = 0x7f152285
+
+.field public static final zdoc_standard_frame_tips_00600000001_2:I = 0x7f152286
+
+.field public static final zdoc_standard_frame_tips_00600000004_1:I = 0x7f152287
+
+.field public static final zdoc_standard_frame_tips_00600000004_2:I = 0x7f152288
+
+.field public static final zdoc_standard_frame_tips_00620000001_1:I = 0x7f152289
+
+.field public static final zdoc_standard_frame_tips_00630000001_1:I = 0x7f15228a
+
+.field public static final zdoc_standard_frame_tips_00630000002_1:I = 0x7f15228b
+
+.field public static final zdoc_standard_frame_tips_00630000004_1:I = 0x7f15228c
+
+.field public static final zdoc_standard_frame_tips_00630000016_1:I = 0x7f15228d
+
+.field public static final zdoc_standard_frame_tips_00630000017_1:I = 0x7f15228e
+
+.field public static final zdoc_standard_frame_tips_00630000017_2:I = 0x7f15228f
+
+.field public static final zdoc_standard_frame_tips_00630000020_1:I = 0x7f152290
+
+.field public static final zdoc_standard_frame_tips_00630000022_1:I = 0x7f152291
+
+.field public static final zdoc_standard_frame_tips_00630000024_1:I = 0x7f152292
+
+.field public static final zdoc_standard_frame_tips_00630000033_1:I = 0x7f152293
+
+.field public static final zdoc_standard_frame_tips_00630000033_2:I = 0x7f152294
+
+.field public static final zdoc_standard_frame_tips_00650000001_1:I = 0x7f152295
+
+.field public static final zdoc_standard_frame_tips_00650000001_2:I = 0x7f152296
+
+.field public static final zdoc_standard_frame_tips_00650000002_1:I = 0x7f152297
+
+.field public static final zdoc_standard_frame_tips_00650000002_2:I = 0x7f152298
+
+.field public static final zdoc_standard_frame_tips_00660000001_1:I = 0x7f152299
+
+.field public static final zdoc_standard_frame_tips_00660000001_2:I = 0x7f15229a
+
+.field public static final zdoc_standard_frame_tips_00810000001_1:I = 0x7f15229b
+
+.field public static final zdoc_standard_frame_tips_00860000001_1:I = 0x7f15229c
+
+.field public static final zdoc_standard_frame_tips_00860000001_2:I = 0x7f15229d
+
+.field public static final zdoc_standard_frame_tips_00860000006_1:I = 0x7f15229e
+
+.field public static final zdoc_standard_frame_tips_00860000006_2:I = 0x7f15229f
+
+.field public static final zdoc_standard_frame_tips_00860000007_1:I = 0x7f1522a0
+
+.field public static final zdoc_standard_frame_tips_00860000007_2:I = 0x7f1522a1
+
+.field public static final zdoc_standard_frame_tips_00860000011_1:I = 0x7f1522a2
+
+.field public static final zdoc_standard_frame_tips_08520000001_1:I = 0x7f1522a3
+
+.field public static final zdoc_standard_frame_tips_08520000002_1:I = 0x7f1522a4
+
+.field public static final zdoc_standard_frame_tips_08530000001_1:I = 0x7f1522a7
+
+.field public static final zdoc_standard_frame_tips_08530000001_2:I = 0x7f1522a8
+
+.field public static final zdoc_standard_frame_tips_08860000001_1:I = 0x7f1522ab
+
+.field public static final zdoc_standard_frame_tips_09710000001_1:I = 0x7f1522ac
+
+.field public static final zdoc_standard_frame_tips_09710000001_2:I = 0x7f1522ad
+
+.field public static final zdoc_submit:I = 0x7f1522ae
+
+.field public static final zdoc_success:I = 0x7f1522af
+
+.field public static final zdoc_timeout_msg:I = 0x7f1522b0
+
+.field public static final zdoc_timeout_title:I = 0x7f1522b1
+
+.field public static final zdoc_tips_00000000000_1:I = 0x7f1522b2
+
+.field public static final zdoc_tips_00000000000_2:I = 0x7f1522b3
+
+.field public static final zdoc_tips_00000001003_1:I = 0x7f1522b4
+
+.field public static final zdoc_tips_00000002001_1:I = 0x7f1522b5
+
+.field public static final zdoc_tips_00000002001_2:I = 0x7f1522b6
+
+.field public static final zdoc_tips_00440000002_1:I = 0x7f1522b7
+
+.field public static final zdoc_tips_00440000002_2:I = 0x7f1522b8
+
+.field public static final zdoc_tips_00600000001_1:I = 0x7f1522b9
+
+.field public static final zdoc_tips_00600000001_2:I = 0x7f1522ba
+
+.field public static final zdoc_tips_00600000004_1:I = 0x7f1522bb
+
+.field public static final zdoc_tips_00600000004_2:I = 0x7f1522bc
+
+.field public static final zdoc_tips_00620000001_1:I = 0x7f1522bd
+
+.field public static final zdoc_tips_00630000001_1:I = 0x7f1522be
+
+.field public static final zdoc_tips_00630000002_1:I = 0x7f1522bf
+
+.field public static final zdoc_tips_00630000004_1:I = 0x7f1522c0
+
+.field public static final zdoc_tips_00630000016_1:I = 0x7f1522c1
+
+.field public static final zdoc_tips_00630000017_1:I = 0x7f1522c2
+
+.field public static final zdoc_tips_00630000017_2:I = 0x7f1522c3
+
+.field public static final zdoc_tips_00630000020_1:I = 0x7f1522c4
+
+.field public static final zdoc_tips_00630000022_1:I = 0x7f1522c5
+
+.field public static final zdoc_tips_00630000024_1:I = 0x7f1522c6
+
+.field public static final zdoc_tips_00630000028_1:I = 0x7f1522c7
+
+.field public static final zdoc_tips_00630000031_1:I = 0x7f1522c8
+
+.field public static final zdoc_tips_00630000031_2:I = 0x7f1522c9
+
+.field public static final zdoc_tips_00630000032_1:I = 0x7f1522ca
+
+.field public static final zdoc_tips_00630000032_2:I = 0x7f1522cb
+
+.field public static final zdoc_tips_00630000033_1:I = 0x7f1522cc
+
+.field public static final zdoc_tips_00630000033_2:I = 0x7f1522cd
+
+.field public static final zdoc_tips_00650000001_1:I = 0x7f1522ce
+
+.field public static final zdoc_tips_00650000001_2:I = 0x7f1522cf
+
+.field public static final zdoc_tips_00650000002_1:I = 0x7f1522d0
+
+.field public static final zdoc_tips_00650000002_2:I = 0x7f1522d1
+
+.field public static final zdoc_tips_00660000001_1:I = 0x7f1522d2
+
+.field public static final zdoc_tips_00660000001_2:I = 0x7f1522d3
+
+.field public static final zdoc_tips_00810000001_1:I = 0x7f1522d4
+
+.field public static final zdoc_tips_00860000001_1:I = 0x7f1522d5
+
+.field public static final zdoc_tips_00860000001_2:I = 0x7f1522d6
+
+.field public static final zdoc_tips_00860000006_1:I = 0x7f1522d7
+
+.field public static final zdoc_tips_00860000006_2:I = 0x7f1522d8
+
+.field public static final zdoc_tips_00860000007_1:I = 0x7f1522d9
+
+.field public static final zdoc_tips_00860000007_2:I = 0x7f1522da
+
+.field public static final zdoc_tips_00860000011_1:I = 0x7f1522db
+
+.field public static final zdoc_tips_08520000001_1:I = 0x7f1522dc
+
+.field public static final zdoc_tips_08520000002_1:I = 0x7f1522dd
+
+.field public static final zdoc_tips_08520000008_1:I = 0x7f1522de
+
+.field public static final zdoc_tips_08520000008_2:I = 0x7f1522df
+
+.field public static final zdoc_tips_08530000001_1:I = 0x7f1522e0
+
+.field public static final zdoc_tips_08530000001_2:I = 0x7f1522e1
+
+.field public static final zdoc_tips_08530000004_1:I = 0x7f1522e2
+
+.field public static final zdoc_tips_08530000004_2:I = 0x7f1522e3
+
+.field public static final zdoc_tips_08860000001_1:I = 0x7f1522e4
+
+.field public static final zdoc_tips_09710000001_1:I = 0x7f1522e5
+
+.field public static final zdoc_tips_09710000001_2:I = 0x7f1522e6
+
+.field public static final zdoc_title:I = 0x7f1522e7
+
+.field public static final zdoc_unknow_msg:I = 0x7f1522e8
+
+.field public static final zdoc_unknow_title:I = 0x7f1522e9
+
+.field public static final zdoc_user_cancel_msg:I = 0x7f1522ea
+
+.field public static final zdoc_user_cancel_quit:I = 0x7f1522eb
+
+.field public static final zdoc_user_cancel_stay:I = 0x7f1522ec
+
+.field public static final zdoc_user_cancel_title:I = 0x7f1522ed
+
+.field public static final zdoc_wrong_document_msg:I = 0x7f1522ee
+
+.field public static final zdoc_wrong_document_title:I = 0x7f1522ef
+
+.field public static final zface_action_success:I = 0x7f1522f2
+
+.field public static final zface_bad_brightness:I = 0x7f1522f3
+
+.field public static final zface_bad_eye_openness:I = 0x7f1522f4
+
+.field public static final zface_bad_pitch:I = 0x7f1522f5
+
+.field public static final zface_bad_quality:I = 0x7f1522f6
+
+.field public static final zface_bad_yaw:I = 0x7f1522f7
+
+.field public static final zface_blink_openness:I = 0x7f1522f8
+
+.field public static final zface_camera_init_error_got_it:I = 0x7f1522f9
+
+.field public static final zface_camera_init_error_msg:I = 0x7f1522fa
+
+.field public static final zface_camera_without_permission_go_settings:I = 0x7f1522fb
+
+.field public static final zface_camera_without_permission_msg:I = 0x7f1522fc
+
+.field public static final zface_camera_without_permission_quit:I = 0x7f1522fd
+
+.field public static final zface_camera_without_permission_title:I = 0x7f1522fe
+
+.field public static final zface_challenge_end:I = 0x7f1522ff
+
+.field public static final zface_common_remind:I = 0x7f152300
+
+.field public static final zface_detect_dialog_first_login:I = 0x7f152301
+
+.field public static final zface_detect_dialog_first_login_cancel:I = 0x7f152302
+
+.field public static final zface_detect_dialog_first_login_confirm:I = 0x7f152303
+
+.field public static final zface_device_unsupport_got_it:I = 0x7f152304
+
+.field public static final zface_device_unsupport_msg:I = 0x7f152305
+
+.field public static final zface_distance_too_close:I = 0x7f152306
+
+.field public static final zface_distance_too_far:I = 0x7f152307
+
+.field public static final zface_garfield_scan_face:I = 0x7f152308
+
+.field public static final zface_garfield_show_face:I = 0x7f152309
+
+.field public static final zface_head_down:I = 0x7f15230a
+
+.field public static final zface_head_down_left:I = 0x7f15230b
+
+.field public static final zface_head_left:I = 0x7f15230c
+
+.field public static final zface_head_left_up:I = 0x7f15230d
+
+.field public static final zface_head_right:I = 0x7f15230e
+
+.field public static final zface_head_right_down:I = 0x7f15230f
+
+.field public static final zface_head_up:I = 0x7f152310
+
+.field public static final zface_head_up_right:I = 0x7f152311
+
+.field public static final zface_interrupt_close:I = 0x7f152312
+
+.field public static final zface_interrupt_msg:I = 0x7f152313
+
+.field public static final zface_interrupt_retry:I = 0x7f152314
+
+.field public static final zface_interrupt_title:I = 0x7f152315
+
+.field public static final zface_is_blur:I = 0x7f152316
+
+.field public static final zface_is_moving:I = 0x7f152317
+
+.field public static final zface_keep_one_person:I = 0x7f152318
+
+.field public static final zface_mouth_open:I = 0x7f152319
+
+.field public static final zface_no_face:I = 0x7f15231a
+
+.field public static final zface_not_in_center:I = 0x7f15231b
+
+.field public static final zface_photinus_start:I = 0x7f15231c
+
+.field public static final zface_processing:I = 0x7f15231d
+
+.field public static final zface_retry_max_got_it:I = 0x7f15231e
+
+.field public static final zface_retry_max_msg:I = 0x7f15231f
+
+.field public static final zface_retry_max_title:I = 0x7f152320
+
+.field public static final zface_scan_fail_msg:I = 0x7f152321
+
+.field public static final zface_scan_fail_quit:I = 0x7f152322
+
+.field public static final zface_scan_fail_retry:I = 0x7f152323
+
+.field public static final zface_scan_fail_title:I = 0x7f152324
+
+.field public static final zface_stack_time:I = 0x7f152325
+
+.field public static final zface_time_out_msg:I = 0x7f152326
+
+.field public static final zface_time_out_quit:I = 0x7f152327
+
+.field public static final zface_time_out_retry:I = 0x7f152328
+
+.field public static final zface_time_out_title:I = 0x7f152329
+
+.field public static final zface_title:I = 0x7f15232a
+
+.field public static final zface_user_cancel_msg:I = 0x7f15232b
+
+.field public static final zface_user_cancel_quit:I = 0x7f15232c
+
+.field public static final zface_user_cancel_stay:I = 0x7f15232d
+
+.field public static final zface_user_cancel_title:I = 0x7f15232e
+
+.field public static final zface_willing_answer_not_match:I = 0x7f15232f
+
+.field public static final zface_willing_confirm_txt:I = 0x7f152330
+
+.field public static final zface_willing_no_voice:I = 0x7f152331
+
+.field public static final zface_willing_prompt:I = 0x7f152332
+
+.field public static final zface_willing_reminder:I = 0x7f152333
+
+.field public static final zface_willing_tip_message:I = 0x7f152334
+
+.field public static final zface_zoloz_brand:I = 0x7f152335
+
+.field public static final znfc_device_not_support:I = 0x7f152336
+
+.field public static final znfc_permission_not_support:I = 0x7f152337
+
+.field public static final znfc_readed_fail_sub_title:I = 0x7f152338
+
+.field public static final znfc_readed_fail_title:I = 0x7f152339
+
+.field public static final znfc_readed_success_sub_title:I = 0x7f15233a
+
+.field public static final znfc_readed_success_title:I = 0x7f15233b
+
+.field public static final znfc_reading_sub_title:I = 0x7f15233c
+
+.field public static final znfc_reading_title:I = 0x7f15233d
+
+.field public static final znfc_start_read_sub_title:I = 0x7f15233e
+
+.field public static final znfc_start_read_title:I = 0x7f15233f
+
+.field public static final zoloz_brand:I = 0x7f152340
+
+.field public static final zoloz_branding:I = 0x7f152341
+
+.field public static final zoloz_sdk_language:I = 0x7f152342
+
+.field public static final zxing_app_name:I = 0x7f152343
+
+.field public static final zxing_button_ok:I = 0x7f152344
+
+.field public static final zxing_msg_camera_framework_bug:I = 0x7f152345
+
+.field public static final zxing_msg_default_status:I = 0x7f152346
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

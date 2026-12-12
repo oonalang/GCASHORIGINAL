@@ -1,0 +1,63 @@
+.class public final Lcom/iap/ac/android/acs/transition/R$raw;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/iap/ac/android/acs/transition/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "raw"
+.end annotation
+
+
+# static fields
+.field public static final h5_bizlog_pre:I = 0x7f140016
+
+.field public static final h5_bridge:I = 0x7f140017
+
+.field public static final h5_dev_vorlon:I = 0x7f140018
+
+.field public static final h5_page_error:I = 0x7f140019
+
+.field public static final h5_performance:I = 0x7f14001a
+
+.field public static final h5_scan:I = 0x7f14001b
+
+.field public static final h5_startparam:I = 0x7f14001c
+
+.field public static final h5_trans_page_error:I = 0x7f14001d
+
+.field public static final h5location_min:I = 0x7f14001e
+
+.field public static final keep_amcs_sdk:I = 0x7f140022
+
+.field public static final redirect_link:I = 0x7f140030
+
+.field public static final security_link:I = 0x7f140033
+
+.field public static final share_new_min:I = 0x7f140035
+
+.field public static final white_link:I = 0x7f140038
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

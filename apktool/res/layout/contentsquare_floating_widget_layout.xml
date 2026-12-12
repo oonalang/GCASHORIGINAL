@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/client_mode_icon_id" android:padding="16.0dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/contentsquare_img_client_mode_fab" />
+    <com.contentsquare.android.internal.features.sessionreplay.SessionReplayProfilerView android:id="@id/profile_session_replay" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" />
+</rSTe01.cXkVN9.usKwO3>

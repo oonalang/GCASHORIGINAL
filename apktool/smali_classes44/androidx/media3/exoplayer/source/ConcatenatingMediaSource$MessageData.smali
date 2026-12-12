@@ -1,0 +1,87 @@
+.class final Landroidx/media3/exoplayer/source/ConcatenatingMediaSource$MessageData;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/media3/exoplayer/source/ConcatenatingMediaSource;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1a
+    name = "MessageData"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final a:I
+
+.field public final b:Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TT;"
+        }
+    .end annotation
+.end field
+
+.field public final c:Landroidx/media3/exoplayer/source/ConcatenatingMediaSource$HandlerAndRunnable;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(ILjava/lang/Object;Landroidx/media3/exoplayer/source/ConcatenatingMediaSource$HandlerAndRunnable;)V
+    .locals 1
+    .param p3    # Landroidx/media3/exoplayer/source/ConcatenatingMediaSource$HandlerAndRunnable;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(ITT;",
+            "Landroidx/media3/exoplayer/source/ConcatenatingMediaSource$HandlerAndRunnable;",
+            ")V"
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput p1, p0, Landroidx/media3/exoplayer/source/ConcatenatingMediaSource$MessageData;->a:I
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Landroidx/media3/exoplayer/source/ConcatenatingMediaSource$MessageData;->b:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Landroidx/media3/exoplayer/source/ConcatenatingMediaSource$MessageData;->c:Landroidx/media3/exoplayer/source/ConcatenatingMediaSource$HandlerAndRunnable;
+
+    .line 9
+    .line 10
+    return-void
+.end method

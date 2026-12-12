@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:textColor="@color/white" android:state_pressed="true">
+        <shape>
+            <solid android:color="@color/item_selected" />
+            <stroke android:width="3.0dp" android:color="@android:color/darker_gray" />
+            <corners android:radius="3.0dp" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="#ffffff" />
+            <stroke android:width="3.0dp" android:color="@android:color/darker_gray" />
+            <corners android:radius="3.0dp" />
+        </shape>
+    </item>
+</selector>

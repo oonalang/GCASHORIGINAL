@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:padding="@dimen/_4sdp" android:layout_width="@dimen/_56sdp" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivThumb" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="@string/icon" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="10.0sp" android:textColor="@color/gshare_preferred_badge_text" android:gravity="center" android:layout_gravity="end|bottom" android:id="@id/tvThumbNumberBadge" android:background="@drawable/bg_review_image_number_badge" android:paddingLeft="@dimen/_3sdp" android:paddingRight="@dimen/_3sdp" android:layout_width="wrap_content" android:layout_height="@dimen/_18sdp" android:layout_marginBottom="@dimen/_2sdp" android:minWidth="@dimen/_18sdp" android:includeFontPadding="false" android:layout_marginEnd="@dimen/_2sdp" android:paddingHorizontal="@dimen/_3sdp" />
+</rSTe01.cXkVN9.bA1To6>

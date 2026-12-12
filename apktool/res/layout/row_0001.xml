@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0099" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/padding_regular" android:layout_marginRight="@dimen/padding_regular" android:fontFamily="@font/hiraya_sans_medium" android:lineHeight="16.799988dp" android:textFontWeight="500" />
+</rSTe01.cXkVN9.f7WII2>

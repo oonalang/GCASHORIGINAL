@@ -1,0 +1,111 @@
+.class Lcom/alipay/mobile/verifyidentity/business/menu/activity/MenuActivity$2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/alipay/mobile/verifyidentity/business/activity/HandlerCallback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/alipay/mobile/verifyidentity/business/menu/activity/MenuActivity;->initView()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/alipay/mobile/verifyidentity/business/menu/activity/MenuActivity;
+
+
+# direct methods
+.method constructor <init>(Lcom/alipay/mobile/verifyidentity/business/menu/activity/MenuActivity;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iput-object p1, p0, Lcom/alipay/mobile/verifyidentity/business/menu/activity/MenuActivity$2;->this$0:Lcom/alipay/mobile/verifyidentity/business/menu/activity/MenuActivity;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public handleMessage(Landroid/os/Message;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget p1, p1, Landroid/os/Message;->what:I
+
+    .line 2
+    .line 3
+    const/16 v0, 0x7d2
+
+    .line 4
+    .line 5
+    if-eq p1, v0, :cond_1
+
+    .line 6
+    .line 7
+    goto :goto_1
+
+    .line 8
+    :cond_1
+    iget-object p1, p0, Lcom/alipay/mobile/verifyidentity/business/menu/activity/MenuActivity$2;->this$0:Lcom/alipay/mobile/verifyidentity/business/menu/activity/MenuActivity;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Landroid/app/Activity;->isFinishing()Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    if-nez p1, :cond_2
+
+    .line 15
+    .line 16
+    iget-object p1, p0, Lcom/alipay/mobile/verifyidentity/business/menu/activity/MenuActivity$2;->this$0:Lcom/alipay/mobile/verifyidentity/business/menu/activity/MenuActivity;
+
+    .line 17
+    .line 18
+    invoke-virtual {p1}, Landroid/app/Activity;->finish()V
+
+    .line 19
+    .line 20
+    .line 21
+    :cond_2
+    :goto_1
+    return-void
+.end method

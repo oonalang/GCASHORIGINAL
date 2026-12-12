@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.rgTIc4 android:id="@id/camera_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/wrapper_tools" />
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="horizontal" android:id="@id/wrapper_tools" android:padding="@dimen/padding_regular" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/imgGotoGallery" android:padding="@dimen/padding_regular" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="50.0dp" android:src="@drawable/ic_video_gallery" android:layout_weight="1.0" />
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_take_photo" android:padding="@dimen/padding_regular" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:srcCompat="@drawable/ic_camera_50dp" />
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/img_switch_camera" android:padding="@dimen/padding_regular" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:srcCompat="@drawable/ic_switch_camera" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

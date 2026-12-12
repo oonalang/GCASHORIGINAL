@@ -1,0 +1,58 @@
+.class public final synthetic Lcom/clevertap/android/sdk/a1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/clevertap/android/sdk/task/OnSuccessListener;
+
+
+# instance fields
+.field public final synthetic a:Lcom/clevertap/android/sdk/DeviceInfo;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/clevertap/android/sdk/DeviceInfo;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/clevertap/android/sdk/a1;->a:Lcom/clevertap/android/sdk/DeviceInfo;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onSuccess(Ljava/lang/Object;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lcom/clevertap/android/sdk/a1;->a:Lcom/clevertap/android/sdk/DeviceInfo;
+
+    check-cast p1, Ljava/lang/String;
+
+    invoke-static {v0, p1}, Lcom/clevertap/android/sdk/DeviceInfo;->a(Lcom/clevertap/android/sdk/DeviceInfo;Ljava/lang/String;)V
+
+    return-void
+.end method

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.f7WII2 android:id="@id/search_view" android:background="@color/background_blue" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:onClick="onClick"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:gravity="center_vertical" android:background="@drawable/bg_search_bar" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/search_iv" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@null" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/search_some" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/search_some" android:layout_toRightOf="@id/search_iv" android:layout_centerVertical="true" android:lineSpacingExtra="10.0sp" android:paddingStart="5.0dp" />
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.f7WII2>

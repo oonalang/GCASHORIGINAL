@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/circle_view" android:background="@drawable/apx_background" android:layout_width="11.5dp" android:layout_height="11.5dp" />
+    <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/line_view" android:background="#ffce01" android:layout_width="2.7999878dp" android:layout_height="30.0dp" />
+</rSTe01.cXkVN9.usKwO3>

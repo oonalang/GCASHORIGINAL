@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:orientation="vertical" android:id="@id/body_linear_layout" android:layout_width="wrap_content" android:layout_height="match_parent" android:baselineAligned="false">
+        <rSTe01.cXkVN9.usKwO3 android:id="@id/carousel_linear_layout" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_above="@id/timestamp_relative_layout">
+            <com.clevertap.android.sdk.inbox.CTCarouselViewPager android:id="@id/image_carousel_viewpager" android:layout_width="wrap_content" android:layout_height="match_parent" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.f7WII2 android:id="@id/timestamp_relative_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:id="@id/sliderDots" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_centerHorizontal="true" />
+            <rSTe01.cXkVN9.usKwO3 android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentEnd="true">
+                <rSTe01.cXkVN9.wLlXh5 android:textColor="@android:color/darker_gray" android:id="@id/carousel_timestamp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_marginEnd="10.0dp" />
+                <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center" android:id="@id/read_circle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="20.0dp" android:src="@drawable/ct_read_circle" android:layout_marginStart="10.0dp" android:layout_marginEnd="20.0dp" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.usKwO3>

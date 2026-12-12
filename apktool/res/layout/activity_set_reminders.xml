@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:orientation="vertical" android:background="@color/header_blue" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar" />
+        <rSTe01.cXkVN9.tfL8l2 android:id="@id/scrollView" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center" android:id="@id/ivLogo" android:layout_width="100.0dp" android:layout_height="100.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp" android:src="@drawable/ic_set_reminder_gray" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Create SMS alerts to help you remember to invest regularly!" android:fontFamily="@font/hiraya_sans_regular" />
+                        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0024" android:gravity="center" android:id="@id/txtEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="5.0dp" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+                        <rSTe01.cXkVN9.f7WII2 android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Set Reminder" android:layout_centerVertical="true" android:fontFamily="@font/hiraya_sans_regular" android:layout_alignParentStart="true" />
+                            <androidx.appcompat.widget.SwitchCompat android:theme="@style/switchStyle" android:id="@id/switchReminder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+                        </rSTe01.cXkVN9.f7WII2>
+                    </rSTe01.cXkVN9.usKwO3>
+                    <rSTe01.cXkVN9.q69WT0 android:orientation="vertical" android:background="@color/bg_0011" android:layout_width="match_parent" android:layout_height="1.0dp" />
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapperReminder" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="How often do you want to be reminded?" android:fontFamily="@font/hiraya_sans_regular" />
+                            <rSTe01.cXkVN9.cHwAt1 android:id="@id/rgReminder" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                                <rSTe01.cXkVN9.cxqSY9 android:textSize="@null" android:textColor="@color/bg_0023" android:id="@id/radioButton1" android:tag="1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Every middle and end of the month" android:fontFamily="@font/hiraya_sans_regular" android:buttonTint="@color/bg_0052" />
+                                <rSTe01.cXkVN9.cxqSY9 android:textSize="@null" android:textColor="@color/bg_0023" android:id="@id/radioButton2" android:tag="2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Every end of the month" android:fontFamily="@font/hiraya_sans_regular" android:buttonTint="@color/bg_0052" />
+                                <rSTe01.cXkVN9.cxqSY9 android:textSize="@null" android:textColor="@color/bg_0023" android:id="@id/radioButton3" android:tag="3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Every end of the quarter" android:fontFamily="@font/hiraya_sans_regular" android:buttonTint="@color/bg_0052" />
+                            </rSTe01.cXkVN9.cHwAt1>
+                        </rSTe01.cXkVN9.usKwO3>
+                        <rSTe01.cXkVN9.q69WT0 android:orientation="vertical" android:background="@color/bg_0011" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="10.0dp" />
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="How much do you want to invest?" android:fontFamily="@font/hiraya_sans_regular" />
+                            <rSTe01.ezPNI4.vmhwz6 android:textSize="@null" android:id="@id/etAmountToInvest" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Enter an amount" android:maxLines="1" android:maxLength="9" android:inputType="numberDecimal" android:fontFamily="@font/hiraya_sans_regular" android:backgroundTint="@color/bg_0050" />
+                        </rSTe01.cXkVN9.usKwO3>
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.usKwO3>
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:gravity="center" android:id="@id/btn_confirm" android:paddingTop="@dimen/btn_01_padding_top" android:paddingBottom="@dimen/btn_01_padding_bottom" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="15.0dp" android:text="CONFIRM" android:onClick="onClick" style="@style/GCashButton" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.tfL8l2>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

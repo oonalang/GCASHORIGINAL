@@ -1,0 +1,66 @@
+.class final synthetic Lcom/google/android/gms/internal/ads/zzcng;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field private final synthetic zza:Lcom/google/android/gms/internal/ads/zzcnj;
+
+.field private final synthetic zzb:Landroid/content/Context;
+
+.field private final synthetic zzc:Lcom/google/android/gms/ads/internal/util/client/VersionInfoParcel;
+
+
+# direct methods
+.method synthetic constructor <init>(Lcom/google/android/gms/internal/ads/zzcnj;Landroid/content/Context;Lcom/google/android/gms/ads/internal/util/client/VersionInfoParcel;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzcng;->zza:Lcom/google/android/gms/internal/ads/zzcnj;
+
+    iput-object p2, p0, Lcom/google/android/gms/internal/ads/zzcng;->zzb:Landroid/content/Context;
+
+    iput-object p3, p0, Lcom/google/android/gms/internal/ads/zzcng;->zzc:Lcom/google/android/gms/ads/internal/util/client/VersionInfoParcel;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic run()V
+    .locals 3
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzcng;->zza:Lcom/google/android/gms/internal/ads/zzcnj;
+
+    iget-object v1, p0, Lcom/google/android/gms/internal/ads/zzcng;->zzb:Landroid/content/Context;
+
+    iget-object v2, p0, Lcom/google/android/gms/internal/ads/zzcng;->zzc:Lcom/google/android/gms/ads/internal/util/client/VersionInfoParcel;
+
+    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/ads/zzcnj;->zzb(Landroid/content/Context;Lcom/google/android/gms/ads/internal/util/client/VersionInfoParcel;)V
+
+    return-void
+.end method

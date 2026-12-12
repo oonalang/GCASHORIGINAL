@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrapperNextView" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_horizontal" android:id="@id/guide_next_view_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="#ffffff" android:id="@id/next_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_medium" />
+</rSTe01.cXkVN9.usKwO3>

@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="Frequency">
+        <item>Select</item>
+        <item>Weekly</item>
+        <item>Monthly</item>
+        <item>Quarterly</item>
+    </string-array>
+    <string-array name="account_recovery_products">
+        <item>GStocks</item>
+        <item>GFunds</item>
+        <item>GCrypto</item>
+        <item>GSave</item>
+        <item>GInsure</item>
+    </string-array>
+    <string-array name="assume_strong_biometrics_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
+    <string-array name="auto_invest_week_list">
+        <item>Sunday</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+    </string-array>
+    <string-array name="categories">
+        <item>Activities</item>
+        <item>Entertainment</item>
+        <item>Family</item>
+        <item>Food</item>
+        <item>Friends</item>
+        <item>Gift</item>
+        <item>Shopping</item>
+        <item>Transportation</item>
+        <item>Travel</item>
+        <item>Utilities</item>
+    </string-array>
+    <array name="chip_colors">
+        <item>#0033b8</item>
+        <item>#4b94ff</item>
+        <item>#54d5df</item>
+        <item>#3ad0ff</item>
+        <item>#004c52</item>
+    </array>
+    <string-array name="contentsquare_developer_session_replay_preset_url_types">
+        <item>Configuration</item>
+        <item>Custom endpoint</item>
+        <item>Local player (Docker)</item>
+        <item>Staging</item>
+        <item>Production</item>
+        <item>QA Mock</item>
+    </string-array>
+    <string-array name="contentsquare_developer_session_replay_preset_url_values">
+        <item>from_configuration</item>
+        <item>custom</item>
+        <item>http://10.0.2.2:8080</item>
+        <item>https://ka-aeu1-staging.contentsquare.net</item>
+        <item>https://ka-aeu1.contentsquare.net</item>
+        <item>https://qa-mock-server.contentsquare.net</item>
+    </string-array>
+    <array name="crypto_fingerprint_fallback_prefixes" />
+    <string-array name="crypto_fingerprint_fallback_vendors">
+        <item>samsung</item>
+    </string-array>
+    <string-array name="delay_showing_prompt_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
+    <string-array name="ecdd_document_list">
+        <item>Payslip</item>
+        <item>Income Tax Return</item>
+        <item>Certificate of Employment</item>
+        <item>Certificate of Compensation</item>
+        <item>Bank Statements</item>
+        <item>Remittance Slip</item>
+    </string-array>
+    <string-array name="eligibility_list">
+        <item>Your account is fully verified</item>
+        <item>Your age is 18 years old and above</item>
+        <item>Your email is verified</item>
+        <item>You submitted a valid ID</item>
+        <item>You are a Filipino citizen</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="fund_house_list">
+        <item>ATRAM</item>
+        <item>BPI Wealth</item>
+    </string-array>
+    <string-array name="fund_risk_appetite">
+        <item>Suitable for you</item>
+        <item>Conservative</item>
+        <item>Moderately Conservative</item>
+        <item>Moderate</item>
+        <item>Moderately Aggressive</item>
+        <item>Aggressive</item>
+    </string-array>
+    <array name="griverSegmentItemArray">
+        <item>@id/griver_segment_item1</item>
+        <item>@id/griver_segment_item2</item>
+        <item>@id/griver_segment_item3</item>
+        <item>@id/griver_segment_item4</item>
+    </array>
+    <string-array name="gsave_suggested_amt">
+        <item>P 100</item>
+        <item>P 250</item>
+        <item>P 500</item>
+        <item>Max</item>
+    </string-array>
+    <string-array name="hide_fingerprint_instantly_prefixes">
+        <item>SM-A50</item>
+        <item>SM-G973</item>
+        <item>SM-G975</item>
+        <item>SM-G977</item>
+        <item>SM-G770</item>
+        <item>SM-N970</item>
+        <item>SM-N971</item>
+        <item>SM-N975</item>
+        <item>SM-N976</item>
+        <item>SM-N770</item>
+        <item>SC-03L</item>
+        <item>SC-04L</item>
+        <item>SC-05L</item>
+        <item>SC-01M</item>
+        <item>SCV41</item>
+        <item>SCV42</item>
+        <item>SCV45</item>
+    </string-array>
+    <string-array name="instructions_eu_bank_cashin">
+        <item>Review the list of EU Banks to ensure you can Cash In from your EU Bank.</item>
+        <item>Click on the Cash In button below to begin the Cash In process.</item>
+        <item>Input the amount your want to Cash In in PHP.</item>
+        <item>Review the Cash In breakdown in PHP and your total amount to withdraw in EUR.</item>
+        <item>Select your bank and log in to your account.</item>
+        <item>"For real time transfers, tick the box beside “Instant Transfers.” For next business day transfers, untick the box. 
+
+Note: Real time transfers may incur additional charges from your bank."</item>
+        <item>Confirm your Cash In.</item>
+    </string-array>
+    <string-array name="instructions_thunes_bank_transfer">
+        <item>Select the country to transfer to, receiving channel, and type of recipient.</item>
+        <item>Select bank/card/e-wallet</item>
+        <item>Input the amount you want to transfer.</item>
+        <item>Input relevant account and transfer details.</item>
+        <item>Confirm your Transfer.</item>
+    </string-array>
+    <string-array name="instructions_uk_bank_cashin">
+        <item>Review the list of UK Banks to ensure you can Cash In from your UK Bank.</item>
+        <item>Click on the Cash In button below to begin the Cash In process.</item>
+        <item>Input the amount your want to Cash In in PHP.</item>
+        <item>Review the Cash In breakdown in PHP and your total amount to withdraw in GBP.</item>
+        <item>Select your bank and log in to your account.</item>
+        <item>"For real time transfers, tick the box beside “Instant Transfers.” For next business day transfers, untick the box. 
+
+Note: Real time transfers may incur additional charges from your bank."</item>
+        <item>Confirm your Cash In.</item>
+    </string-array>
+    <string-array name="instructions_us_bank_cashin">
+        <item>Review the list of US Bank to ensure you can Cash In from your US Bank.</item>
+        <item>Click on the Cash In button below to begin the Cash In process.</item>
+        <item>Verify your mobile number with an OTP.</item>
+        <item>Input the amount you would like to Cash In.</item>
+        <item>For first-time users Cashing In via US Banks, input your basic information (i.e. name, social security number, and date of birth) as well as your address.</item>
+        <item>Connect your US Bank.</item>
+        <item>Review your information and Cash In.</item>
+    </string-array>
+    <string-array name="lbl_delete_account_bullets">
+        <item>Pay pending balances in GCredit and GGives</item>
+        <item>Withdraw savings from GSave and GInvest</item>
+        <item>Spend money online, in store or in GLife</item>
+        <item>Pay bills or send load to your friends</item>
+        <item>Cash out remaining balance</item>
+    </string-array>
+    <string-array name="list_of_transaction">
+        <item>Savings/Investments</item>
+        <item>Transactional Requirements</item>
+        <item>Payments</item>
+        <item>Payroll/Salary</item>
+        <item>Personal Loans</item>
+        <item>Others</item>
+    </string-array>
+    <string-array name="ofi_callback_schemes">
+        <item>gcash</item>
+        <item>https</item>
+    </string-array>
+    <string-array name="paypal_list_terms_condition">
+        <item>By linking your PayPal account to your GCash wallet and availing of the Service, you confirm that you agree to the existing GCash Terms and Conditions and the existing PayPal’s Terms and Conditions as defined in PayPal’s User Agreement https://www.paypal.com/ph/webapps/mpp/ua/useragreement-full (collectively, the “Agreements”). You agree that all other provisions of the Agreements shall remain in full force and effect except to the extent amended by these terms and conditions.</item>
+        <item>In case of any dispute, demands, actions, proceedings (Disputes) between you and GCash on account of delayed or non-payment of any funds due to you, you hereby hold harmless and indemnify PayPal, its affiliates and its employees from any damages, claims, charges, expenses and losses arising out of such Disputes. You further agree that PayPal shall not be liable to you in relation to any funds which have already been transferred from your PayPal account to GCash.</item>
+        <item>You agree and understand that by linking your PayPal account and availing of the Service, PayPal shall not be held responsible for any loss or damage incurred or suffered by you on account of any (i) failure; (ii) interruption; (iii) defect; or (iv) negligent or willful misuse of the Service; or (v) consequences arising out of delayed or non-receipt of funds withdrawn through the Service.</item>
+        <item>GCash and PayPal reserves the right in their discretion to take any action that may be available, including to cancel, terminate, modify or suspend the Service and/or disqualify any customer, at any time with or without notice to a participant and without any liability to any customer.</item>
+    </string-array>
+    <string-array name="scheduled_transfer_days">
+        <item>Sunday</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+    </string-array>
+</resources>

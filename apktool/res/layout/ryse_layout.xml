@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="5.0dp" android:paddingBottom="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="#445c85" android:id="@id/tvFoottext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/invest_through" android:fontFamily="@font/hiraya_sans_medium" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/ivRyseLogo" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivRyseLogo" android:layout_width="45.0dp" android:layout_height="45.0dp" android:src="@drawable/ic_ryse" android:contentDescription="logo" android:layout_marginStart="4.0dp" app:layout_constraintBottom_toBottomOf="@id/tvFoottext" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/tvFoottext" app:layout_constraintTop_toTopOf="@id/tvFoottext" />
+</androidx.constraintlayout.widget.ConstraintLayout>

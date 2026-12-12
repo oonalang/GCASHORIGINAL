@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AlertDialogLayout android:gravity="start|top" android:orientation="vertical" android:id="@id/parentPanel" android:clipChildren="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/m3_alert_dialog_title" />
+    <rSTe01.cXkVN9.bA1To6 android:id="@id/contentPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48.0dp">
+        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="top" android:id="@id/scrollIndicatorUp" android:background="#1f000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0dp" android:contentDescription="@null" app:backgroundTint="?android:colorForeground" />
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <android.widget.Space android:id="@id/textSpacerNoTitle" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/abc_dialog_padding_top_material" />
+                <rSTe01.cXkVN9.wLlXh5 android:id="@android:id/message" android:paddingLeft="?dialogPreferredPadding" android:paddingRight="?dialogPreferredPadding" android:layout_width="match_parent" android:layout_height="wrap_content" style="?materialAlertDialogBodyTextStyle" />
+                <android.widget.Space android:id="@id/textSpacerNoButtons" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/abc_dialog_padding_top_material" />
+            </rSTe01.cXkVN9.usKwO3>
+        </androidx.core.widget.NestedScrollView>
+        <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="bottom" android:id="@id/scrollIndicatorDown" android:background="#1f000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="1.0dp" android:contentDescription="@null" app:backgroundTint="?android:colorForeground" />
+    </rSTe01.cXkVN9.bA1To6>
+    <rSTe01.cXkVN9.bA1To6 android:id="@id/customPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48.0dp">
+        <rSTe01.cXkVN9.bA1To6 android:id="@id/custom" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </rSTe01.cXkVN9.bA1To6>
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/m3_alert_dialog_actions" />
+</androidx.appcompat.widget.AlertDialogLayout>

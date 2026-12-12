@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:orientation="vertical" android:id="@id/biller_confirm_layout" android:background="@color/bg_F6F9FD" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/primary_dark_blue" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.Toolbar android:gravity="start" android:layout_gravity="top" android:id="@id/toolbar" android:background="@color/primary_dark_blue" android:layout_width="match_parent" android:layout_height="?actionBarSize" app:titleTextAppearance="@style/GcToolbarPayBills"
+          xmlns:app="http://schemas.android.com/apk/res-auto" />
+        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/background_blue" android:layout_width="match_parent" android:layout_height="match_parent">
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/ll_toastvw" android:background="@color/background_blue" android:visibility="gone" android:layout_width="match_parent" android:layout_height="70.0dp" android:layout_marginTop="0.0dp">
+                <rSTe01.cXkVN9.yVD4b0 android:background="@drawable/success_img" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="15.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="15.0dp" />
+            </rSTe01.cXkVN9.usKwO3>
+            <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@drawable/bg_billerdetails" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+                <rSTe01.cXkVN9.tfL8l2 android:orientation="vertical" android:id="@id/svBillerDetails" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:layout_weight="1.0" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+                    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/wrappaerBillerDetails" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:gravity="center_vertical" android:id="@id/billerName" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="ABS Mobile" android:layout_weight="1.0" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginStart="12.0dp" />
+                            <rSTe01.cXkVN9.wLlXh5 android:textSize="14.0sp" android:textColor="@color/textbutton_color_blue" android:layout_gravity="center_vertical" android:id="@id/btnUpdate" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Edit Biller" android:onClick="onClick" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginEnd="10.0dp" />
+                        </rSTe01.cXkVN9.usKwO3>
+                        <rSTe01.cXkVN9.q69WT0 android:background="#ebecf0" android:visibility="visible" android:layout_width="match_parent" android:layout_height="5.0px" android:layout_marginTop="10.0dp" android:layout_marginStart="12.0dp" android:layout_marginEnd="10.0dp" />
+                        <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/fieldWrapper" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:paddingStart="0.0dp" android:paddingEnd="0.0dp" />
+                    </rSTe01.cXkVN9.usKwO3>
+                </rSTe01.cXkVN9.tfL8l2>
+                <rSTe01.cXkVN9.usKwO3 android:gravity="center|bottom" android:orientation="vertical" android:id="@id/wrapperFooter" android:background="@drawable/bg_billerdetails" android:padding="@dimen/padding_regular" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:layout_gravity="center" android:id="@id/btnPay" android:paddingTop="@dimen/btn_01_padding_top" android:paddingBottom="@dimen/btn_01_padding_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="10.0dp" android:text="PAY BILL" android:onClick="onClick" style="@style/GCashBlueButton2" />
+                </rSTe01.cXkVN9.usKwO3>
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.usKwO3>
+</rSTe01.cXkVN9.bA1To6>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<zendesk.belvedere.SelectableView android:id="@id/list_item_file_holder" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/list_item_file_container" android:layout_width="match_parent" android:layout_height="125.0dp" android:layout_margin="2.0dp" android:importantForAccessibility="noHideDescendants" app:cardBackgroundColor="#ebebeb" app:cardCornerRadius="4.0dp" app:cardElevation="2.0dp">
+        <rSTe01.cXkVN9.f7WII2 android:paddingLeft="8.0dp" android:paddingTop="8.0dp" android:paddingRight="8.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="8.0dp" android:paddingEnd="8.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="?android:textColorPrimary" android:id="@id/list_item_file_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:layout_alignParentTop="true" android:lineSpacingMultiplier="1.2" style="@style/TextAppearance.AppCompat.Body1" />
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                <rSTe01.cXkVN9.yVD4b0 android:id="@id/list_item_file_icon" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@android:drawable/sym_def_app_icon" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="?android:textColorSecondary" android:gravity="center_vertical" android:id="@id/list_item_file_label" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="8.0dp" android:maxLines="1" android:layout_marginStart="8.0dp" style="@style/TextAppearance.AppCompat.Body1" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.f7WII2>
+    </androidx.cardview.widget.CardView>
+</zendesk.belvedere.SelectableView>

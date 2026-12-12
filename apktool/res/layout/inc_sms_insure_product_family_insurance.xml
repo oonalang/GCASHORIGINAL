@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.bA1To6 android:background="@color/bg_0096" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:background="@color/bg_0108" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textStyle="normal" android:textColor="@color/font_072C87" android:id="@id/tvHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/family_insurance" android:lineSpacingExtra="3.0sp" android:fontFamily="@font/hiraya_sans_semibold" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintTop_toTopOf="parent" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textStyle="normal" android:textColor="@color/font_7085A9" android:id="@id/tvSubText" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/choose_an_insurance_coverage_level_for_you_and_2_of_your_family_members" android:lineSpacingExtra="4.0sp" android:fontFamily="@font/hiraya_sans_medium" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintTop_toBottomOf="@id/tvHeader" />
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:id="@id/llInsureFamLink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:foreground="?android:selectableItemBackground" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tvSubText">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textStyle="bold" android:textColor="@color/font_0090" android:id="@id/tvFamilyLink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/view_more_details" android:fontFamily="@font/hiraya_sans_medium" />
+        </rSTe01.cXkVN9.usKwO3>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</rSTe01.cXkVN9.bA1To6>

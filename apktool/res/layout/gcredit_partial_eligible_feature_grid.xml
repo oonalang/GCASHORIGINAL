@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.gridlayout.widget.GridLayout android:id="@id/gridFeatureGrid" android:layout_width="match_parent" android:layout_height="wrap_content" app:columnCount="2" app:rowCount="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/itemPayLater" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_columnWeight="1.0" app:layout_gravity="fill" layout="@layout/gcredit_partial_eligible_feature_pay_later" />
+    <include android:id="@id/itemMurangInterest" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_columnWeight="1.0" app:layout_gravity="fill" layout="@layout/gcredit_partial_eligible_feature_interest" />
+    <include android:id="@id/itemNationwide" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_columnWeight="1.0" app:layout_gravity="fill" layout="@layout/gcredit_partial_eligible_feature_nationwide" />
+    <include android:id="@id/itemRevolvingCredit" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_columnWeight="1.0" app:layout_gravity="fill" layout="@layout/gcredit_partial_eligible_feature_revolving" />
+</androidx.gridlayout.widget.GridLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/title_layout" android:background="@color/h5_nav_bar" android:layout_width="match_parent" android:layout_height="@dimen/h5_title_height">
+        <rSTe01.cXkVN9.vq6sO2 android:id="@id/h5_lv_nav_back_loading" android:background="@android:color/transparent" android:layout_width="48.0dp" android:layout_height="match_parent" android:src="@null" android:scaleType="centerInside" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <rSTe01.cXkVN9.f7WII2 android:orientation="horizontal" android:id="@id/h5_ll_lv_title_loading" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/h5_v_divider_loading" android:layout_centerVertical="true">
+            <rSTe01.cXkVN9.aV9mm2 android:id="@id/h5_nav_loading_loading" android:visibility="invisible" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" android:indeterminateDrawable="@drawable/h5_title_bar_progress" android:layout_toRightOf="@id/h5_ll_lv_nav_title" android:layout_centerVertical="true" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@dimen/h5_nav_title_text" android:textColor="@color/h5_white" android:ellipsize="end" android:id="@id/h5_ll_lv_nav_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        </rSTe01.cXkVN9.f7WII2>
+        <rSTe01.cXkVN9.q69WT0 android:layout_gravity="center" android:id="@id/h5_v_divider_loading" android:background="@color/h5_nav_bar_divider" android:layout_width="0.70000005dp" android:layout_height="24.0dp" android:layout_marginRight="12.0dp" android:layout_toRightOf="@id/h5_lv_nav_back_loading" android:layout_centerVertical="true" android:layout_marginEnd="12.0dp" />
+    </rSTe01.cXkVN9.f7WII2>
+    <rSTe01.cXkVN9.q69WT0 android:background="@color/h5_nav_bar_bottomline" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <rSTe01.cXkVN9.aV9mm2 android:id="@id/web_progress" android:layout_width="match_parent" android:layout_height="2.0dp" android:progressDrawable="@drawable/web_loading_progress_bar" style="@android:style/Widget.ProgressBar.Horizontal" />
+    <rSTe01.cXkVN9.wavB62 android:id="@id/web_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+</rSTe01.cXkVN9.usKwO3>

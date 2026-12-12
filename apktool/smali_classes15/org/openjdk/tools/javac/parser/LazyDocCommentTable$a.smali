@@ -1,0 +1,48 @@
+.class Lorg/openjdk/tools/javac/parser/LazyDocCommentTable$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lorg/openjdk/tools/javac/parser/LazyDocCommentTable;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "a"
+.end annotation
+
+
+# instance fields
+.field final a:Lorg/openjdk/tools/javac/parser/Tokens$Comment;
+
+.field b:Lorg/openjdk/tools/javac/tree/DCTree$DCDocComment;
+
+
+# direct methods
+.method constructor <init>(Lorg/openjdk/tools/javac/parser/Tokens$Comment;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lorg/openjdk/tools/javac/parser/LazyDocCommentTable$a;->a:Lorg/openjdk/tools/javac/parser/Tokens$Comment;
+
+    .line 5
+    .line 6
+    return-void
+.end method

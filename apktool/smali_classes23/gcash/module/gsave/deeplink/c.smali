@@ -1,0 +1,56 @@
+.class public final synthetic Lgcash/module/gsave/deeplink/c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic e:Lgcash/module/gsave/deeplink/GSaveApp;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lgcash/module/gsave/deeplink/GSaveApp;)V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lgcash/module/gsave/deeplink/c;->e:Lgcash/module/gsave/deeplink/GSaveApp;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    iget-object v0, p0, Lgcash/module/gsave/deeplink/c;->e:Lgcash/module/gsave/deeplink/GSaveApp;
+
+    invoke-static {v0}, Lgcash/module/gsave/deeplink/GSaveApp;->Z(Lgcash/module/gsave/deeplink/GSaveApp;)V
+
+    return-void
+.end method

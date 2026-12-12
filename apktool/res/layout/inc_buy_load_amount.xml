@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp">
+        <rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:layout_marginStart="18.0dp" android:layout_marginEnd="18.0dp">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0035" android:id="@id/phpLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PHP" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.ezPNI4.vmhwz6 android:textSize="@null" android:textColor="@color/font_0020" android:gravity="right" android:id="@id/txt_amount" android:background="@null" android:layout_width="180.0dp" android:layout_height="wrap_content" android:hint="0.00" android:maxLines="1" android:maxLength="6" android:inputType="number" android:fontFamily="@font/hiraya_sans_regular" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.q69WT0 android:background="#6d6e72" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/gcredit_feature_item_border" android:paddingLeft="@dimen/_12sdp" android:paddingTop="@dimen/_20sdp" android:paddingRight="@dimen/_12sdp" android:paddingBottom="@dimen/_14sdp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/_12sdp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivInterestIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:contentDescription="@string/gcredit_feature2_title" />
+    <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:id="@id/tvInterestTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_12sdp" android:text="@string/gcredit_feature2_title" style="@style/GCredit.Eligible.FeatureTitle" />
+    <rSTe01.cXkVN9.wLlXh5 android:gravity="center" android:id="@id/tvInterestDesc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gcredit_feature2_desc" style="@style/GCredit.Eligible.FeatureDesc" />
+</rSTe01.cXkVN9.usKwO3>

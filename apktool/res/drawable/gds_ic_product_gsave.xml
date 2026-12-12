@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#0003c8" android:pathData="M36.79,17H9.21c-1.269,0 -2.21,1.005 -2.21,2.385v20.604c-0.002,-0.039 0,0.039 0,0 0.056,-1.305 1.057,-1.893 2.28,-1.893H36.79c1.269,0 2.21,-1.005 2.21,-2.512v-16.2C39,18.069 38.01,17 36.79,17Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gsave__0" android:pathData="M23.98,28.156c6.076,0 11,-4.925 11,-11s-4.924,-11 -11,-11c-6.075,0 -11,4.925 -11,11s4.925,11 11,11Z" android:strokeAlpha="0.9" android:fillAlpha="0.9" />
+    <path android:fillColor="@drawable/$gds_ic_product_gsave__1" android:pathData="M30.249,14.61c-0.021,-0.47 -0.381,-0.867 -0.867,-0.867h-0.65c-0.404,-1.691 -1.97,-2.946 -3.837,-2.946h-3.84a0.948,0.948 0,0 0,-0.78 0.4,0.944 0.944,0 0,0 -0.219,0.604v1.943h-0.938c-0.453,0 -0.888,0.398 -0.867,0.867 0.02,0.47 0.38,0.867 0.867,0.867h0.938v6.52c0,0.586 0.483,1.084 1.069,1.047 0.521,-0.034 0.933,-0.453 0.933,-0.966v-3.666h2.838c1.867,0 3.426,-1.255 3.834,-2.935h0.652c0.453,0 0.888,-0.4 0.867,-0.868ZM24.896,12.619c0.814,0 1.519,0.458 1.85,1.125h-4.688v-1.125h2.838ZM24.896,16.592h-2.838v-1.114h4.683a2.06,2.06 0,0 1,-1.845 1.114Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gsave__2" android:pathData="M7.003,19a2.32,2.32 0,0 0,-0.003 0.115v20.436C7,40.903 8.019,42 9.276,42h29.448C39.98,42 41,40.903 41,39.55V23.793c0,-1.352 -1.019,-2.449 -2.275,-2.45 -11.3,-0.002 -29.449,-0.008 -29.449,-0.008 -1.22,0 -2.217,-1.035 -2.273,-2.334Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gsave__3" android:pathData="M33.307,28H41v7h-7.693C31.482,35 30,33.431 30,31.5s1.482,-3.5 3.307,-3.5Z" android:strokeAlpha="0.8" android:fillAlpha="0.8" />
+    <path android:fillColor="#d1faff" android:pathData="M33.5,33.5a2,2 0,1 0,0 -4,2 2,0 0,0 0,4Z" />
+</vector>

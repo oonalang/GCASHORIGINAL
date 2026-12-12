@@ -1,0 +1,44 @@
+.class public interface abstract Lcom/google/android/gms/tapandpay/issuer/IPushTokenizeResponseCallbacks;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/os/IInterface;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/android/gms/tapandpay/issuer/IPushTokenizeResponseCallbacks$Stub;
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract onError(I)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract onPaymentCredentialsResponse(Lcom/google/android/gms/tapandpay/issuer/GetPaymentCredentialsResponse;)V
+    .param p1    # Lcom/google/android/gms/tapandpay/issuer/GetPaymentCredentialsResponse;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract onWalletAvailableResponse(Z)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method

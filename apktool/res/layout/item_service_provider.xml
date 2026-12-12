@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:gravity="start|center" android:orientation="horizontal" android:id="@id/llMobileWrapper" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="horizontal" android:id="@id/llProviderWrapper" android:background="@drawable/bg_rounded_rectangle_white" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="6.0dp">
+        <rSTe01.cXkVN9.yVD4b0 android:id="@id/ivArrow1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/ic_arrow_blue_right" android:layout_marginHorizontal="8.0dp" />
+        <rSTe01.cXkVN9.wLlXh5 android:textAppearance="@style/smsMobileNo" android:textStyle="bold" android:id="@id/tvMobtel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/_2158_9628" android:lineSpacingExtra="3.0sp" android:alpha="0.9" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginEnd="24.0dp" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.wLlXh5 android:textColor="@color/font_E5F4FD" android:id="@id/tvProviderLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:text="@string/for_globe_tm" android:fontFamily="@font/hiraya_sans_regular" android:layout_marginHorizontal="8.0dp" />
+</rSTe01.cXkVN9.usKwO3>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="48.0dp" android:width="48.0dp" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$gds_ic_product_gifting__0" android:pathData="M27.467,8.857L22.125,14.227C21.076,15.28 21.081,16.984 22.134,18.032C23.187,19.081 24.89,19.077 25.938,18.023L31.281,12.653C32.329,11.6 32.325,9.896 31.271,8.847C30.218,7.799 28.515,7.803 27.467,8.857Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gifting__1" android:pathData="M16.729,12.688L22.097,18.032C23.15,19.08 24.854,19.076 25.902,18.023C26.95,16.969 26.946,15.265 25.892,14.217L20.524,8.873C19.471,7.825 17.767,7.829 16.719,8.883C15.671,9.936 15.675,11.64 16.729,12.688Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gifting__2" android:pathData="M13.49,20.736L34.51,20.736A1.778,1.778 0,0 1,36.288 22.514L36.288,38.158A1.778,1.778 0,0 1,34.51 39.936L13.49,39.936A1.778,1.778 0,0 1,11.712 38.158L11.712,22.514A1.778,1.778 0,0 1,13.49 20.736z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gifting__3" android:pathData="M11.762,14.208L36.238,14.208A1.778,1.778 0,0 1,38.016 15.986L38.016,23.374A1.778,1.778 0,0 1,36.238 25.152L11.762,25.152A1.778,1.778 0,0 1,9.984 23.374L9.984,15.986A1.778,1.778 0,0 1,11.762 14.208z" />
+    <path android:fillColor="#0003b3" android:pathData="M34.51,20.736C35.492,20.736 36.288,21.531 36.288,22.513V25.149C36.272,25.149 36.255,25.152 36.238,25.152H11.762C11.745,25.152 11.729,25.149 11.712,25.149V22.513C11.712,21.531 12.509,20.736 13.49,20.736H34.51Z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gifting__4" android:pathData="M18.048,14.208h11.904v25.728h-11.904z" />
+    <path android:fillColor="@drawable/$gds_ic_product_gifting__5" android:pathData="M29.952,25.152H18.048V14.208H29.952V25.152Z" />
+</vector>

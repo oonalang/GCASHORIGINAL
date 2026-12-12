@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "286781329347",
+    "project_id": "of-nfc-firebase-prod",
+    "storage_bucket": "of-nfc-firebase-prod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286781329347:android:cc7292e36944c364ba7776",
+        "android_client_info": {
+          "package_name": "com.globe.gcash.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmX8RRnBsaZqohm8xOxadsSAgi_xdBqxo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286781329347:android:2439efcc7f17b08aba7776",
+        "android_client_info": {
+          "package_name": "com.globe.gcash.android.tokyo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmX8RRnBsaZqohm8xOxadsSAgi_xdBqxo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,31 @@
+.class public interface abstract Lcom/contentsquare/proto/unifiedanalytics/ingest/v1/UnifiedAnalyticsCommonProtos$EnvironmentInfoOrBuilder;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/google/protobuf/MessageLiteOrBuilder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/contentsquare/proto/unifiedanalytics/ingest/v1/UnifiedAnalyticsCommonProtos;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "EnvironmentInfoOrBuilder"
+.end annotation
+
+
+# virtual methods
+.method public abstract getDxaProjectId()I
+.end method
+
+.method public abstract getEnvironmentId()J
+.end method
+
+.method public abstract hasDxaProjectId()Z
+.end method
+
+.method public abstract hasEnvironmentId()Z
+.end method

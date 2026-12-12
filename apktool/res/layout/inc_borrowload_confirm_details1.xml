@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:layout_weight="1.0" android:layout_below="@id/txt_description">
+        <rSTe01.cXkVN9.f7WII2 android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Service Fee" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:id="@id/txt_service_fee" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="php 0.00" android:layout_alignParentRight="true" android:fontFamily="@font/hiraya_sans_medium" />
+        </rSTe01.cXkVN9.f7WII2>
+        <rSTe01.cXkVN9.f7WII2 android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total Amount Due" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:id="@id/txt_total_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="php 20.00" android:layout_alignParentRight="true" android:fontFamily="@font/hiraya_sans_medium" />
+        </rSTe01.cXkVN9.f7WII2>
+        <rSTe01.cXkVN9.f7WII2 android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pay On" android:fontFamily="@font/hiraya_sans_regular" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:id="@id/txt_due_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="08/01/17 | 09:00 AM" android:layout_alignParentRight="true" android:fontFamily="@font/hiraya_sans_medium" />
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.usKwO3>
+</merge>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.tfL8l2 android:orientation="vertical" android:background="@color/bg_0052" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <rSTe01.cXkVN9.f7WII2 android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:id="@id/lbl_gscore_tutorial" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Build your score" android:layout_centerHorizontal="true" android:fontFamily="@font/hiraya_sans_medium" />
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/ic_gcash" android:layout_below="@id/lbl_gscore_code_tutorial" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:layout_gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Keep using your GCash account" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center" android:layout_width="100.0dp" android:layout_height="80.0dp" android:layout_marginTop="10.0dp" android:src="@drawable/ic_gcash_pay" android:layout_below="@id/lbl_gscore_code_tutorial" android:layout_marginStart="5.0dp" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:layout_gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Pay your dues on time" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+            <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginTop="15.0dp" android:src="@drawable/ic_user_profile_success" android:layout_below="@id/lbl_gscore_code_tutorial" app:tint="@color/font_0002" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0002" android:layout_gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Complete your profile" android:fontFamily="@font/hiraya_sans_regular" android:textAlignment="center" />
+        </rSTe01.cXkVN9.usKwO3>
+    </rSTe01.cXkVN9.f7WII2>
+</rSTe01.cXkVN9.tfL8l2>

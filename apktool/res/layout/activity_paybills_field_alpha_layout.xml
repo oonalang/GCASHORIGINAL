@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="horizontal" android:background="@android:color/background_light" android:paddingLeft="14.0dp" android:paddingTop="10.0dp" android:paddingRight="14.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="@null" android:textColor="@color/font_0020" android:id="@id/key" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Amount" android:shadowRadius="2.0" android:fontFamily="@font/hiraya_sans_regular" />
+    <rSTe01.cXkVN9.byaCP9 android:textSize="@null" android:textColor="@color/font_0024" android:gravity="right|center" android:id="@id/value" android:tag="alphaNumeric" android:background="@null" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Enter Amount" android:maxLines="1" android:ems="10" android:singleLine="true" android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 " android:completionThreshold="1" android:layout_weight="1.0" android:fontFamily="@font/hiraya_sans_regular" />
+    <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_vertical" android:id="@id/ivScanAcc" android:visibility="gone" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/ic_scan_paybills" />
+</rSTe01.cXkVN9.usKwO3>

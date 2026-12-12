@@ -1,0 +1,28 @@
+.class public final synthetic Lj$/util/Set$-CC;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static $default$spliterator(Ljava/util/Set;)Lj$/util/Spliterator;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    const/4 v0, 0x1
+
+    .line 439
+    invoke-static {p0, v0}, Lj$/util/Spliterators;->spliterator(Ljava/util/Collection;I)Lj$/util/Spliterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method

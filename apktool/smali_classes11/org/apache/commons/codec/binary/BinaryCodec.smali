@@ -1,0 +1,876 @@
+.class public Lorg/apache/commons/codec/binary/BinaryCodec;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lorg/apache/commons/codec/BinaryDecoder;
+.implements Lorg/apache/commons/codec/BinaryEncoder;
+
+
+# static fields
+.field private static final a:[C
+
+.field private static final b:[B
+
+.field private static final c:[I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    const/4 v0, 0x0
+
+    .line 2
+    new-array v1, v0, [C
+
+    .line 3
+    .line 4
+    sput-object v1, Lorg/apache/commons/codec/binary/BinaryCodec;->a:[C
+
+    .line 5
+    .line 6
+    new-array v0, v0, [B
+
+    .line 7
+    .line 8
+    sput-object v0, Lorg/apache/commons/codec/binary/BinaryCodec;->b:[B
+
+    .line 9
+    .line 10
+    const/16 v0, 0x8
+
+    .line 11
+    .line 12
+    new-array v0, v0, [I
+
+    .line 13
+    .line 14
+    fill-array-data v0, :array_0
+
+    .line 15
+    .line 16
+    .line 17
+    sput-object v0, Lorg/apache/commons/codec/binary/BinaryCodec;->c:[I
+
+    .line 18
+    .line 19
+    return-void
+
+    .line 20
+    .line 21
+    :array_0
+    .array-data 4
+        0x1
+        0x2
+        0x4
+        0x8
+        0x10
+        0x20
+        0x40
+        0x80
+    .end array-data
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method private static a([B)Z
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    if-eqz p0, :cond_2
+
+    .line 2
+    .line 3
+    array-length p0, p0
+
+    .line 4
+    if-nez p0, :cond_1
+
+    .line 5
+    .line 6
+    goto :goto_1
+
+    .line 7
+    :cond_1
+    const/4 p0, 0x0
+
+    .line 8
+    return p0
+
+    .line 9
+    :cond_2
+    :goto_1
+    const/4 p0, 0x1
+
+    .line 10
+    return p0
+.end method
+
+.method public static fromAscii([B)[B
+    .locals 9
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 8
+    :goto_0
+    invoke-static {p0}, Lorg/apache/commons/codec/binary/BinaryCodec;->a([B)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    .line 9
+    sget-object p0, Lorg/apache/commons/codec/binary/BinaryCodec;->b:[B
+
+    return-object p0
+
+    .line 10
+    :cond_1
+    array-length v0, p0
+
+    shr-int/lit8 v0, v0, 0x3
+
+    new-array v1, v0, [B
+
+    .line 11
+    array-length v2, p0
+
+    add-int/lit8 v2, v2, -0x1
+
+    const/4 v3, 0x0
+
+    move v4, v3
+
+    :goto_1
+    if-ge v4, v0, :cond_4
+
+    move v5, v3
+
+    .line 12
+    :goto_2
+    sget-object v6, Lorg/apache/commons/codec/binary/BinaryCodec;->c:[I
+
+    array-length v7, v6
+
+    if-ge v5, v7, :cond_3
+
+    sub-int v7, v2, v5
+
+    .line 13
+    aget-byte v7, p0, v7
+
+    const/16 v8, 0x31
+
+    if-ne v7, v8, :cond_2
+
+    .line 14
+    aget-byte v7, v1, v4
+
+    aget v6, v6, v5
+
+    or-int/2addr v6, v7
+
+    int-to-byte v6, v6
+
+    aput-byte v6, v1, v4
+
+    :cond_2
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_2
+
+    :cond_3
+    add-int/lit8 v4, v4, 0x1
+
+    add-int/lit8 v2, v2, -0x8
+
+    goto :goto_1
+
+    :cond_4
+    return-object v1
+.end method
+
+.method public static fromAscii([C)[B
+    .locals 9
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    if-eqz p0, :cond_5
+
+    .line 1
+    array-length v0, p0
+
+    if-nez v0, :cond_1
+
+    goto :goto_3
+
+    .line 2
+    :cond_1
+    array-length v0, p0
+
+    shr-int/lit8 v0, v0, 0x3
+
+    new-array v1, v0, [B
+
+    .line 3
+    array-length v2, p0
+
+    add-int/lit8 v2, v2, -0x1
+
+    const/4 v3, 0x0
+
+    move v4, v3
+
+    :goto_1
+    if-ge v4, v0, :cond_4
+
+    move v5, v3
+
+    .line 4
+    :goto_2
+    sget-object v6, Lorg/apache/commons/codec/binary/BinaryCodec;->c:[I
+
+    array-length v7, v6
+
+    if-ge v5, v7, :cond_3
+
+    sub-int v7, v2, v5
+
+    .line 5
+    aget-char v7, p0, v7
+
+    const/16 v8, 0x31
+
+    if-ne v7, v8, :cond_2
+
+    .line 6
+    aget-byte v7, v1, v4
+
+    aget v6, v6, v5
+
+    or-int/2addr v6, v7
+
+    int-to-byte v6, v6
+
+    aput-byte v6, v1, v4
+
+    :cond_2
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_2
+
+    :cond_3
+    add-int/lit8 v4, v4, 0x1
+
+    add-int/lit8 v2, v2, -0x8
+
+    goto :goto_1
+
+    :cond_4
+    return-object v1
+
+    .line 7
+    :cond_5
+    :goto_3
+    sget-object p0, Lorg/apache/commons/codec/binary/BinaryCodec;->b:[B
+
+    return-object p0
+.end method
+
+.method public static toAsciiBytes([B)[B
+    .locals 7
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p0}, Lorg/apache/commons/codec/binary/BinaryCodec;->a([B)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    sget-object p0, Lorg/apache/commons/codec/binary/BinaryCodec;->b:[B
+
+    .line 8
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_1
+    array-length v0, p0
+
+    .line 11
+    shl-int/lit8 v0, v0, 0x3
+
+    .line 12
+    .line 13
+    new-array v1, v0, [B
+
+    .line 14
+    .line 15
+    add-int/lit8 v0, v0, -0x1
+
+    .line 16
+    .line 17
+    const/4 v2, 0x0
+
+    .line 18
+    move v3, v2
+
+    .line 19
+    :goto_1
+    array-length v4, p0
+
+    .line 20
+    if-ge v3, v4, :cond_4
+
+    .line 21
+    .line 22
+    move v4, v2
+
+    .line 23
+    :goto_2
+    sget-object v5, Lorg/apache/commons/codec/binary/BinaryCodec;->c:[I
+
+    .line 24
+    .line 25
+    array-length v6, v5
+
+    .line 26
+    if-ge v4, v6, :cond_3
+
+    .line 27
+    .line 28
+    aget-byte v6, p0, v3
+
+    .line 29
+    .line 30
+    aget v5, v5, v4
+
+    .line 31
+    .line 32
+    and-int/2addr v5, v6
+
+    .line 33
+    if-nez v5, :cond_2
+
+    .line 34
+    .line 35
+    sub-int v5, v0, v4
+
+    .line 36
+    .line 37
+    const/16 v6, 0x30
+
+    .line 38
+    .line 39
+    aput-byte v6, v1, v5
+
+    .line 40
+    .line 41
+    goto :goto_3
+
+    .line 42
+    :cond_2
+    sub-int v5, v0, v4
+
+    .line 43
+    .line 44
+    const/16 v6, 0x31
+
+    .line 45
+    .line 46
+    aput-byte v6, v1, v5
+
+    .line 47
+    .line 48
+    :goto_3
+    add-int/lit8 v4, v4, 0x1
+
+    .line 49
+    .line 50
+    goto :goto_2
+
+    .line 51
+    :cond_3
+    add-int/lit8 v3, v3, 0x1
+
+    .line 52
+    .line 53
+    add-int/lit8 v0, v0, -0x8
+
+    .line 54
+    .line 55
+    goto :goto_1
+
+    .line 56
+    :cond_4
+    return-object v1
+.end method
+
+.method public static toAsciiChars([B)[C
+    .locals 7
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p0}, Lorg/apache/commons/codec/binary/BinaryCodec;->a([B)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    sget-object p0, Lorg/apache/commons/codec/binary/BinaryCodec;->a:[C
+
+    .line 8
+    .line 9
+    return-object p0
+
+    .line 10
+    :cond_1
+    array-length v0, p0
+
+    .line 11
+    shl-int/lit8 v0, v0, 0x3
+
+    .line 12
+    .line 13
+    new-array v1, v0, [C
+
+    .line 14
+    .line 15
+    add-int/lit8 v0, v0, -0x1
+
+    .line 16
+    .line 17
+    const/4 v2, 0x0
+
+    .line 18
+    move v3, v2
+
+    .line 19
+    :goto_1
+    array-length v4, p0
+
+    .line 20
+    if-ge v3, v4, :cond_4
+
+    .line 21
+    .line 22
+    move v4, v2
+
+    .line 23
+    :goto_2
+    sget-object v5, Lorg/apache/commons/codec/binary/BinaryCodec;->c:[I
+
+    .line 24
+    .line 25
+    array-length v6, v5
+
+    .line 26
+    if-ge v4, v6, :cond_3
+
+    .line 27
+    .line 28
+    aget-byte v6, p0, v3
+
+    .line 29
+    .line 30
+    aget v5, v5, v4
+
+    .line 31
+    .line 32
+    and-int/2addr v5, v6
+
+    .line 33
+    if-nez v5, :cond_2
+
+    .line 34
+    .line 35
+    sub-int v5, v0, v4
+
+    .line 36
+    .line 37
+    const/16 v6, 0x30
+
+    .line 38
+    .line 39
+    aput-char v6, v1, v5
+
+    .line 40
+    .line 41
+    goto :goto_3
+
+    .line 42
+    :cond_2
+    sub-int v5, v0, v4
+
+    .line 43
+    .line 44
+    const/16 v6, 0x31
+
+    .line 45
+    .line 46
+    aput-char v6, v1, v5
+
+    .line 47
+    .line 48
+    :goto_3
+    add-int/lit8 v4, v4, 0x1
+
+    .line 49
+    .line 50
+    goto :goto_2
+
+    .line 51
+    :cond_3
+    add-int/lit8 v3, v3, 0x1
+
+    .line 52
+    .line 53
+    add-int/lit8 v0, v0, -0x8
+
+    .line 54
+    .line 55
+    goto :goto_1
+
+    .line 56
+    :cond_4
+    return-object v1
+.end method
+
+.method public static toAsciiString([B)Ljava/lang/String;
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    new-instance v0, Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-static {p0}, Lorg/apache/commons/codec/binary/BinaryCodec;->toAsciiChars([B)[C
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    invoke-direct {v0, p0}, Ljava/lang/String;-><init>([C)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public decode(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/apache/commons/codec/DecoderException;
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :goto_0
+    if-nez p1, :cond_1
+
+    .line 1
+    sget-object p1, Lorg/apache/commons/codec/binary/BinaryCodec;->b:[B
+
+    return-object p1
+
+    .line 2
+    :cond_1
+    instance-of v0, p1, [B
+
+    if-eqz v0, :cond_2
+
+    .line 3
+    check-cast p1, [B
+
+    invoke-static {p1}, Lorg/apache/commons/codec/binary/BinaryCodec;->fromAscii([B)[B
+
+    move-result-object p1
+
+    return-object p1
+
+    .line 4
+    :cond_2
+    instance-of v0, p1, [C
+
+    if-eqz v0, :cond_3
+
+    .line 5
+    check-cast p1, [C
+
+    invoke-static {p1}, Lorg/apache/commons/codec/binary/BinaryCodec;->fromAscii([C)[B
+
+    move-result-object p1
+
+    return-object p1
+
+    .line 6
+    :cond_3
+    instance-of v0, p1, Ljava/lang/String;
+
+    if-eqz v0, :cond_4
+
+    .line 7
+    check-cast p1, Ljava/lang/String;
+
+    invoke-virtual {p1}, Ljava/lang/String;->toCharArray()[C
+
+    move-result-object p1
+
+    invoke-static {p1}, Lorg/apache/commons/codec/binary/BinaryCodec;->fromAscii([C)[B
+
+    move-result-object p1
+
+    return-object p1
+
+    .line 8
+    :cond_4
+    new-instance p1, Lorg/apache/commons/codec/DecoderException;
+
+    const-string v0, "argument not a byte array"
+
+    invoke-direct {p1, v0}, Lorg/apache/commons/codec/DecoderException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public decode([B)[B
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 9
+    :goto_0
+    invoke-static {p1}, Lorg/apache/commons/codec/binary/BinaryCodec;->fromAscii([B)[B
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public encode(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/apache/commons/codec/EncoderException;
+        }
+    .end annotation
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 2
+    :goto_0
+    instance-of v0, p1, [B
+
+    if-eqz v0, :cond_1
+
+    .line 3
+    check-cast p1, [B
+
+    invoke-static {p1}, Lorg/apache/commons/codec/binary/BinaryCodec;->toAsciiChars([B)[C
+
+    move-result-object p1
+
+    return-object p1
+
+    .line 4
+    :cond_1
+    new-instance p1, Lorg/apache/commons/codec/EncoderException;
+
+    const-string v0, "argument not a byte array"
+
+    invoke-direct {p1, v0}, Lorg/apache/commons/codec/EncoderException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public encode([B)[B
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    invoke-static {p1}, Lorg/apache/commons/codec/binary/BinaryCodec;->toAsciiBytes([B)[B
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public toByteArray(Ljava/lang/String;)[B
+    .locals 1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    .line 1
+    :goto_0
+    if-nez p1, :cond_1
+
+    .line 2
+    .line 3
+    sget-object p1, Lorg/apache/commons/codec/binary/BinaryCodec;->b:[B
+
+    .line 4
+    .line 5
+    return-object p1
+
+    .line 6
+    :cond_1
+    invoke-virtual {p1}, Ljava/lang/String;->toCharArray()[C
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    invoke-static {p1}, Lorg/apache/commons/codec/binary/BinaryCodec;->fromAscii([C)[B
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    return-object p1
+.end method

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:background="@color/bg_0009" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:id="@id/llHeaderWrapper" android:paddingLeft="25.0dp" android:paddingTop="24.0dp" android:paddingRight="25.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp">
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0sp" android:textColor="@color/font_0020" android:id="@id/tvHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_medium" />
+        <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0sp" android:textColor="@color/font_0020" android:gravity="start" android:id="@id/tvSubHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="@font/hiraya_sans_medium" />
+    </rSTe01.cXkVN9.usKwO3>
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0sp" android:gravity="start" android:id="@id/tvMsg" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="15" android:lineSpacingExtra="6.0dp" android:fontFamily="@font/hiraya_sans_regular" android:paddingStart="25.0dp" android:paddingEnd="25.0dp" />
+    <ViewStub android:id="@id/stub_btn_cta" android:layout="@layout/view_btn_cta" android:inflatedId="@id/btn_got_it" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Cta.Button" />
+    <ViewStub android:id="@id/stub_btn_dialog_cta" android:layout="@layout/view_btn_dialog_cta" android:inflatedId="@id/btn_got_it" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Dialog.Button.Text" />
+</rSTe01.cXkVN9.usKwO3>

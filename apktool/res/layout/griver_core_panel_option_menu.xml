@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rSTe01.cXkVN9.usKwO3 android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <rSTe01.cXkVN9.f7WII2 android:id="@id/rl_option_title_bar" android:background="@drawable/griver_core_title_drawable" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <rSTe01.cXkVN9.usKwO3 android:gravity="center" android:orientation="horizontal" android:id="@id/ll_grade" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true">
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="16.0sp" android:textColor="#000000" android:id="@id/tv_grade" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <rSTe01.cXkVN9.wLlXh5 android:textSize="12.0sp" android:textColor="#040f24" android:id="@id/tv_grade_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="3.0dp" />
+            <rSTe01.cXkVN9.yVD4b0 android:id="@id/iv_grade" android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/griver_core_more_right" android:layout_marginStart="4.0dp" android:layout_toEndOf="@id/tv_name" />
+        </rSTe01.cXkVN9.usKwO3>
+        <rSTe01.cXkVN9.f7WII2 android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginEnd="4.0dp" android:layout_toStartOf="@id/ll_grade">
+            <rSTe01.cXkVN9.usKwO3 android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rl_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dp">
+                <rSTe01.cXkVN9.yVD4b0 android:layout_gravity="center_vertical" android:id="@id/iv_icon" android:padding="2.0dp" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="centerInside" android:importantForAccessibility="no" />
+                <rSTe01.cXkVN9.wLlXh5 android:textSize="15.0sp" android:textColor="@color/griver_text_color" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="10.0dp" />
+            </rSTe01.cXkVN9.usKwO3>
+        </rSTe01.cXkVN9.f7WII2>
+    </rSTe01.cXkVN9.f7WII2>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view_user" android:background="@color/griver_shadow_background_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view_app" android:background="@color/griver_shadow_background_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+    <rSTe01.cXkVN9.wLlXh5 android:textSize="18.0sp" android:textColor="@color/griver_text_color" android:gravity="center" android:id="@id/tv_cancel" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="60.0dp" android:text="@string/griver_cancel" />
+</rSTe01.cXkVN9.usKwO3>
